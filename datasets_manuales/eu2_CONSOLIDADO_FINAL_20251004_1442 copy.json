@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "proyecto": "Analisis de Estrategias y Politicas para Mejorar la Atencion Adolescente - Tesis Ingenieria",
+    "fecha_ejecucion": "2025-10-05T22:46:45.084072",
+    "fuente": "European Commission",
+    "total_terminos_busqueda": 1,
+    "total_articulos_unicos": 1
+  },
+  "estadisticas_por_termino": {
+    "age verification blueprint DSA": {
+      "articulos_crudos": 1,
+      "articulos_procesados": 1,
+      "articulos_unicos_agregados": 1
+    }
+  },
+  "estadisticas_fuentes_contenido": {
+    "lead_paragraph": 1,
+    "abstract": 0,
+    "snippet": 0,
+    "ninguna": 0
+  },
+  "articulos_consolidados": [
+    {
+      "id": "https://digital-strategy.ec.europa.eu/en/news/commission-makes-available-age-verification-blueprint",
+      "titulo": "Commission makes available an age verification blueprint",
+      "fecha_publicacion": "2024-09-12T00:00:00Z",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-makes-available-age-verification-blueprint",
+      "contenido_texto": "The European Commission has published an age verification blueprint to help providers of online platforms and services effectively assess and implement appropriate age verification methods. This technical blueprint supports the implementation of the Digital Services Act (DSA) requirements for the protection of minors. It provides guidance on selecting and deploying age verification solutions that are effective, privacy-preserving, and proportionate. The blueprint covers various technological approaches including self-declaration, algorithmic estimation, hard identifiers, and identity wallets. It emphasizes solutions that minimize data processing and maintain user privacy while ensuring reliable age assessment. This initiative aims to create a safer online environment for minors across the EU by promoting standardized and effective age verification practices.",
+      "resumen": "La Comisión Europea publicó un blueprint técnico para la verificación de edad que ayuda a las plataformas online a implementar métodos efectivos y proporcionales de verificación de edad bajo la DSA. El documento cubre diversos enfoques tecnológicos que preservan la privacidad y minimizan el procesamiento de datos, con el objetivo de crear un entorno online más seguro para los menores.",
+      "abstract": "",
+      "lead_paragraph": "The Commission has published an age verification blueprint to help online platforms implement effective and privacy-preserving age verification methods under the Digital Services Act.",
+      "seccion": "Digital Strategy",
+      "fuente": "European Commission",
+      "tipo_material": "Technical Blueprint",
+      "palabras_clave": [
+        "age verification",
+        "Digital Services Act",
+        "online safety",
+        "minor protection",
+        "privacy",
+        "technical standards",
+        "platform compliance",
+        "identity verification"
+      ],
+      "por": "European Commission",
+      "fuente_contenido": "lead_paragraph",
+      "longitud_contenido": 756
+    }
+  ]
+}

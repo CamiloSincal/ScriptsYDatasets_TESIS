@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "proyecto": "Analisis de Estrategias y Politicas para Mejorar la Atencion Adolescente - Tesis Ingenieria",
+    "fecha_ejecucion": "2025-10-05T22:46:45.084072",
+    "fuente": "European Commission",
+    "total_terminos_busqueda": 1,
+    "total_articulos_unicos": 1
+  },
+  "estadisticas_por_termino": {
+    "protección de menores online directrices UE": {
+      "articulos_crudos": 1,
+      "articulos_procesados": 1,
+      "articulos_unicos_agregados": 1
+    }
+  },
+  "estadisticas_fuentes_contenido": {
+    "lead_paragraph": 1,
+    "abstract": 0,
+    "snippet": 0,
+    "ninguna": 0
+  },
+  "articulos_consolidados": [
+    {
+      "id": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors",
+      "titulo": "Commission publishes guidelines on the protection of minors",
+      "fecha_publicacion": "2024-06-12T00:00:00Z",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors",
+      "contenido_texto": "The European Commission has published guidelines on the protection of minors online under the Digital Services Act (DSA). These guidelines provide detailed recommendations and best practices for platforms to ensure a high level of privacy, safety, and security for minors. Key aspects include: age verification and parental consent mechanisms; default privacy settings tailored to minors; tools for parents and minors to manage online experiences; protection against harmful content and interactions; addressing commercial practices like dark patterns and inappropriate advertising; and promoting digital literacy. The guidelines aim to help platforms comply with DSA obligations regarding minor protection and create a safer digital environment for young users across the EU.",
+      "resumen": "La Comisión Europea publicó directrices para la protección de menores en línea bajo la Ley de Servicios Digitales (DSA). Estas proporcionan recomendaciones sobre verificación de edad, configuración de privacidad por defecto, herramientas de control parental, protección contra contenido nocivo y prácticas comerciales perjudiciales, con el objetivo de ayudar a las plataformas a cumplir con la DSA y crear un entorno digital más seguro para los jóvenes.",
+      "abstract": "",
+      "lead_paragraph": "The Commission has published guidelines on the protection of minors online under the Digital Services Act (DSA).",
+      "seccion": "Digital Strategy",
+      "fuente": "European Commission",
+      "tipo_material": "Policy Guidelines",
+      "palabras_clave": [
+        "Digital Services Act",
+        "minor protection", 
+        "online safety",
+        "platform regulation",
+        "child privacy",
+        "age verification",
+        "parental controls",
+        "digital literacy"
+      ],
+      "por": "European Commission",
+      "fuente_contenido": "lead_paragraph",
+      "longitud_contenido": 892
+    }
+  ]
+}

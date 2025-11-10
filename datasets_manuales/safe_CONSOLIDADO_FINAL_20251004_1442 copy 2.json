@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "proyecto": "Analisis de Estrategias y Politicas para Mejorar la Atencion Adolescente - Tesis Ingenieria",
+    "fecha_ejecucion": "2025-10-05T22:46:45.084072",
+    "fuente": "Office of the New York State Attorney General",
+    "total_terminos_busqueda": 1,
+    "total_articulos_unicos": 1
+  },
+  "estadisticas_por_termino": {
+    "SAFE for Kids Act New York proposed rules": {
+      "articulos_crudos": 1,
+      "articulos_procesados": 1,
+      "articulos_unicos_agregados": 1
+    }
+  },
+  "estadisticas_fuentes_contenido": {
+    "lead_paragraph": 1,
+    "abstract": 0,
+    "snippet": 0,
+    "ninguna": 0
+  },
+  "articulos_consolidados": [
+    {
+      "id": "https://ag.ny.gov/press-release/2025/attorney-general-james-releases-proposed-rules-safe-kids-act-restrict-addictive",
+      "titulo": "Attorney General James Releases Proposed Rules for SAFE for Kids Act to Restrict Addictive Social Media Features and Protect Children Online",
+      "fecha_publicacion": "2025-09-15T00:00:00Z",
+      "url": "https://ag.ny.gov/press-release/2025/attorney-general-james-releases-proposed-rules-safe-kids-act-restrict-addictive",
+      "contenido_texto": "New York Attorney General Letitia James released proposed rules for the Stop Addictive Feeds Exploitation (SAFE) for Kids Act. The law requires social media companies to restrict algorithmically personalized feeds (addictive feeds) and nighttime notifications for users under 18 without parental consent. The proposed rules outline compliance standards for age assurance and parental consent. For age assurance, companies must use commercially reasonable methods to verify users are adults before providing addictive feeds or nighttime notifications. Acceptable methods include uploading an image/video or verifying email/phone number to cross-check age information. Companies must offer at least one alternative to government-issued ID and must immediately delete or de-identify information after use. For parental consent, platforms must first receive minor approval before requesting parental consent. Parents and minors can withdraw consent anytime. Platforms cannot block general access if consent is refused. These rules apply to companies with user-generated content where users spend ≥20% of time on addictive feeds. The public comment period is open for 60 days until December 1, 2025.",
+      "resumen": "La Procuradora General de Nueva York publicó normas propuestas para la ley SAFE for Kids Act, que restringe los feeds algorítmicos adictivos y las notificaciones nocturnas para menores de 18 años sin consentimiento parental. Las reglas detallan métodos de verificación de edad y consentimiento parental, con un período de comentarios públicos hasta el 1 de diciembre de 2025.",
+      "abstract": "",
+      "lead_paragraph": "Attorney General James Releases Proposed Rules for SAFE for Kids Act to Restrict Addictive Social Media Features and Protect Children Online",
+      "seccion": "Press Release",
+      "fuente": "Office of the New York State Attorney General",
+      "tipo_material": "Proposed Rules",
+      "palabras_clave": [
+        "SAFE for Kids Act",
+        "addictive feeds",
+        "social media",
+        "minor protection",
+        "age verification",
+        "parental consent",
+        "algorithmic feeds",
+        "mental health"
+      ],
+      "por": "New York State Attorney General Letitia James",
+      "fuente_contenido": "lead_paragraph",
+      "longitud_contenido": 987
+    }
+  ]
+}

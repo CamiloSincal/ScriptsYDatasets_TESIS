@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "termino_busqueda": "attention restoration practices in education policy -psychological model",
+    "fecha_descarga": "2025-10-05T23:26:00.799036",
+    "total_articulos": 2
+  },
+  "articulos": [
+    {
+      "id": "nyt://article/f97614d6-2460-54ac-9ea8-b81cc4401e7b",
+      "titulo": "Partisan Shutdown Messages Could Hurt Civil Service, Experts Warn",
+      "fecha_publicacion": "2025-10-04T09:01:25Z",
+      "url": "https://www.nytimes.com/2025/10/04/us/politics/partisan-messages-shutdown-trump.html",
+      "contenido_texto": "Messages on official government channels blaming Democrats for the shutdown are one of the most significant hits yet to the longstanding wall between federal workers and politics, historians said.",
+      "resumen": "Messages on official government channels blaming Democrats for the shutdown are one of the most significant hits yet to the longstanding wall between federal workers and politics, historians said.",
+      "abstract": "Messages on official government channels blaming Democrats for the shutdown are one of the most significant hits yet to the longstanding wall between federal workers and politics, historians said.",
+      "lead_paragraph": "",
+      "seccion": "U.S.",
+      "fuente": "New York Times",
+      "tipo_material": "News",
+      "palabras_clave": [
+        "United States Politics and Government",
+        "Government Employees",
+        "Shutdowns (Institutional)",
+        "Law and Legislation",
+        "Labor and Jobs",
+        "Politics and Government",
+        "United States Office of Special Counsel",
+        "Trump, Donald J",
+        "Hatch Act (1939)"
+      ],
+      "por": "By Eileen Sullivan",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 588
+    },
+    {
+      "id": "nyt://article/25590dc3-0f89-50f6-b392-933e29cca80f",
+      "titulo": "Harris’s Memoir Is Another Example of the Democrats’ Problem",
+      "fecha_publicacion": "2025-09-27T11:00:18Z",
+      "url": "https://www.nytimes.com/2025/09/27/opinion/kamala-harris-107-days-memoir-democratic-party.html",
+      "contenido_texto": "Three Opinion writers break down the former vice president’s book of excuses.",
+      "resumen": "Three Opinion writers break down the former vice president’s book of excuses.",
+      "abstract": "Three Opinion writers break down the former vice president’s book of excuses.",
+      "lead_paragraph": "",
+      "seccion": "Opinion",
+      "fuente": "New York Times",
+      "tipo_material": "Op-Ed",
+      "palabras_clave": [
+        "audio-neutral-informative",
+        "United States Politics and Government",
+        "Books and Literature",
+        "Presidential Election of 2024",
+        "Democratic Party",
+        "Harris, Kamala D",
+        "Biden, Joseph R Jr",
+        "107 Days (Book)"
+      ],
+      "por": "By Michelle Cottle, Carlos Lozada, Lydia Polgreen and Vishakha Darbha",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 231
+    }
+  ]
+}

@@ -1,0 +1,1304 @@
+{
+  "metadata": {
+    "termino_busqueda": "attention tracking technologies in educational contexts",
+    "fecha_descarga": "2025-10-06T00:02:47.563370",
+    "total_articulos": 45
+  },
+  "articulos": [
+    {
+      "id": "40490522",
+      "titulo": "Experimental Dataset on Eye-tracking Activity During Self-Regulated Learning",
+      "fecha_publicacion": "2025-06-09",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40490522/",
+      "contenido_texto": "The cognitive processing of learning materials has been extensively studied within various cognitive theories. Self-regulated learning (SRL) is also recognized as a key factor in learning efficiency. However, evidence linking SRL to learning outcomes remains inconclusive, particularly regarding objective behavioral data during learning. This study presents an original empirical dataset on eye-tracking activity during learning, examining the effects of metacognitive prompts and multimedia content on cognitive processing and learning outcomes. A controlled laboratory experiment with a 2 × 2 mixed factorial design involved 110 university students, resulting in 84 complete recordings of eye-movement activity during learning. Participants studied scientific materials in text-only and multimedia formats, with one group receiving metacognitive prompts and the control group receiving general instructions. Learning performance was assessed via a post-test, and eye-tracking technology captured gaze patterns to provide insights into cognitive engagement and attention distribution. Applications extend to e-learning, virtual environments, and user interface design. While the dataset has some methodological limitations, it remains a robust resource for studying cognitive processes and optimizing educational technologies.",
+      "resumen": "The cognitive processing of learning materials has been extensively studied within various cognitive theories. Self-regulated learning (SRL) is also recognized as a key factor in learning efficiency. However, evidence linking SRL to learning outcomes remains inconclusive, particularly regarding objective behavioral data during learning. This study presents an original empirical dataset on eye-tracking activity during learning, examining the effects of metacognitive prompts and multimedia content...",
+      "autores": [
+        "Vojtěch Juřík",
+        "Libor Juhaňák",
+        "Alexandra Ružičková",
+        "Nicol Dostálová",
+        "Zuzana Juříková"
+      ],
+      "palabras_clave": [
+        "Human behaviour",
+        "Education",
+        "Biological anthropology"
+      ],
+      "doi": "10.1038/s41597-025-05304-1",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1328
+    },
+    {
+      "id": "36616745",
+      "titulo": "In-Depth Review of Augmented Reality: Tracking Technologies, Development Tools, AR Displays, Collaborative AR, and Security Concerns",
+      "fecha_publicacion": "2022-12-23",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/36616745/",
+      "contenido_texto": "Augmented reality (AR) has gained enormous popularity and acceptance in the past few years. AR is indeed a combination of different immersive experiences and solutions that serve as integrated components to assemble and accelerate the augmented reality phenomena as a workable and marvelous adaptive solution for many realms. These solutions of AR include tracking as a means for keeping track of the point of reference to make virtual objects visible in a real scene. Similarly, display technologies combine the virtual and real world with the user’s eye. Authoring tools provide platforms to develop AR applications by providing access to low-level libraries. The libraries can thereafter interact with the hardware of tracking sensors, cameras, and other technologies. In addition to this, advances in distributed computing and collaborative augmented reality also need stable solutions. The various participants can collaborate in an AR setting. The authors of this research have explored many solutions in this regard and present a comprehensive review to aid in doing research and improving different business transformations. However, during the course of this study, we identified that there is a lack of security solutions in various areas of collaborative AR (CAR), specifically in the area of distributed trust management in CAR. This research study also proposed a trusted CAR architecture with a use-case of tourism that can be used as a model for researchers with an interest in making secure AR-based remote communication sessions.",
+      "resumen": "Augmented reality (AR) has gained enormous popularity and acceptance in the past few years. AR is indeed a combination of different immersive experiences and solutions that serve as integrated components to assemble and accelerate the augmented reality phenomena as a workable and marvelous adaptive solution for many realms. These solutions of AR include tracking as a means for keeping track of the point of reference to make virtual objects visible in a real scene. Similarly, display technologies...",
+      "autores": [
+        "Toqeer Ali Syed",
+        "Muhammad Shoaib Siddiqui",
+        "Hurria Binte Abdullah",
+        "Salman Jan",
+        "Abdallah Namoun",
+        "Ali Alzahrani",
+        "Adnan Nadeem",
+        "Ahmad B. Alkhodre"
+      ],
+      "palabras_clave": [
+        "trusted augmented reality",
+        "augmented reality review",
+        "collaborative augmented reality",
+        "virtual reality review",
+        "display and tracking technology",
+        "display technologies in augmented reality"
+      ],
+      "doi": "10.3390/s23010146",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1546
+    },
+    {
+      "id": "40363131",
+      "titulo": "A Comparative Study on the Integration of Eye-Tracking in Recommender Systems",
+      "fecha_publicacion": "2025-04-24",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40363131/",
+      "contenido_texto": "This study investigated the integration of eye tracking technologies in recommender systems, focusing on their potential to enhance personalization, accuracy, and user engagement. Eye tracking metrics, including fixation duration and gaze patterns, provide a non-intrusive means of capturing real-time user preferences, which can lead to more effective recommendations. Through a comprehensive comparison of current studies, this paper synthesizes findings on the impact of eye tracking across application domains such as e-commerce and media. The results indicate notable improvements in recommendation accuracy with the use of gaze-based feedback. However, limitations persist, including reliance on controlled environments, limited sample diversity, and the high cost of specialized eye tracking equipment. To address these challenges, this paper proposes a structured framework that systematically integrates eye tracking data into real-time recommendation generation. The framework consists of an Eye Tracking Module, a Preferences Module, and a Recommender Module, creating an adaptive recommendation process that continuously refines user preferences based on implicit gaze-based interactions. This novel approach enhances the adaptability of recommender systems by minimizing reliance on static user profiles. Future research directions include the integration of additional behavioral indicators and the development of accessible eye tracking tools to broaden real-world impact. Eye tracking shows substantial promise in advancing recommender systems but requires further refinement to achieve practical, scalable applications across diverse contexts.",
+      "resumen": "This study investigated the integration of eye tracking technologies in recommender systems, focusing on their potential to enhance personalization, accuracy, and user engagement. Eye tracking metrics, including fixation duration and gaze patterns, provide a non-intrusive means of capturing real-time user preferences, which can lead to more effective recommendations. Through a comprehensive comparison of current studies, this paper synthesizes findings on the impact of eye tracking across applic...",
+      "autores": [
+        "Osamah M. Al-Omair"
+      ],
+      "palabras_clave": [
+        "recommender systems",
+        "human–computer interaction",
+        "adaptive systems",
+        "eye tracking",
+        "behavioral indicators"
+      ],
+      "doi": "10.3390/s25092692",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1660
+    },
+    {
+      "id": "40388422",
+      "titulo": "AI-driven educational transformation in ICT: Improving adaptability, sentiment, and academic performance with advanced machine learning",
+      "fecha_publicacion": "2025-05-19",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40388422/",
+      "contenido_texto": "This study significantly contributes to the sphere of educational technology by deploying state-of-the-art machine learning and deep learning strategies for meaningful changes in education. The hybrid stacking approach did an excellent implementation using Decision Trees, Random Forest, and XGBoost as base learners with Gradient Boosting as a meta-learner, which managed to record an accuracy of 90%. That indeed puts into great perspective the huge potential it possesses for accuracy measures while predicting in educational setups. The CNN model, which predicted with an accuracy of 89%, showed quite impressive capability in sentiment analysis to acquire further insight into the emotional status of the students. RCNN, Random Forests, and Decision Trees contribute to the possibility of educational data complexity with valuable insight into the complex interrelationships within ML models and educational contexts. The application of the bagging XGBoost algorithm, which attained a high accuracy of 88%, further stamps its utility toward enhancement of academic performance through strong robust techniques of model aggregation. The dataset that was used in this study was sourced from Kaggle, with 1205 entries of 14 attributes concerning adaptability, sentiment, and academic performance; the reliability and richness of the analytical basis are high. The dataset allows rigorous modeling and validation to be done to ensure the findings are considered robust. This study has several implications for education and develops on the key dimensions: teacher effectiveness, educational leadership, and well-being of the students. From the obtained information about student adaptability and sentiment, the developed system helps educators to make modifications in instructional strategy more efficiently for a particular student to enhance effectiveness in teaching. All these aspects could provide critical insights for the educational leadership to devise data-driven strategies that would enhance the overall school-wide academic performance, as well as create a caring learning atmosphere. The integration of sentiment analysis within the structure of education brings an inclusive, responsive attitude toward ensuring students’ well-being and, thus, a caring educational environment. The study is closely aligned with sustainable ICT in education objectives and offers a transformative approach to integrating AI-driven insights with practice in this field. By integrating notorious ML and DL methodologies with educational challenges, the research puts the basis for future innovations and technology in this area. Ultimately, it contributes to sustainable improvement in the educational system.",
+      "resumen": "This study significantly contributes to the sphere of educational technology by deploying state-of-the-art machine learning and deep learning strategies for meaningful changes in education. The hybrid stacking approach did an excellent implementation using Decision Trees, Random Forest, and XGBoost as base learners with Gradient Boosting as a meta-learner, which managed to record an accuracy of 90%. That indeed puts into great perspective the huge potential it possesses for accuracy measures whi...",
+      "autores": [
+        "Azhar Imran",
+        "Jianqiang Li",
+        "Ahmad Alshammari"
+      ],
+      "palabras_clave": [],
+      "doi": "10.1371/journal.pone.0317519",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2707
+    },
+    {
+      "id": "39856471",
+      "titulo": "The fundamentals of eye tracking part 2: From research question to operationalization",
+      "fecha_publicacion": "2025-01-24",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/39856471/",
+      "contenido_texto": "In this article, we discuss operationalizations and examples of experimental design in eye-tracking research. First, we distinguish direct operationalization for entities like saccades, which are closely aligned with their original concepts, and indirect operationalization for concepts not directly measurable, such as attention or mind-wandering. The latter relies on selecting a measurable proxy. Second, we highlight the variability in algorithmic operationalizations and emphasize that changing parameters can affect outcome measures. Transparency in reporting these parameters and algorithms is crucial for comparisons across studies. Third, we provide references to studies for common operationalizations in eye-tracking research and discuss key operationalizations in reading research. Fourth, the IO-model is introduced as a tool to help researchers operationalize difficult concepts. Finally, we present three example experiments with useful methods for eye-tracking research, encouraging readers to consider these examples for inspiration in their own experiments.",
+      "resumen": "In this article, we discuss operationalizations and examples of experimental design in eye-tracking research. First, we distinguish direct operationalization for entities like saccades, which are closely aligned with their original concepts, and indirect operationalization for concepts not directly measurable, such as attention or mind-wandering. The latter relies on selecting a measurable proxy. Second, we highlight the variability in algorithmic operationalizations and emphasize that changing ...",
+      "autores": [
+        "Ignace T. C. Hooge",
+        "Antje Nuthmann",
+        "Marcus Nyström",
+        "Diederick C. Niehorster",
+        "Gijs A. Holleman",
+        "Richard Andersson",
+        "Roy S. Hessels"
+      ],
+      "palabras_clave": [
+        "Eye tracking",
+        "Experimental design",
+        "Operationalization"
+      ],
+      "doi": "10.3758/s13428-024-02590-2",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1075
+    },
+    {
+      "id": "38628736",
+      "titulo": "Extended TAM based acceptance of AI-Powered ChatGPT for supporting metacognitive self-regulated learning in education: A mixed-methods study",
+      "fecha_publicacion": "2024-04-09",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/38628736/",
+      "contenido_texto": "This mixed-method study explores the acceptance of ChatGPT as a tool for Metacognitive Self-Regulated Learning (MSRL) among academics. Despite the growing attention towards ChatGPT as a metacognitive learning tool, there is a need for a comprehensive understanding of the factors influencing its acceptance in academic settings. Engaging 300 preservice teachers through a ChatGPT-based scenario learning activity and utilizing convenience sampling, this study administered a questionnaire based on the proposed Technology Acceptance Model at UTM University's School of Education. Structural equation modelling was applied to analyze participants' perspectives on ChatGPT, considering factors like MSRL's impact on usage intention. Post-reflection sessions, semi-structured interviews, and record analysis were conducted to gather results. Findings indicate a high acceptance of ChatGPT, significantly influenced by personal competency, social influence, perceived AI usefulness, enjoyment, trust, AI intelligence, positive attitude, and metacognitive self-regulated learning. Interviews and record analysis suggest that academics view ChatGPT positively as an educational tool, seeing it as a solution to challenges in teaching and learning processes. The study highlights ChatGPT's potential to enhance MSRL and holds implications for teacher education and AI integration in educational settings.",
+      "resumen": "This mixed-method study explores the acceptance of ChatGPT as a tool for Metacognitive Self-Regulated Learning (MSRL) among academics. Despite the growing attention towards ChatGPT as a metacognitive learning tool, there is a need for a comprehensive understanding of the factors influencing its acceptance in academic settings. Engaging 300 preservice teachers through a ChatGPT-based scenario learning activity and utilizing convenience sampling, this study administered a questionnaire based on th...",
+      "autores": [
+        "Nisar Ahmed Dahri",
+        "Noraffandy Yahaya",
+        "Waleed Mugahed Al-Rahmi",
+        "Ahmed Aldraiweesh",
+        "Uthman Alturki",
+        "Sultan Almutairy",
+        "Anna Shutaleva",
+        "Rahim Bux Soomro"
+      ],
+      "palabras_clave": [
+        "Artificial intelligence",
+        "AI in education",
+        "Metacognition",
+        "Self-regulated learning",
+        "ChatGPT",
+        "Technology acceptance model"
+      ],
+      "doi": "10.1016/j.heliyon.2024.e29317",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1397
+    },
+    {
+      "id": "39199073",
+      "titulo": "Predicting Behaviour Patterns in Online and PDF Magazines with AI Eye-Tracking",
+      "fecha_publicacion": "2024-08-05",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/39199073/",
+      "contenido_texto": "This study aims to improve college magazines, making them more engaging and user-friendly. We combined eye-tracking technology with artificial intelligence to accurately predict consumer behaviours and preferences. Our analysis included three college magazines, both online and in PDF format. We evaluated user experience using neuromarketing eye-tracking AI prediction software, trained on a large consumer neuroscience dataset of eye-tracking recordings from 180,000 participants, using Tobii X2 30 equipment, encompassing over 100 billion data points and 15 consumer contexts. An analysis was conducted with R programming v. 2023.06.0+421 and advanced SPSS statistics v. 27, IBM. (ANOVA, Welch’s Two-Sample",
+      "resumen": "This study aims to improve college magazines, making them more engaging and user-friendly. We combined eye-tracking technology with artificial intelligence to accurately predict consumer behaviours and preferences. Our analysis included three college magazines, both online and in PDF format. We evaluated user experience using neuromarketing eye-tracking AI prediction software, trained on a large consumer neuroscience dataset of eye-tracking recordings from 180,000 participants, using Tobii X2 30...",
+      "autores": [
+        "Hedda Martina Šola",
+        "Fayyaz Hussain Qureshi",
+        "Sarwar Khawaja"
+      ],
+      "palabras_clave": [
+        "neuromarketing",
+        "consumer-behaviour research",
+        "AI eye tracking",
+        "AI",
+        "EEG",
+        "consumer neuroscience",
+        "college magazine research"
+      ],
+      "doi": "10.3390/bs14080677",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 709
+    },
+    {
+      "id": "40354195",
+      "titulo": "Selective attention and sensitivity to auditory disturbances in a virtually real classroom",
+      "fecha_publicacion": "2025-05-12",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40354195/",
+      "contenido_texto": "Many people, and particularly individuals with attention deficit (hyperactivity) disorder (AD(H)D), find it difficult to maintain attention during classroom learning. However, traditional paradigms used to evaluate attention do not capture the complexity and dynamic nature of real-life classrooms. Using a novel virtual reality platform, coupled with measurement of neural activity, eye-gaze, and skin conductance, here we studied the neurophysiological manifestations of attention and distractibility, under realistic learning conditions. Individuals with AD(H)D exhibited higher neural responses to irrelevant sounds and reduced speech tracking of the teacher, relative to controls. Additional neurophysiological measures, such the power of alpha-oscillations and frequency of gaze-shifts away from the teacher, contributed to explaining variance in self-reported AD(H)D symptoms across the sample. These ecologically valid findings provide critical insight into the neurophysiological mechanisms underlying individual differences in the capacity for sustained attention and the proneness to distraction and mind-wandering, experienced in real-life situations.",
+      "resumen": "Many people, and particularly individuals with attention deficit (hyperactivity) disorder (AD(H)D), find it difficult to maintain attention during classroom learning. However, traditional paradigms used to evaluate attention do not capture the complexity and dynamic nature of real-life classrooms. Using a novel virtual reality platform, coupled with measurement of neural activity, eye-gaze, and skin conductance, here we studied the neurophysiological manifestations of attention and distractibili...",
+      "autores": [
+        "Orel Levy",
+        "Shirley Libman Hackmon",
+        "Yair Zvilichovsky",
+        "Adi Korisky",
+        "Aurelie Bidet-Caulet",
+        "Julie B Schweitzer",
+        "Elana Zion Golumbic",
+        "Nai Ding",
+        "Orel Levy",
+        "Shirley Libman Hackmon",
+        "Yair Zvilichovsky",
+        "Adi Korisky",
+        "Aurelie Bidet-Caulet",
+        "Julie B Schweitzer",
+        "Elana Zion Golumbic"
+      ],
+      "palabras_clave": [
+        "attention",
+        "EEG",
+        "virtual reality",
+        "eye tracking",
+        "speech processing",
+        "ADHD",
+        "Human",
+        "Important",
+        "Solid"
+      ],
+      "doi": "10.7554/eLife.103235",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1163
+    },
+    {
+      "id": "40741836",
+      "titulo": "Toward a Causal Science of Early Play?",
+      "fecha_publicacion": "2025-07-31",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40741836/",
+      "contenido_texto": "Young children across the globe devote much of their early years to physically engaging with the world—stacking, climbing, scribbling, and tinkering with objects. Although this embodied play is widely believed to fuel key cognitive processes like attention, memory, and executive function, most supporting evidence remains descriptive or correlational. Here, we review findings from embodied cognition research and highlight why direct experimental manipulations—rather than observations alone—are critical to demonstrating whether and how infants’ and children’s sensorimotor engagements shape their cognitive trajectories. We discuss emerging technologies (e.g., motion capture, wearable eye‐tracking) that can assess play in natural contexts, along with the use of embodied computational models for testing the impact of altered object affordances and caregiver scaffolding. We propose designs for real‐world interventions such as rotating different types of toys, systematically modifying motor demands, and tracking outcomes in attention and problem‐solving, which can bring new causal clarity to developmental science. We argue that a causal science of play will have broad implications for early education, policy, and intervention programs that aim to transform the theory of embodied cognition into practical benefits for children's learning and development.",
+      "resumen": "Young children across the globe devote much of their early years to physically engaging with the world—stacking, climbing, scribbling, and tinkering with objects. Although this embodied play is widely believed to fuel key cognitive processes like attention, memory, and executive function, most supporting evidence remains descriptive or correlational. Here, we review findings from embodied cognition research and highlight why direct experimental manipulations—rather than observations alone—are cr...",
+      "autores": [
+        "Giulia Serino",
+        "Ori Ossmy"
+      ],
+      "palabras_clave": [
+        "cognitive development",
+        "developmental cascades",
+        "executive functions",
+        "infancy",
+        "motor development",
+        "naturalistic experimentation",
+        "physical cognition",
+        "play"
+      ],
+      "doi": "10.1111/infa.70033",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1367
+    },
+    {
+      "id": "40405228",
+      "titulo": "Intersubject correlation as a predictor of attention: a systematic review",
+      "fecha_publicacion": "2025-05-22",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40405228/",
+      "contenido_texto": "This meta-analysis examines the challenge of capturing brain activity in real-world and laboratory settings by integrating naturalistic neuroimaging and experimental data with behavioral measures to explore the predictive role of intersubject correlation (ISC) in attention. Using databases such as Web of Science and PubMed, we conducted a comprehensive search from January 2000 to July 2024. Our meta-analysis of 14 studies and 27 effect sizes reveals a significant positive correlation between ISC and attention (",
+      "resumen": "This meta-analysis examines the challenge of capturing brain activity in real-world and laboratory settings by integrating naturalistic neuroimaging and experimental data with behavioral measures to explore the predictive role of intersubject correlation (ISC) in attention. Using databases such as Web of Science and PubMed, we conducted a comprehensive search from January 2000 to July 2024. Our meta-analysis of 14 studies and 27 effect sizes reveals a significant positive correlation between ISC...",
+      "autores": [
+        "Qing Liu",
+        "Yuhang Lin",
+        "Wenjuan Zhang"
+      ],
+      "palabras_clave": [
+        "Intersubject correlation (ISC)",
+        "Attention",
+        "Neural synchronization",
+        "Naturalistic neuroimaging",
+        "Meta-analysis",
+        "Cognitive neuroscience"
+      ],
+      "doi": "10.1186/s40359-025-02879-7",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 516
+    },
+    {
+      "id": "32870089",
+      "titulo": "Attention Matters: How Orchestrating Attention May Relate to Classroom Learning",
+      "fecha_publicacion": "2020-01-01",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/32870089/",
+      "contenido_texto": "Attention is thought to be the gateway between information and learning, yet there is much we do not understand about how students pay attention in the classroom. Leveraging ideas from cognitive neuroscience and psychology, we explore a framework for understanding attention in the classroom, organized along two key dimensions: internal/external attention and on-topic/off-topic attention. This framework helps us to build new theories for why active-learning strategies are effective teaching tools and how synchronized brain activity across students in a classroom may support learning. These ideas suggest new ways of thinking about how attention functions in the classroom and how different approaches to the same active-learning strategy may vary in how effectively they direct students’ attention. We hypothesize that some teaching approaches are more effective than others because they leverage natural fluctuations in students’ attention. We conclude by discussing implications for teaching and opportunities for future research.",
+      "resumen": "Attention is thought to be the gateway between information and learning, yet there is much we do not understand about how students pay attention in the classroom. Leveraging ideas from cognitive neuroscience and psychology, we explore a framework for understanding attention in the classroom, organized along two key dimensions: internal/external attention and on-topic/off-topic attention. This framework helps us to build new theories for why active-learning strategies are effective teaching tools...",
+      "autores": [
+        "Arielle S. Keller",
+        "Ido Davidesco",
+        "Kimberly D. Tanner"
+      ],
+      "palabras_clave": [],
+      "doi": "10.1187/cbe.20-05-0106",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1038
+    },
+    {
+      "id": "40822661",
+      "titulo": "Improving Energy Access, Climate and Socio‐Economic Outcomes Through Off‐Grid Electrification Technologies: A Systematic Review",
+      "fecha_publicacion": "2025-08-15",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40822661/",
+      "contenido_texto": "Halfway through the final decade of actions towards the 2030 Sustainable Development Goals (SDGs), progress toward SDG7 is off track. It is estimated that by 2030, 660 million people, mainly rural populations within Sub‐Saharan Africa, will be without electricity. One promising avenue to counteract this trend is the provision of decentralised, or off‐grid, renewable energy. Our systematic review synthesised the rigorous evidence evaluating off‐grid electrification interventions and provides policymakers, practitioners and researchers across the sustainable energy field with an updated and comprehensive analysis of the impact of off‐grid electrification interventions. Our systematic review synthesised the available rigorous evidence on the effects of off‐grid technologies in low‐ and middle‐income countries. We assessed which off‐grid interventions are effective at supporting access, climate and socio‐economic development outcomes, how these effects vary by region, population and other intervention characteristics and the main challenges and facilitators for interventions to benefit participants. We conducted a systematic search in 18 academic databases and 29 grey literature sources. We supplemented our searches by conducting backward and forward citation tracking, publishing a call for additional studies and contacting subject experts. To identify additional qualitative studies, we performed additional searches for studies related to interventions from our included impact evaluations. We included experimental and quasi‐experimental impact evaluations of interventions promoting the use and uptake of off‐grid technologies in low‐ and middle‐income countries. Interventions fell into one of four categories: the",
+      "resumen": "Halfway through the final decade of actions towards the 2030 Sustainable Development Goals (SDGs), progress toward SDG7 is off track. It is estimated that by 2030, 660 million people, mainly rural populations within Sub‐Saharan Africa, will be without electricity. One promising avenue to counteract this trend is the provision of decentralised, or off‐grid, renewable energy. Our systematic review synthesised the rigorous evidence evaluating off‐grid electrification interventions and provides poli...",
+      "autores": [
+        "Cem Yavuz",
+        "Zafeer Ravat",
+        "María Daniela Anda León",
+        "Sanghwa Lee",
+        "Paulo Fernandes",
+        "Quinn Reifmesser",
+        "Frederick Elliott Gaved",
+        "Samantha Pilato",
+        "Constanza Gonzalez Parrao",
+        "Birte Snilstveit"
+      ],
+      "palabras_clave": [],
+      "doi": "10.1002/cl2.70060",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1737
+    },
+    {
+      "id": "37274691",
+      "titulo": "Challenges, opportunities, and prospects of adopting and using smart digital technologies in learning environments: An iterative review",
+      "fecha_publicacion": "2023-05-18",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/37274691/",
+      "contenido_texto": "The adoption of smart digital technologies in the education system has grown exponentially over the years, creating new possibilities to improve teaching and enhance learning. Against this backdrop, the ‘brick-and-mortar’ education approach survives on life support, with digital technologies promoting ubiquitous teaching and learning. Through complexity theory, this study uses an iterative review research approach comprising of nine steps to frame the study of smart digital education. The complexity theory lens provides an appropriate framework to reason about the complexities that surface due to interactions of the elements of smart digital technologies in the education system. The complementary strength of the adopted methodological approach led to multiple discourses on technology-enabled and technology-enhanced learning environments. In particular, four broad themes emerged, which demonstrated the prevalence of various technologies and how they interact as a means of making sense of the emerging digitally-enabled education environment. Through these themes, this paper highlights digitalisation affordances (which include multimodality, a/synchronicity, and new forms of engagement), discusses the key challenges and complexities of digitally enabled education, and advances the discourse on how digitalisation can support and promote inclusivity amidst historic challenges. Finally, it discusses how the advancement of technologies provides a new paradigm of learning, revolutionises knowledge construction, and extends and enriches the ‘brick-and-mortar’ learning environment to enhance the educational experience. As a future research agenda, this paper recommends comprehensive end-to-end programmes and innovative ways to conceptualise and execute digitally-enabled education that provides equity-oriented opportunities for cognitive development.",
+      "resumen": "The adoption of smart digital technologies in the education system has grown exponentially over the years, creating new possibilities to improve teaching and enhance learning. Against this backdrop, the ‘brick-and-mortar’ education approach survives on life support, with digital technologies promoting ubiquitous teaching and learning. Through complexity theory, this study uses an iterative review research approach comprising of nine steps to frame the study of smart digital education. The comple...",
+      "autores": [
+        "Siyabonga Mhlongo",
+        "Khanyisile Mbatha",
+        "Boitumelo Ramatsetse",
+        "Reuben Dlamini"
+      ],
+      "palabras_clave": [
+        "Digitalisation affordances",
+        "Digital pedagogy",
+        "Smart digital technologies",
+        "Brick-and-mortar education",
+        "Complexity theory",
+        "Iterative review"
+      ],
+      "doi": "10.1016/j.heliyon.2023.e16348",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1871
+    },
+    {
+      "id": "40723631",
+      "titulo": "Designing for Engagement in Primary Health Education Through Digital Game-Based Learning: Cross-National Behavioral Evidence from the iLearn4Health Platform",
+      "fecha_publicacion": "2025-06-24",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40723631/",
+      "contenido_texto": "This study evaluates design effectiveness in Digital Game-Based Learning (DGBL) for primary health education through systematic teacher assessment of the iLearn4Health platform. Rather than measuring educational transformation, the research investigates how DGBL design principles influence user engagement patterns and platform usability as evaluated by education professionals. The study contributes to design optimization frameworks for primary school digital health education applications by examining the distinction between DGBL and superficial gamification approaches in creating engaging educational interfaces. The iLearn4Health platform underwent comprehensive design evaluation by 337 teachers across 24 schools in five European countries (Greece, Cyprus, Romania, Poland, and Spain). Teachers served as design evaluators rather than end-users, assessing platform engagement mechanisms through systematic interaction analysis. The study employed multiple statistical approaches—descriptive analysis, correlation analysis, ANOVA, regression modeling, and cluster analysis—to identify design engagement patterns and their predictors, tracking completion rates, progress trajectories, and interaction time as indicators of design effectiveness. Design evaluation revealed a distinctive bimodal engagement distribution, with 52.8% of teacher–evaluators showing limited platform exploration (progress ratio 0.0–0.2) and 35.3% demonstrating comprehensive design assessment (progress ratio 0.8–1.0). A strong positive correlation (r = 0.95,",
+      "resumen": "This study evaluates design effectiveness in Digital Game-Based Learning (DGBL) for primary health education through systematic teacher assessment of the iLearn4Health platform. Rather than measuring educational transformation, the research investigates how DGBL design principles influence user engagement patterns and platform usability as evaluated by education professionals. The study contributes to design optimization frameworks for primary school digital health education applications by exam...",
+      "autores": [
+        "Evgenia Gkintoni",
+        "Emmanuella Magriplis",
+        "Fedra Vantaraki",
+        "Charitini-Maria Skoulidi",
+        "Panagiotis Anastassopoulos",
+        "Alexandra Cornea",
+        "Begoña Inchaurraga",
+        "Jaione Santurtun",
+        "Ainhoa de la Cruz Mancha",
+        "George Giorgakis",
+        "Kleri Kouppas",
+        "Stella Timotheou",
+        "Maria Jose Moreno Juan",
+        "Miren Muñagorri",
+        "Marta Harasiuk",
+        "Alfredo Garmendia Lopez",
+        "Efi Skoulidi",
+        "Apostolos Vantarakis"
+      ],
+      "palabras_clave": [
+        "digital game-based learning (DGBL)",
+        "design evaluation",
+        "primary health education",
+        "cross-national implementation",
+        "user engagement analytics",
+        "educational technology design",
+        "teacher assessment",
+        "platform usability",
+        "design validation",
+        "health education interface design"
+      ],
+      "doi": "10.3390/bs15070847",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1544
+    },
+    {
+      "id": "39624622",
+      "titulo": "The double-edged sword of self-tracking: investigating factors of technostress in performance-oriented cycling and triathlon",
+      "fecha_publicacion": "2024-11-18",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/39624622/",
+      "contenido_texto": "This study is dedicated to the investigation of technostress caused by self-tracking in performance-oriented amateur sports and thus addresses a significant research gap in the understanding of stress factors operating in this specific context. Although technostress in occupational and private settings has been extensively researched, there is a lack of knowledge about the effects and specifics of technostress caused by the use of self-tracking technologies such as wearables and performance monitoring apps in sports. A total of 16 stress factors were identified, eight of which - information overload, distraction, unavailability, loss of control, lack of sense of achievement, unreliability, complexity and self-monitoring - are already known from the professional context and were transferred to the sports context. In addition, eight new stress factors specific to performance-oriented amateur sport were identified: Performance enhancement imperative, lack of context, digital visibility, feedback incorporation, measurement data fixation, comparison pressure, permanent monitoring and perception discrepancy. The study is based on a qualitative research approach with guided interviews conducted with performance-oriented amateur triathletes. The findings of this study contribute to a deeper understanding of the dynamic and contextual nature of technostress in sport and provide a basis for the development of targeted intervention strategies aimed to reducing technostress, such as adaptive training programs or personalized feedback systems. The results thus provide a valuable starting point for future research, particularly for the investigation of coping strategies in relation to the identified stress factors. In addition to identifying eight new sport-specific technostress factors, this study clearly delineates how traditional work-related technostress factors are applicable to amateur sports. This contextual adaptation helps in understanding the unique pressures faced by amateur athletes and distinguishes this study within the field.",
+      "resumen": "This study is dedicated to the investigation of technostress caused by self-tracking in performance-oriented amateur sports and thus addresses a significant research gap in the understanding of stress factors operating in this specific context. Although technostress in occupational and private settings has been extensively researched, there is a lack of knowledge about the effects and specifics of technostress caused by the use of self-tracking technologies such as wearables and performance moni...",
+      "autores": [
+        "Mirjam Werner",
+        "Andreas Bischof"
+      ],
+      "palabras_clave": [
+        "technostress",
+        "self-tracking",
+        "cycling",
+        "triathlon",
+        "sensors",
+        "qualitative study"
+      ],
+      "doi": "10.3389/fspor.2024.1465515",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2062
+    },
+    {
+      "id": "36466175",
+      "titulo": "RJAfinder: An automated tool for quantification of responding to joint attention behaviors in autism spectrum disorder using eye tracking data",
+      "fecha_publicacion": "2022-11-17",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/36466175/",
+      "contenido_texto": "Deficits in responding to joint attention (RJA) are early symptoms of autism spectrum disorder (ASD). Currently, no automated tools exist for identifying and quantifying RJA behaviors. A few eye tracking studies have investigated RJA in ASD children but have produced conflicting results. In addition, little is known about the trajectory of RJA development through developmental age. Here, a new video was designed including 12 clips of an actor pointing to or looking at an object. Eye tracking technology was used to monitor RJA in three groups: 143 ASD children assessed with the Autism Diagnostic Interview-Revised (ADI-R) and the Autism Diagnostic Observation Schedule (ADOS) (4–7 years old), 113 age- and gender-matched typically developing children (TDC), and 43 typically developing adults (TDA) (19–32 years old). RJAfinder was developed in R and MATLAB to quantify RJA events from the eye tracking data. RJA events were compared among the three groups. Spearman correlation coefficients between total number of RJA events in ASD and the Social Responsiveness Scale (SRS) scores were calculated. A logistic regression model was built using the average valid sampling rate and the total number of RJA events as two predictive variables to classify ASD and TDC groups. ASD children displayed statistically significantly less RJA events than the TDC and TDA groups with medium-to-large-sized effects. ASD and TDC children both displayed more RJA events in response to pointing stimuli than to looking stimuli. Our logistic regression model predicted ASD tendency with 0.76 accuracy in the testing set. RJA ability improved more slowly between the ages of 4–7 years old in the ASD group than in the TDC group. In ASD children, RJA ability showed negative correlation with SRS total T-score as well as the scores of five subdomains. Our study provides an automated tool for quantifying RJA and insights for the study of RJA in ASD children, which may help improve ASD screening, subtyping, and behavior interventions.",
+      "resumen": "Deficits in responding to joint attention (RJA) are early symptoms of autism spectrum disorder (ASD). Currently, no automated tools exist for identifying and quantifying RJA behaviors. A few eye tracking studies have investigated RJA in ASD children but have produced conflicting results. In addition, little is known about the trajectory of RJA development through developmental age. Here, a new video was designed including 12 clips of an actor pointing to or looking at an object. Eye tracking tec...",
+      "autores": [
+        "Jie Zhang",
+        "Ziyi Li",
+        "Yige Wu",
+        "Adam Yongxin Ye",
+        "Lei Chen",
+        "Xiaoxu Yang",
+        "Qixi Wu",
+        "Liping Wei"
+      ],
+      "palabras_clave": [
+        "autism spectrum disorder",
+        "eye tracking",
+        "joint attention",
+        "automated tool",
+        "behavior assessment"
+      ],
+      "doi": "10.3389/fnins.2022.915464",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2022
+    },
+    {
+      "id": "40847464",
+      "titulo": "The Relative Accuracy of Different Methods for Measuring Mind Wandering Subtypes: A Systematic Review",
+      "fecha_publicacion": "2025-08-22",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40847464/",
+      "contenido_texto": "Mind wandering, the shift of attention from a primary task to unrelated thoughts, is a pervasive cognitive phenomenon with significant implications for cognition, emotion, and behavior. Despite its prevalence, accurately measuring mind wandering and its subtypes remains a challenge due to its subjective and dynamic nature. This systematic review evaluated the strengths and limitations of methods for measuring mind wandering subtypes, synthesizing findings from 555 studies. Questionnaires and experience sampling methods (ESMs) were most frequently used, offering high ecological validity but limited by self‐report biases. Neuroimaging techniques, such as fMRI and EEG, provided objective insights into neural correlates, particularly the default mode network (DMN), but were constrained by high costs and low ecological validity. Behavioral tasks revealed task‐related attentional lapses but lacked sensitivity to spontaneous mind wandering, while physiological measures and eye‐tracking offered unique perspectives but required complex data analysis. To address the challenges associated with the limitations of existing methodologies for assessing mind wandering, we propose the Multidimensional Assessment of Mind Wandering (MAMW) framework, which integrates diverse methodologies to provide a comprehensive understanding of mind wandering. The findings highlight the need for standardized measurement tools, greater ecological validity, and longitudinal research to explore the developmental and clinical trajectories of mind wandering. Future studies should prioritize integrating multiple methods to advance both theoretical knowledge and practical applications in clinical, educational, and workplace settings. How do we accurately measure mind wandering? This review compares five methods: from self‐reports (prone to bias) to brain scans (precise but expensive). No single method captures all aspects, so we propose the MAMW framework—a unified approach combining strengths of each technique. Findings guide future research toward more valid, practical tools for psychology, education, and mental health.",
+      "resumen": "Mind wandering, the shift of attention from a primary task to unrelated thoughts, is a pervasive cognitive phenomenon with significant implications for cognition, emotion, and behavior. Despite its prevalence, accurately measuring mind wandering and its subtypes remains a challenge due to its subjective and dynamic nature. This systematic review evaluated the strengths and limitations of methods for measuring mind wandering subtypes, synthesizing findings from 555 studies. Questionnaires and exp...",
+      "autores": [
+        "Sholeh Nazari",
+        "Paul Fitzgerald",
+        "Reza Kazemi"
+      ],
+      "palabras_clave": [
+        "attention shift",
+        "measurement methods",
+        "mind wandering"
+      ],
+      "doi": "10.1002/brb3.70764",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2119
+    },
+    {
+      "id": "40867191",
+      "titulo": "Exploring Neural Evidence of Attention in Classroom Environments: A Scoping Review",
+      "fecha_publicacion": "2025-08-13",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40867191/",
+      "contenido_texto": "Classroom attention is a fundamental cognitive function that is crucial to effective learning and significantly influences academic performance. Recent advances in investigating neural correlates of attention in classroom environments provide insights into underlying neural mechanisms and potentially enhance educational outcomes. This paper presents a scoping review of empirical studies investigating neural activities associated with students’ attention in classroom environments. Based on the 16 studies that we included after systematically searching, five main objectives were identified: (i) examination of neural markers of student attention in classroom environments, (ii) comparison of different learning environments, (iii) comparison of different classroom activities, (iv) data quality examination, and (v) student attention improvement. All selected studies used electroencephalogram (EEG) recording to measure neural activities, primarily using NeuroSky and Emotiv EPOC devices. Researchers measured classroom attention through brain-to-brain synchrony or frequency power. While differences in neural activity across classroom activities were noted, further investigation is needed for consistent results. Most studies focused on university students and had limited sample sizes, though they covered diverse study domains. Overall, while some preliminary results have been identified, there are several concerns regarding the neural measurements of attention used, contradictory findings, lack of verification, and limited sample sizes and techniques. Further studies are recommended to extend our understanding of neural evidence of attention in classroom environments.",
+      "resumen": "Classroom attention is a fundamental cognitive function that is crucial to effective learning and significantly influences academic performance. Recent advances in investigating neural correlates of attention in classroom environments provide insights into underlying neural mechanisms and potentially enhance educational outcomes. This paper presents a scoping review of empirical studies investigating neural activities associated with students’ attention in classroom environments. Based on the 16...",
+      "autores": [
+        "Hang Zeng",
+        "Xinmei Huang",
+        "Yelin Liu",
+        "Xiaojing Gu"
+      ],
+      "palabras_clave": [
+        "classroom",
+        "attention",
+        "neural mechanisms",
+        "educational neuroscience",
+        "EEG"
+      ],
+      "doi": "10.3390/brainsci15080860",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1686
+    },
+    {
+      "id": "35098109",
+      "titulo": "Keep Calm and Do Not Carry-Forward: Toward Sensor-Data Driven AI Agent to Enhance Human Learning",
+      "fecha_publicacion": "2022-01-12",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/35098109/",
+      "contenido_texto": "The integration of Multimodal Data (MMD) and embodied learning systems (such as Motion Based Educational Games, MBEG), can help learning researchers to better understand the synergy between students' interactions and their learning experiences. Unfolding the dynamics behind this important synergy can lead to the design of intelligent agents which leverage students' movements and support their learning. However, real-time use of student-generated MMD derived from their interactions with embodied learning systems (MBEG in our case) is challenging and remains under-explored due to its complexity (e.g., handle sensor-data and enable an AI agent to use them). To bridge this gap, we conducted an",
+      "resumen": "The integration of Multimodal Data (MMD) and embodied learning systems (such as Motion Based Educational Games, MBEG), can help learning researchers to better understand the synergy between students' interactions and their learning experiences. Unfolding the dynamics behind this important synergy can lead to the design of intelligent agents which leverage students' movements and support their learning. However, real-time use of student-generated MMD derived from their interactions with embodied ...",
+      "autores": [
+        "Kshitij Sharma",
+        "Serena Lee-Cultura",
+        "Michail Giannakos"
+      ],
+      "palabras_clave": [
+        "multi-modal data",
+        "sensors",
+        "educational technologies",
+        "learning analytics",
+        "motion-based games",
+        "AI agent"
+      ],
+      "doi": "10.3389/frai.2021.713176",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 698
+    },
+    {
+      "id": "34960538",
+      "titulo": "Conversational Agents: Goals, Technologies, Vision and Challenges",
+      "fecha_publicacion": "2021-12-17",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/34960538/",
+      "contenido_texto": "In recent years, conversational agents (CAs) have become ubiquitous and are a presence in our daily routines. It seems that the technology has finally ripened to advance the use of CAs in various domains, including commercial, healthcare, educational, political, industrial, and personal domains. In this study, the main areas in which CAs are successful are described along with the main technologies that enable the creation of CAs. Capable of conducting ongoing communication with humans, CAs are encountered in natural-language processing, deep learning, and technologies that integrate emotional aspects. The technologies used for the evaluation of CAs and publicly available datasets are outlined. In addition, several areas for future research are identified to address moral and security issues, given the current state of CA-related technological developments. The uniqueness of our review is that an overview of the concepts and building blocks of CAs is provided, and CAs are categorized according to their abilities and main application domains. In addition, the primary tools and datasets that may be useful for the development and evaluation of CAs of different categories are described. Finally, some thoughts and directions for future research are provided, and domains that may benefit from conversational agents are introduced.",
+      "resumen": "In recent years, conversational agents (CAs) have become ubiquitous and are a presence in our daily routines. It seems that the technology has finally ripened to advance the use of CAs in various domains, including commercial, healthcare, educational, political, industrial, and personal domains. In this study, the main areas in which CAs are successful are described along with the main technologies that enable the creation of CAs. Capable of conducting ongoing communication with humans, CAs are ...",
+      "autores": [
+        "Merav Allouch",
+        "Amos Azaria",
+        "Rina Azoulay"
+      ],
+      "palabras_clave": [
+        "smart environments",
+        "human–agent interaction",
+        "conversational agents"
+      ],
+      "doi": "10.3390/s21248448",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1345
+    },
+    {
+      "id": "38027864",
+      "titulo": "Net zero supply chain performance and industry 4.0 technologies: Past review and present introspective analysis for future research directions",
+      "fecha_publicacion": "2023-11-02",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/38027864/",
+      "contenido_texto": "Interest in applying Industry 4.0 technologies in supply chain operations has increased significantly due to the urgent need to combat climate change and achieve net-zero emissions. This study aims to thoroughly comprehend how Industry 4.0 technologies affect the efficiency of net-zero supply chains. To do so, the study systematically reviews the existing research using 68 academic papers that are thematically analysed and classified by potentials associated with Industry 4.0 in the context of net zero supply chain performance. The findings of this systematic literature review highlight the multifaceted role of Industry 4.0 technologies in achieving net-zero supply chain performance. However, the study also identifies challenges related to policy, technology, economy, and markets to harness these technologies effectively. A conceptual framework is proposed to help organizations strategically leverage Industry 4.0 technologies for sustainable supply chain performance. By identifying knowledge gaps, the review provides a roadmap for future research to explore the complex dynamics at the intersection of Industry 4.0 and sustainability. Practically, the study offers valuable insights for supply chain managers and policymakers on the opportunities and challenges associated with adopting Industry 4.0 technologies for sustainable practices. With the goal of achieving net-zero supply chain performance, this paper emphasizes the importance of a holistic, integrated approach to technology adoption and sustainability strategies.",
+      "resumen": "Interest in applying Industry 4.0 technologies in supply chain operations has increased significantly due to the urgent need to combat climate change and achieve net-zero emissions. This study aims to thoroughly comprehend how Industry 4.0 technologies affect the efficiency of net-zero supply chains. To do so, the study systematically reviews the existing research using 68 academic papers that are thematically analysed and classified by potentials associated with Industry 4.0 in the context of n...",
+      "autores": [
+        "Asmae El jaouhari",
+        "Jabir Arif",
+        "Ashutosh Samadhiya",
+        "Anil Kumar"
+      ],
+      "palabras_clave": [
+        "Industry 4.0",
+        "Net zero supply chain",
+        "Climate change",
+        "Sustainability",
+        "Performance",
+        "Systematic literature review"
+      ],
+      "doi": "10.1016/j.heliyon.2023.e21525",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1543
+    },
+    {
+      "id": "35384605",
+      "titulo": "RETRACTED ARTICLE: Eye tracking: empirical foundations for a minimal reporting guideline",
+      "fecha_publicacion": "2022-04-06",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/35384605/",
+      "contenido_texto": "In this paper, we present a review of how the various aspects of any study using an eye tracker (such as the instrument, methodology, environment, participant, etc.) affect the quality of the recorded eye-tracking data and the obtained eye-movement and gaze measures. We take this review to represent the empirical foundation for reporting guidelines of any study involving an eye tracker. We compare this empirical foundation to five existing reporting guidelines and to a database of 207 published eye-tracking studies. We find that reporting guidelines vary substantially and do not match with actual reporting practices. We end by deriving a minimal, flexible reporting guideline based on empirical research (Section “",
+      "resumen": "In this paper, we present a review of how the various aspects of any study using an eye tracker (such as the instrument, methodology, environment, participant, etc.) affect the quality of the recorded eye-tracking data and the obtained eye-movement and gaze measures. We take this review to represent the empirical foundation for reporting guidelines of any study involving an eye tracker. We compare this empirical foundation to five existing reporting guidelines and to a database of 207 published ...",
+      "autores": [
+        "Kenneth Holmqvist",
+        "Saga Lee Örbom",
+        "Ignace T. C. Hooge",
+        "Diederick C. Niehorster",
+        "Robert G. Alexander",
+        "Richard Andersson",
+        "Jeroen S. Benjamins",
+        "Pieter Blignaut",
+        "Anne-Marie Brouwer",
+        "Lewis L. Chuang",
+        "Kirsten A. Dalrymple",
+        "Denis Drieghe",
+        "Matt J. Dunn",
+        "Ulrich Ettinger",
+        "Susann Fiedler",
+        "Tom Foulsham",
+        "Jos N. van der Geest",
+        "Dan Witzner Hansen",
+        "Samuel B. Hutton",
+        "Enkelejda Kasneci",
+        "Alan Kingstone",
+        "Paul C. Knox",
+        "Ellen M. Kok",
+        "Helena Lee",
+        "Joy Yeonjoo Lee",
+        "Jukka M. Leppänen",
+        "Stephen Macknik",
+        "Päivi Majaranta",
+        "Susana Martinez-Conde",
+        "Antje Nuthmann",
+        "Marcus Nyström",
+        "Jacob L. Orquin",
+        "Jorge Otero-Millan",
+        "Soon Young Park",
+        "Stanislav Popelka",
+        "Frank Proudlock",
+        "Frank Renkewitz",
+        "Austin Roorda",
+        "Michael Schulte-Mecklenbeck",
+        "Bonita Sharif",
+        "Frederick Shic",
+        "Mark Shovman",
+        "Mervyn G. Thomas",
+        "Ward Venrooij",
+        "Raimondas Zemblys",
+        "Roy S. Hessels"
+      ],
+      "palabras_clave": [
+        "Eye movements",
+        "Eye tracking",
+        "Data quality",
+        "Reporting guidelines",
+        "Reporting standards",
+        "Reporting practices",
+        "Replicability",
+        "Reproducibility"
+      ],
+      "doi": "10.3758/s13428-021-01762-8",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 722
+    },
+    {
+      "id": "40503091",
+      "titulo": "Mobile eye-tracking and neuroimaging technologies reveal teaching and learning on the move: bibliometric mapping and content analysis",
+      "fecha_publicacion": "2025-05-23",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40503091/",
+      "contenido_texto": "Mobile psychophysiological technologies, such as portable eye tracking, electroencephalography, and functional near-infrared spectroscopy, are advancing ecologically valid findings in cognitive and educational neuroscience research. Staying informed on the field's current status and main themes requires continuous updates. Here, we conducted a bibliometric and text-based content analysis on 135 articles from Web of Science, specifically parsing publication trends, identifying prolific journals, authors, institutions, and countries, along with influential articles, and visualizing the characteristics of cooperation among authors, institutions, and countries. Using a keyword co-occurrence analysis, five clusters of research trends were identified: (i) cognitive and emotional processes, intelligent education, and motor learning; (ii) professional vision and collaborative learning; (iii) face-to-face social learning and real classroom learning; (iv) cognitive load and spatial learning; and (v) virtual reality-based learning, child learning, and technology-assisted special education. These trends illustrate a consistent growth in the use of portable technologies in education over the past 20 years and an emerging shift towards “naturalistic” approaches, with keywords such as “face-to-face” and “real-world” gaining prominence. These observations underscore the need to further generalize the current research to real-world classroom settings and call for interdisciplinary collaboration between researchers and educators. Also, combining multimodal technologies and conducting longitudinal studies will be essential for a comprehensive understanding of teaching and learning processes.",
+      "resumen": "Mobile psychophysiological technologies, such as portable eye tracking, electroencephalography, and functional near-infrared spectroscopy, are advancing ecologically valid findings in cognitive and educational neuroscience research. Staying informed on the field's current status and main themes requires continuous updates. Here, we conducted a bibliometric and text-based content analysis on 135 articles from Web of Science, specifically parsing publication trends, identifying prolific journals, ...",
+      "autores": [
+        "Qi Li",
+        "Yafeng Pan"
+      ],
+      "palabras_clave": [
+        "bibliometric analysis",
+        "portable EEG",
+        "mobile fNIRS",
+        "mobile eye tracking",
+        "ecologically valid education"
+      ],
+      "doi": "10.1093/psyrad/kkaf013",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1701
+    },
+    {
+      "id": "39275398",
+      "titulo": "Smart Classrooms: How Sensors and AI Are Shaping Educational Paradigms",
+      "fecha_publicacion": "2024-08-24",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/39275398/",
+      "contenido_texto": "The integration of advanced technologies is revolutionizing classrooms, significantly enhancing their intelligence, interactivity, and personalization. Central to this transformation are sensor technologies, which play pivotal roles. While numerous surveys summarize research progress in classrooms, few studies focus on the integration of sensor and AI technologies in developing smart classrooms. This systematic review classifies sensors used in smart classrooms and explores their current applications from both hardware and software perspectives. It delineates how different sensors enhance educational outcomes and the crucial role AI technologies play. The review highlights how sensor technology improves the physical classroom environment, monitors physiological and behavioral data, and is widely used to boost student engagements, manage attendance, and provide personalized learning experiences. Additionally, it shows that combining sensor software algorithms with AI technology not only enhances the data processing and analysis efficiency but also expands sensor capabilities, enriching their role in smart classrooms. The article also addresses challenges such as data privacy protection, cost, and algorithm optimization associated with emerging sensor technologies, proposing future research directions to advance educational sensor technologies.",
+      "resumen": "The integration of advanced technologies is revolutionizing classrooms, significantly enhancing their intelligence, interactivity, and personalization. Central to this transformation are sensor technologies, which play pivotal roles. While numerous surveys summarize research progress in classrooms, few studies focus on the integration of sensor and AI technologies in developing smart classrooms. This systematic review classifies sensors used in smart classrooms and explores their current applica...",
+      "autores": [
+        "Xiaochen Zhang",
+        "Yiran Ding",
+        "Xiaoyu Huang",
+        "Wujing Li",
+        "Liumei Long",
+        "Shiyao Ding"
+      ],
+      "palabras_clave": [
+        "smart classrooms",
+        "educational technology",
+        "sensors",
+        "artificial intelligence",
+        "machine learning"
+      ],
+      "doi": "10.3390/s24175487",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1364
+    },
+    {
+      "id": "40433357",
+      "titulo": "Wearables for tracking mental state in the classroom: ethical considerations from the literature and high school students",
+      "fecha_publicacion": "2025-05-13",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40433357/",
+      "contenido_texto": "Educational practice increasingly makes use of technology to improve teaching and learning. New wearable technology is being developed that measures mental states like attention and stress, through neurophysiological signals like electroencephalography (EEG), electrodermal activity (EDA) and heart rate. However, little is known about the ethical aspects of this technology. We provide an overview of current ethical considerations on such wearable technologies in classroom settings and analyze these critically. We distinguished three ethical angles to analyze new technologies: epistemic, principle-based, and Foucauldian. We focus on a Foucauldian analysis, outlining how such technologies affect power relationships and self-understanding, but also which responses people develop to evade power. In addition, a focus group of high school students was set up to identify young people's views on such wearable technology and to initiate a reflection on the theory-based ethical considerations. Our study shows that although wearables may provide information on learning and attention, and even though possible users are enthusiastic about the potential, there are several risks of applying such technologies in educational settings. These risks concern governance and surveillance, normalization and exclusion, placing technology before pedagogy, stimulating neoliberal values and quantified self-understanding, and possible negative impact on identity for those who think they are outside of the norm. High school students highlighted that people are not only subjected to new technologies, but also subject these technologies to their own goals. We end with a discussion on the perils of implementing new technologies, and provide an alternative to prohibition in the form of co-creating and educating. Any potential future implementation of mental state tracking technology is to be accompanied by normative discussions on legitimate aims, on rights, interests and needs of both pupils, teachers, and educational institutions, taking broader debates on what should count as a good pedagogical climate into account.",
+      "resumen": "Educational practice increasingly makes use of technology to improve teaching and learning. New wearable technology is being developed that measures mental states like attention and stress, through neurophysiological signals like electroencephalography (EEG), electrodermal activity (EDA) and heart rate. However, little is known about the ethical aspects of this technology. We provide an overview of current ethical considerations on such wearable technologies in classroom settings and analyze the...",
+      "autores": [
+        "Anke Snoek",
+        "Anne-Marie Brouwer",
+        "Ivo V. Stuldreher",
+        "Pim Haselager",
+        "Dorothee Horstkötter"
+      ],
+      "palabras_clave": [
+        "wearables",
+        "physiology",
+        "education",
+        "ethics",
+        "Foucault",
+        "empirical bioethics",
+        "mental state tracking"
+      ],
+      "doi": "10.3389/fnrgo.2025.1536781",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2121
+    },
+    {
+      "id": "35875415",
+      "titulo": "Opportunities and Limitations of Mobile Neuroimaging Technologies in Educational Neuroscience",
+      "fecha_publicacion": "2021-10-05",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/35875415/",
+      "contenido_texto": "As the field of educational neuroscience continues to grow, questions have emerged regarding the ecological validity and applicability of this research to educational practice. Recent advances in mobile neuroimaging technologies have made it possible to conduct neuroscientific studies directly in naturalistic learning environments. We propose that embedding mobile neuroimaging research in a cycle (Matusz, Dikker, Huth, & Perrodin, 2019), involving lab‐based, seminaturalistic, and fully naturalistic experiments, is well suited for addressing educational questions. With this review, we take a cautious approach, by discussing the valuable insights that can be gained from mobile neuroimaging technology, including electroencephalography and functional near‐infrared spectroscopy, as well as the challenges posed by bringing neuroscientific methods into the classroom. Research paradigms used alongside mobile neuroimaging technology vary considerably. To illustrate this point, studies are discussed with increasingly naturalistic designs. We conclude with several ethical considerations that should be taken into account in this unique area of research. Research on how the brain learns is typically done in a lab. Students perform a simplified learning task, alone, while their brain activity is recorded. However, this is a long way from learning in real complex classrooms with other students. In this article, we discuss innovations in mobile technology that allow investigating how brains learn in real classrooms, outside the lab. We also highlight recent studies that demonstrate how this approach may help in making research more relevant and useful for schools.",
+      "resumen": "As the field of educational neuroscience continues to grow, questions have emerged regarding the ecological validity and applicability of this research to educational practice. Recent advances in mobile neuroimaging technologies have made it possible to conduct neuroscientific studies directly in naturalistic learning environments. We propose that embedding mobile neuroimaging research in a cycle (Matusz, Dikker, Huth, & Perrodin, 2019), involving lab‐based, seminaturalistic, and fully naturalis...",
+      "autores": [
+        "Tieme W.P. Janssen",
+        "Jennie K. Grammer",
+        "Martin G. Bleichner",
+        "Chiara Bulgarelli",
+        "Ido Davidesco",
+        "Suzanne Dikker",
+        "Kaja K. Jasińska",
+        "Roma Siugzdaite",
+        "Eliana Vassena",
+        "Argiro Vatakis",
+        "Elana Zion‐Golumbic",
+        "Nienke van Atteveldt"
+      ],
+      "palabras_clave": [],
+      "doi": "10.1111/mbe.12302",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1676
+    },
+    {
+      "id": "38235460",
+      "titulo": "A Systematic Review of Visualization Techniques and Analysis Tools for Eye-Tracking in 3D Environments",
+      "fecha_publicacion": "2022-07-13",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/38235460/",
+      "contenido_texto": "This systematic literature review presents an update on developments in 3D visualization techniques and analysis tools for eye movement data in 3D environments. With the introduction of affordable and non-intrusive eye-tracking solutions to the mass market, access to users' gaze is now increasingly possible. As a result, the adoption of eye-tracking in virtual environments using head-mounted displays is expected to increase since the trend is to incorporate gaze tracking as part of new technical solutions. The systematic literature review presented in this paper was conducted using the Scopus database (using the period 2017 to 17th of May 2022), which after analysis, resulted in the inclusion of 15 recent publications with relevance in eye-tracking visualization techniques for 3D virtual scenes. First, this paper briefly describes the foundations of eye-tracking and traditional 2D visualization techniques. As background, we also list earlier 3D eye-tracking visualization techniques identified in a previous review. Next, the systematic literature review presents the method used to acquire the included papers and a description of these in terms of eye-tracking technology, observed stimuli, application context, and type of 3D gaze visualization techniques. We then discuss the overall findings, including opportunities, challenges, trends, and present ideas for future directions. Overall the results show that eye-tracking in immersive virtual environments is on the rise and that more research and developments are needed to create novel and improved technical solutions for 3D gaze analysis.",
+      "resumen": "This systematic literature review presents an update on developments in 3D visualization techniques and analysis tools for eye movement data in 3D environments. With the introduction of affordable and non-intrusive eye-tracking solutions to the mass market, access to users' gaze is now increasingly possible. As a result, the adoption of eye-tracking in virtual environments using head-mounted displays is expected to increase since the trend is to incorporate gaze tracking as part of new technical...",
+      "autores": [
+        "Veronica Sundstedt",
+        "Valeria Garro"
+      ],
+      "palabras_clave": [
+        "3D visualization",
+        "eye tracking",
+        "gaze",
+        "visual attention",
+        "virtual environments",
+        "systematic literature review"
+      ],
+      "doi": "10.3389/fnrgo.2022.910019",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1611
+    },
+    {
+      "id": "40587446",
+      "titulo": "TGEL-transformer: Fusing educational theories with deep learning for interpretable student performance prediction",
+      "fecha_publicacion": "2025-06-30",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40587446/",
+      "contenido_texto": "With the integration of educational technology and artificial intelligence, personalized learning has become increasingly important. However, traditional educational data mining methods struggle to effectively integrate heterogeneous feature data and represent complex learning interaction processes, while existing deep learning models lack educational theory guidance, resulting in insufficient interpretability. To address these challenges, this study proposes the TGEL-Transformer (Theory-Guided Educational Learning Transformer) framework, which integrates multiple intelligence theory and social cognitive theory, featuring three innovations: a dual-channel feature processing module that integrates cognitive, affective, and environmental dimension features; a theory-guided four-head attention mechanism that models educational interaction dynamics; and an interpretable prediction layer that provides theoretical support for educational interventions. Using a dataset of 6,608 students, TGEL-Transformer achieved RMSE = 1.87 and R",
+      "resumen": "With the integration of educational technology and artificial intelligence, personalized learning has become increasingly important. However, traditional educational data mining methods struggle to effectively integrate heterogeneous feature data and represent complex learning interaction processes, while existing deep learning models lack educational theory guidance, resulting in insufficient interpretability. To address these challenges, this study proposes the TGEL-Transformer (Theory-Guided ...",
+      "autores": [
+        "Yuhao Gong",
+        "Fei Wang",
+        "Yuchen Zhang",
+        "Jiaqi Geng",
+        "Issa Atoum",
+        "Issa Atoum",
+        "Issa Atoum",
+        "Issa Atoum"
+      ],
+      "palabras_clave": [],
+      "doi": "10.1371/journal.pone.0327481",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1039
+    },
+    {
+      "id": "37361782",
+      "titulo": "Exploring quality attributes of smart classrooms from the perspectives of academics",
+      "fecha_publicacion": "2023-03-24",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/37361782/",
+      "contenido_texto": "The purpose of this study is to explore attributes that influence the quality of smart classrooms from the perspective of higher education teachers. Relying on a purposive sample of 31 academicians from Gulf Cooperation Council (GCC) countries, the study identifies themes related to quality attributes of technology platforms and social interactions. These attributes are user security, educational intelligence, technology accessibility, system diversity, system interconnectivity, system simplicity, system sensitivity, system adaptability and platform affordability. The study identifies management procedures, educational policies, and administrative practices that enact, engineer, enable, and enhance these attributes in smart classrooms. The findings also highlight strategy-oriented planning and cause-driven transformation as the main smart classroom contexts influencing the quality of education among interviewees. With insights from the interviews, this article discusses some theoretical and practical implications of the study, research limitations, and potential future research directions.",
+      "resumen": "The purpose of this study is to explore attributes that influence the quality of smart classrooms from the perspective of higher education teachers. Relying on a purposive sample of 31 academicians from Gulf Cooperation Council (GCC) countries, the study identifies themes related to quality attributes of technology platforms and social interactions. These attributes are user security, educational intelligence, technology accessibility, system diversity, system interconnectivity, system simplicit...",
+      "autores": [
+        "Aisha M. Alfoudari",
+        "Christopher M. Durugbo",
+        "Fairouz M. Aldhmour"
+      ],
+      "palabras_clave": [
+        "Smart classrooms",
+        "Higher education teachers",
+        "Quality",
+        "Change",
+        "Technological dimensions",
+        "Social dimensions",
+        "Smart learning"
+      ],
+      "doi": "10.1007/s10639-022-11452-3",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1106
+    },
+    {
+      "id": "40949345",
+      "titulo": "The neural impact of editing on viewer narrative cognition in virtual reality films: eye-tracking insights into neural mechanisms",
+      "fecha_publicacion": "2025-08-29",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40949345/",
+      "contenido_texto": "The development of virtual reality (VR) films requires novel editing strategies to optimize narrative cognition in immersive environments. While traditional film editing guides attention through controlled sequences of shots, the interactive nature of VR disrupts linear storytelling, challenging creators to balance emotional experience and spatial coherence. By combining eye-tracking technology with neuroscientific findings, this study aims to investigate how different editing techniques in virtual reality (VR) films affect viewers’ narrative cognition, focusing on visual attention, emotional experience and cognitive load, and to optimize VR film editing strategies through a neurocognitive lens. A controlled experiment with 42 participants was conducted using three versions of a VR movie: an unedited movie, a hard cut edited movie, and a dissolve-transition edited movie. Eye-tracking metrics were recorded using the HTC Vive Pro Eye headset, and emotional experiences were assessed using post-viewing questionnaires. Data were analyzed using SPSS and visualized using heat maps and trajectory maps. The unedited movie (F1) elicited the highest visual attention (TDF: Unedited VR films promote emotional coherence driven by the amygdala and maintain attention stability mediated by the prefrontal cortex, which enhances immersive narrative cognition. In contrast, editing techniques prioritize cognitive efficiency at the expense of emotional experience. To maintain immersion, filmmakers should focus on seamless transitions, while strategically using edits to direct attention in the complex 360° environment of VR. These findings contribute to neurocinematic theory by connecting the neural dynamics induced by editing with behavioral outcomes, offering practical insights for VR content creation.",
+      "resumen": "The development of virtual reality (VR) films requires novel editing strategies to optimize narrative cognition in immersive environments. While traditional film editing guides attention through controlled sequences of shots, the interactive nature of VR disrupts linear storytelling, challenging creators to balance emotional experience and spatial coherence. By combining eye-tracking technology with neuroscientific findings, this study aims to investigate how different editing techniques in virt...",
+      "autores": [
+        "Qiaoling Zou",
+        "Wanyu Zheng",
+        "Zishun Su",
+        "Li Zhang",
+        "Ziqing Zhuo",
+        "Dongning Li"
+      ],
+      "palabras_clave": [
+        "virtual reality",
+        "eye-tracking technology",
+        "film editing",
+        "narrative cognition",
+        "visual behavior",
+        "neurocinematics"
+      ],
+      "doi": "10.3389/fpsyg.2025.1584250",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1812
+    },
+    {
+      "id": "40315250",
+      "titulo": "Novel insights into rural spatial design: A bio-behavioral study employing eye-tracking and electrocardiography measures",
+      "fecha_publicacion": "2025-05-02",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40315250/",
+      "contenido_texto": "In order to objectively assess the effectiveness of rural space design on the affective dimension, this study utilized eye-tracking and electrocardiogram (ECG) monitoring techniques to quantify users’ visual attention and emotional responses and to assess the impact of rural design on users’ affective experience. The results show that incorporating natural elements and cultural features into the design enhances the values of the subjects’ pupil diameter change rate, Heart Rate Variability Index (HRV), subjective evaluation and reduces their Saccade Velocity Average. The experimental results not only verify the application value of eye tracking and ECG monitoring techniques in assessing the design effect of rural space, but also provide a scientific assessment method based on the user’s physiological and emotional responses, thus providing a strong support for the optimization of rural space design.",
+      "resumen": "In order to objectively assess the effectiveness of rural space design on the affective dimension, this study utilized eye-tracking and electrocardiogram (ECG) monitoring techniques to quantify users’ visual attention and emotional responses and to assess the impact of rural design on users’ affective experience. The results show that incorporating natural elements and cultural features into the design enhances the values of the subjects’ pupil diameter change rate, Heart Rate Variability Index ...",
+      "autores": [
+        "Minqi Shi",
+        "Ruili Wang",
+        "Lei Zhang"
+      ],
+      "palabras_clave": [],
+      "doi": "10.1371/journal.pone.0322301",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 911
+    },
+    {
+      "id": "37255844",
+      "titulo": "E-learning enhancement through educational data mining with Covid-19 outbreak period in backdrop: A review",
+      "fecha_publicacion": "2023-05-19",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/37255844/",
+      "contenido_texto": "E-learning is fast becoming an integral part of the teaching- learning process, particularly after the outbreak of Covid-19 pandemic. Educational institutions across the globe are striving to enhance their e-learning instructional mechanism in accordance with the aspirations of present-day students who are widely using numerous technological tools — computers, tablets, mobiles, and Internet for educational purposes. In the wake of the evident incorporation of e-learning into the educational process, research related to the application of Educational Data Mining (EDM) techniques for enhancing e-learning systems has gained signiﬁcance in recent times. The various data mining techniques applied by researchers to study hidden trends or patterns in educational data can provide valuable insights for educational institutions in terms of making the learning process adaptive to student needs. The insights can help the institutions achieve their ultimate goal of improving student academic performance in technology-assisted learning systems of the modern world. This review paper aims to comprehend EDM’s role in enhancing e-learning environments with reference to commonly-used techniques, along with student performance prediction, the impact of Covid-19 pandemic on e-learning and priority e-learning focus areas in the future.",
+      "resumen": "E-learning is fast becoming an integral part of the teaching- learning process, particularly after the outbreak of Covid-19 pandemic. Educational institutions across the globe are striving to enhance their e-learning instructional mechanism in accordance with the aspirations of present-day students who are widely using numerous technological tools — computers, tablets, mobiles, and Internet for educational purposes. In the wake of the evident incorporation of e-learning into the educational proc...",
+      "autores": [
+        "Kudratdeep Aulakh",
+        "Rajendra Kumar Roul",
+        "Manisha Kaushal"
+      ],
+      "palabras_clave": [
+        "Educational data mining",
+        "E-learning systems",
+        "Educational data",
+        "Student performance prediction",
+        "Covid-19 pan- demic"
+      ],
+      "doi": "10.1016/j.ijedudev.2023.102814",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1335
+    },
+    {
+      "id": "37850726",
+      "titulo": "Validation of an Open Source, Remote Web-based Eye-tracking Method (WebGazer) for Research in Early Childhood",
+      "fecha_publicacion": "2023-10-18",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/37850726/",
+      "contenido_texto": "Measuring eye movements remotely via the participant’s webcam promises to be an attractive methodological addition to in-person eye-tracking in the lab. However, there is a lack of systematic research comparing remote web-based eye-tracking with in-lab eye-tracking in young children. We report a multi-lab study that compared these two measures in an anticipatory looking task with toddlers using WebGazer.js and jsPsych. Results of our remotely tested sample of 18–27-month-old toddlers (",
+      "resumen": "Measuring eye movements remotely via the participant’s webcam promises to be an attractive methodological addition to in-person eye-tracking in the lab. However, there is a lack of systematic research comparing remote web-based eye-tracking with in-lab eye-tracking in young children. We report a multi-lab study that compared these two measures in an anticipatory looking task with toddlers using WebGazer.js and jsPsych. Results of our remotely tested sample of 18–27-month-old toddlers (",
+      "autores": [
+        "Adrian Steffan",
+        "Lucie Zimmer",
+        "Natalia Arias-Trejo",
+        "Manuel Bohn",
+        "Rodrigo Dal Ben",
+        "Marco A. Flores-Coronado",
+        "Laura Franchin",
+        "Isa Garbisch",
+        "Charlotte Grosse Wiesmann",
+        "J. Kiley Hamlin",
+        "Naomi Havron",
+        "Jessica F. Hay",
+        "Tone K. Hermansen",
+        "Krisztina V. Jakobsen",
+        "Steven Kalinke",
+        "Eon-Suk Ko",
+        "Louisa Kulke",
+        "Julien Mayor",
+        "Marek Meristo",
+        "David Moreau",
+        "Seongmin Mun",
+        "Julia Prein",
+        "Hannes Rakoczy",
+        "Katrin Rothmaler",
+        "Daniela Santos Oliveira",
+        "Elizabeth A. Simpson",
+        "Sylvain Sirois",
+        "Eleanor S. Smith",
+        "Karin Strid",
+        "Anna-Lena Tebbe",
+        "Maleen Thiele",
+        "Francis Yuen",
+        "Tobias Schuwerk"
+      ],
+      "palabras_clave": [
+        "Eye-tracking",
+        "Web-based eye-tracking",
+        "Anticipatory looking",
+        "Toddlers",
+        "Method Validation"
+      ],
+      "doi": "10.1111/infa.12564",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 490
+    },
+    {
+      "id": "36733854",
+      "titulo": "Artificial intelligence technologies and compassion in healthcare: A systematic scoping review",
+      "fecha_publicacion": "2023-01-17",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/36733854/",
+      "contenido_texto": "Advances in artificial intelligence (AI) technologies, together with the availability of big data in society, creates uncertainties about how these developments will affect healthcare systems worldwide. Compassion is essential for high-quality healthcare and research shows how prosocial caring behaviors benefit human health and societies. However, the possible association between AI technologies and compassion is under conceptualized and underexplored. The aim of this scoping review is to provide a comprehensive depth and a balanced perspective of the emerging topic of AI technologies and compassion, to inform future research and practice. The review questions were: How is compassion discussed in relation to AI technologies in healthcare? How are AI technologies being used to enhance compassion in healthcare? What are the gaps in current knowledge and unexplored potential? What are the key areas where AI technologies could support compassion in healthcare? A systematic scoping review following five steps of Joanna Briggs Institute methodology. Presentation of the scoping review conforms with PRISMA-ScR (Preferred Reporting Items for Systematic reviews and Meta-Analyses extension for Scoping Reviews). Eligibility criteria were defined according to 3 concept constructs (AI technologies, compassion, healthcare) developed from the literature and informed by medical subject headings (MeSH) and key words for the electronic searches. Sources of evidence were Web of Science and PubMed databases, articles published in English language 2011–2022. Articles were screened by title/abstract using inclusion/exclusion criteria. Data extracted (author, date of publication, type of article, aim/context of healthcare, key relevant findings, country) was charted using data tables. Thematic analysis used an inductive-deductive approach to generate code categories from the review questions and the data. A multidisciplinary team assessed themes for resonance and relevance to research and practice. Searches identified 3,124 articles. A total of 197 were included after screening. The number of articles has increased over 10 years (2011, There is an association between AI technologies and compassion in healthcare and interest in this association has grown internationally over the last decade. In a range of healthcare contexts, AI technologies are being used to enhance empathetic awareness; empathetic response and relational behavior; communication skills; health coaching; therapeutic interventions; moral development learning; clinical knowledge and clinical assessment; healthcare quality assessment; therapeutic bond and therapeutic alliance; and to provide health information and advice. The findings inform a reconceptualization of compassion as a In a complex adaptive system such as healthcare, human-AI intelligent caring will need to be implemented, not as an ideology, but through strategic choices, incentives, regulation, professional education, and training, as well as through joined up thinking about human-AI intelligent caring. Research funders can encourage research and development into the topic of AI technologies and compassion as a system of human-AI intelligent caring. Educators, technologists, and health professionals can inform themselves about the system of human-AI intelligent caring.",
+      "resumen": "Advances in artificial intelligence (AI) technologies, together with the availability of big data in society, creates uncertainties about how these developments will affect healthcare systems worldwide. Compassion is essential for high-quality healthcare and research shows how prosocial caring behaviors benefit human health and societies. However, the possible association between AI technologies and compassion is under conceptualized and underexplored. The aim of this scoping review is to provid...",
+      "autores": [
+        "Elizabeth Morrow",
+        "Teodor Zidaru",
+        "Fiona Ross",
+        "Cindy Mason",
+        "Kunal D. Patel",
+        "Melissa Ream",
+        "Rich Stockley"
+      ],
+      "palabras_clave": [
+        "artificial intelligence (AI)",
+        "compassion",
+        "compassionate healthcare",
+        "empathy",
+        "healthcare technology"
+      ],
+      "doi": "10.3389/fpsyg.2022.971044",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 3333
+    },
+    {
+      "id": "39931308",
+      "titulo": "Looking at Social Interactions in Medical Education with Dual Eye-Tracking Technology: A Scoping Review",
+      "fecha_publicacion": "2024-12-18",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/39931308/",
+      "contenido_texto": "Social interactions are fundamental to effective medical practice, yet assessing these complex dynamics in educational settings remains challenging. This review critically examines the emerging use of dual eye-tracking technology as a novel method to quantify, analyze, and enhance social interactions within medical education contexts. We performed a scoping review of the literature, focusing on studies that utilized dual eye-tracking within medical education contexts. Our search included multiple databases and journals. We extracted information on technical setups, areas of application, participant characteristics, dual eye-tracking metrics, and main findings. Ten studies published between 2012 and 2021 met the inclusion criteria, with 90% utilizing dual screen-based- and 10% dual mobile eye-tracking. All studies were conducted in the context of surgical training, primarily focusing on laparoscopic surgery. We identified two main applications of dual eye-tracking: (1) as an educational Dual eye-tracking offers a promising technology for enhancing medical education by providing high-resolution, real-time data on social interactions. However, current research is limited by small sample sizes, outdated technology, and a narrow focus on surgical contexts. We discuss the broader implications and potential for medical education research and practice.",
+      "resumen": "Social interactions are fundamental to effective medical practice, yet assessing these complex dynamics in educational settings remains challenging. This review critically examines the emerging use of dual eye-tracking technology as a novel method to quantify, analyze, and enhance social interactions within medical education contexts. We performed a scoping review of the literature, focusing on studies that utilized dual eye-tracking within medical education contexts. Our search included multipl...",
+      "autores": [
+        "Johannes Lorenz",
+        "Juliane Zevano",
+        "Nils Otto",
+        "Bertrand Schneider",
+        "Cihan Papan",
+        "Markus Missler",
+        "Dogus Darici",
+        "Irene González-Díez",
+        "Lina Kaminskiene",
+        "Bin Zheng",
+        "Bin Zheng",
+        "Masahiro Sugimoto"
+      ],
+      "palabras_clave": [
+        "Eye-Tracking",
+        "Dual Eye-Tracking",
+        "Dual mobile Eye-Tracking",
+        "Scoping Review",
+        "Medical Education"
+      ],
+      "doi": "10.12688/mep.20577.2",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1366
+    },
+    {
+      "id": "37361794",
+      "titulo": "“Extending the Technology Acceptance Model (TAM) to Predict University Students’ Intentions to Use Metaverse-Based Learning Platforms”",
+      "fecha_publicacion": "2023-04-28",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/37361794/",
+      "contenido_texto": "Metaverse, which combines a number of information technologies, is the Internet of the future. A media for immersive learning, metaverse could set future educational trends and lead to significant reform in education. Although the metaverse has the potential to improve the effectiveness of online learning experiences, metaverse-based educational implementations are still in their infancy. Additionally, what factors impact higher education students’ adoption of the educational metaverse remains unclear. Consequently, the aim of this study is to explore the main factors that affect higher education students’ behavioral intentions to adopt metaverse technology for education. This study has proposed an extended Technology Acceptance Model (TAM) to achieve this aim. The novelty of this study resides in its conceptual model, which incorporates both technological, personal, and inhibiting/enabling factors. The empirical data were collected via online questionnaires from 574 students in both private and public universities in Jordan. Based on the PLS-SEM analysis, the study identifies perceived usefulness, personal innovativeness in IT, and perceived enjoyment as key enablers of students’ behavioral intentions to adopt the metaverse. Additionally, perceived cyber risk is found as the main inhibitor of students’ metaverse adoption intentions. Surprisingly, the effect of perceived ease of use on metaverse adoption intentions is found to be insignificant. Furthermore, it is found that self-efficacy, personal innovativeness, and perceived cyber risk are the main determinants of perceived usefulness and perceived ease of use. While the findings of this study contribute to the extension of the TAM model, the practical value of these findings is significant since they will help educational authorities understand each factor’s role and enable them to plan their future strategies.",
+      "resumen": "Metaverse, which combines a number of information technologies, is the Internet of the future. A media for immersive learning, metaverse could set future educational trends and lead to significant reform in education. Although the metaverse has the potential to improve the effectiveness of online learning experiences, metaverse-based educational implementations are still in their infancy. Additionally, what factors impact higher education students’ adoption of the educational metaverse remains u...",
+      "autores": [
+        "Ahmad Samed Al-Adwan",
+        "Na Li",
+        "Amer Al-Adwan",
+        "Ghazanfar Ali Abbasi",
+        "Nour Awni Albelbisi",
+        "Akhmad Habibi"
+      ],
+      "palabras_clave": [
+        "Metaverse",
+        "Higher education",
+        "TAM",
+        "Cyber risks",
+        "Enjoyment",
+        "Personal innovativeness",
+        "Self-efficacy"
+      ],
+      "doi": "10.1007/s10639-023-11816-3",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1896
+    },
+    {
+      "id": "40438897",
+      "titulo": "What’s In Your Kit? Mental Health Technology Kits for Depression Self-Management",
+      "fecha_publicacion": "2025-04-25",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40438897/",
+      "contenido_texto": "This paper characterizes the mental health technology “kits” of individuals managing depression: the specific technologies on their digital devices and physical items in their environments that people turn to as part of their mental health management. We interviewed 28 individuals living across the United States who use bundles of connected tools for both individual and collaborative mental health activities. We contribute to the HCI community by conceptualizing these tool assemblages that people managing depression have constructed over time. We detail categories of tools, describe kit characteristics (intentional, adaptable, available), and present participant ideas for future mental health support technologies. We then discuss what a mental health technology kit perspective means for researchers and designers and describe design principles (building within current toolkits; creating new tools from current self-management strategies; and identifying gaps in people’s current kits) to support depression self-management across an evolving set of tools.",
+      "resumen": "This paper characterizes the mental health technology “kits” of individuals managing depression: the specific technologies on their digital devices and physical items in their environments that people turn to as part of their mental health management. We interviewed 28 individuals living across the United States who use bundles of connected tools for both individual and collaborative mental health activities. We contribute to the HCI community by conceptualizing these tool assemblages that peopl...",
+      "autores": [
+        "Eleanor R. Burgess",
+        "David C. Mohr",
+        "Sean A. Munson",
+        "Madhu C. Reddy"
+      ],
+      "palabras_clave": [
+        "Mental health",
+        "depression",
+        "technology kit",
+        "technology bundle",
+        "self-management",
+        "tool",
+        "toolkit",
+        "design principles"
+      ],
+      "doi": "10.1145/3706598.3713585",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1067
+    },
+    {
+      "id": "40918752",
+      "titulo": "Integrating Robotics in Hospital and Home Education: A Systematic Review of Innovative Teaching Practices",
+      "fecha_publicacion": "2025-09-01",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40918752/",
+      "contenido_texto": "This paper presents a systematic literature review (SLR) on integration of robotics in hospitals and home-based educational settings. These schools provide essential educational environments that uphold children’s right to education during prolonged illness. The review explores flexible didactic design, time adaptation, and personalized teaching approaches that are crucial in these contexts. It also examines how digital technologies—specifically coding and educational robotics—enhance pediatric educational experiences, reduce isolation, and improve psychological and social well-being. Coding promotes computational thinking and soft skills, while robotics fosters creativity and leadership, making hospital learning empowering and engaging. A comprehensive search, following the PRISMA framework, was conducted across Scopus, Web of Science, JSTOR, ERIC, and Google Scholar, to identify peer-reviewed studies published between 2010 and 2023. Inclusion criteria targeted studies on robotics in hospital or home education. Grey literature, non-peer-reviewed studies, and research unrelated to non-standard schooling contexts were excluded. Out of 1,500 articles, 30 met the inclusion criteria and were analyzed across four domains: research types and sample profiles, teaching methodologies, technological tools, and skill development. Findings showed that robotics supports educational continuity, fosters engagement, and develops critical skills such as problem-solving, creativity, and leadership. It also reduces social isolation and enhances emotional well-being through interactive, personalized learning. Despite promising results, however, gaps remain, particularly regarding adolescent needs and long-term impacts. This study offers a foundational synthesis for future research and practical applications, emphasizing robotics’ transformative potential in inclusive, future-oriented learning for children in non-conventional settings. It deepens understanding of how robotics addresses educational challenges and provides a base for continued research.",
+      "resumen": "This paper presents a systematic literature review (SLR) on integration of robotics in hospitals and home-based educational settings. These schools provide essential educational environments that uphold children’s right to education during prolonged illness. The review explores flexible didactic design, time adaptation, and personalized teaching approaches that are crucial in these contexts. It also examines how digital technologies—specifically coding and educational robotics—enhance pediatric ...",
+      "autores": [
+        "Federica Pelizzari",
+        "Simone Rocco",
+        "Simona Ferrari"
+      ],
+      "palabras_clave": [
+        "Hospital education",
+        "home schooling",
+        "K-12, educational robotics",
+        "systematic review"
+      ],
+      "doi": "10.5334/cie.156",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2066
+    },
+    {
+      "id": "39062383",
+      "titulo": "The Impact of Color Cues on the Learning Performance in Video Lectures",
+      "fecha_publicacion": "2024-07-02",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/39062383/",
+      "contenido_texto": "This study explores the learning effects of color cues in video lectures and their underlying mechanisms. With the rapid growth of online education, lifelong learning, and blended learning, video lectures have become integral to teaching and learning. Color, a crucial element in visual design, directs attention, organizes content, and integrates information. Evaluating 78 college students, we assessed learning performance by comparing video content with no-color, single-color, and multi-color cues using eye-tracking technology and cognitive load scales. Results indicate that students viewing videos with color cues demonstrated better retention and transfer test performance, while absence or excess of color cues increased cognitive load. These findings have practical implications for video producers and provide a theoretical foundation for enhancing learners’ viewing experience and overall effectiveness. This study not only offers an in-depth analysis of color cue utilization in video lectures, highlighting their positive impact on learning outcomes but also introduces fresh perspectives for educational technology and cognitive psychology research. Future investigations should consider color cue effects in diverse cultural contexts and subject areas, exploring varied strategies to optimize the learning experience.",
+      "resumen": "This study explores the learning effects of color cues in video lectures and their underlying mechanisms. With the rapid growth of online education, lifelong learning, and blended learning, video lectures have become integral to teaching and learning. Color, a crucial element in visual design, directs attention, organizes content, and integrates information. Evaluating 78 college students, we assessed learning performance by comparing video content with no-color, single-color, and multi-color cu...",
+      "autores": [
+        "Linwei She",
+        "Zhiguo Wang",
+        "Xiaohui Tao",
+        "Liqi Lai"
+      ],
+      "palabras_clave": [
+        "color cues",
+        "video lectures",
+        "eye tracking"
+      ],
+      "doi": "10.3390/bs14070560",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1334
+    },
+    {
+      "id": "40723737",
+      "titulo": "Mobile Reading Attention of College Students in Different Reading Environments: An Eye-Tracking Study",
+      "fecha_publicacion": "2025-07-14",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40723737/",
+      "contenido_texto": "With the widespread adoption of mobile reading across diverse scenarios, understanding environmental impacts on attention has become crucial for reading performance optimization. Building upon this premise, the study examined the impacts of different reading environments on attention during mobile reading, utilizing a mixed-methods approach that combined eye-tracking experiments with semi-structured interviews. Thirty-two college students participated in the study. Quantitative attention metrics, including total fixation duration and fixation count, were collected through eye-tracking, while qualitative data regarding perceived environmental influences were obtained through interviews. The results indicated that the impact of different environments on mobile reading attention varies significantly, as this variation is primarily attributable to environmental complexity and individual interest. Environments characterized by multisensory inputs or dynamic disturbances, such as fluctuating noise and visual motion, were found to induce greater attentional dispersion compared to monotonous, low-variation environments. Notably, more complex potential task-like disturbances (e.g., answering calls, conversations) were found to cause the greatest distraction. Moreover, stimuli aligned with an individual’s interests were more likely to divert attention compared to those that did not. These findings contribute methodological insights for optimizing mobile reading experiences across diverse environmental contexts.",
+      "resumen": "With the widespread adoption of mobile reading across diverse scenarios, understanding environmental impacts on attention has become crucial for reading performance optimization. Building upon this premise, the study examined the impacts of different reading environments on attention during mobile reading, utilizing a mixed-methods approach that combined eye-tracking experiments with semi-structured interviews. Thirty-two college students participated in the study. Quantitative attention metrics...",
+      "autores": [
+        "Siwei Xu",
+        "Mingyu Xu",
+        "Qiyao Kang",
+        "Xiaoqun Yuan"
+      ],
+      "palabras_clave": [
+        "reading environment",
+        "mobile reading",
+        "attention",
+        "eye-tracking experiments"
+      ],
+      "doi": "10.3390/bs15070953",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1526
+    },
+    {
+      "id": "38855256",
+      "titulo": "A review on cultivating effective learning: synthesizing educational theories and virtual reality for enhanced educational experiences",
+      "fecha_publicacion": "2024-05-23",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/38855256/",
+      "contenido_texto": "Immersive technology, especially virtual reality (VR), transforms education. It offers immersive and interactive learning experiences. This study presents a systematic review focusing on VR’s integration with educational theories in higher education. The review evaluates the literature on VR applications combined with pedagogical frameworks. It aims to identify effective strategies for enhancing educational experiences through VR. The process involved analyzing studies about VR and educational theories, focusing on methodologies, outcomes, and effectiveness. Findings show that VR improves learning outcomes when aligned with theories such as constructivism, experiential learning, and collaborative learning. These integrations offer personalized, immersive, and interactive learning experiences. The study highlights the importance of incorporating educational principles into VR application development. It suggests a promising direction for future research and implementation in education. This approach aims to maximize VR’s pedagogical value, enhancing learning outcomes across educational settings.",
+      "resumen": "Immersive technology, especially virtual reality (VR), transforms education. It offers immersive and interactive learning experiences. This study presents a systematic review focusing on VR’s integration with educational theories in higher education. The review evaluates the literature on VR applications combined with pedagogical frameworks. It aims to identify effective strategies for enhancing educational experiences through VR. The process involved analyzing studies about VR and educational t...",
+      "autores": [
+        "Fatma Mallek",
+        "Tehseen Mazhar",
+        "Syed Faisal Abbas Shah",
+        "Yazeed Yasin Ghadi",
+        "Habib Hamam"
+      ],
+      "palabras_clave": [
+        "Immersive technology",
+        "Augmented reality",
+        "Education sector",
+        "Virtual reality",
+        "Education technology",
+        "Teaching",
+        "Algorithms and analysis",
+        "Computer network and communication",
+        "Autonomous system",
+        "Embedded computing"
+      ],
+      "doi": "10.7717/peerj-cs.2000",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1111
+    },
+    {
+      "id": "39606787",
+      "titulo": "Neural speech tracking and auditory attention decoding in everyday life",
+      "fecha_publicacion": "2024-11-13",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/39606787/",
+      "contenido_texto": "In our complex world, the auditory system plays a crucial role in perceiving and processing our environment. Humans are able to segment and stream concurrent auditory objects, allowing them to focus on specific sounds, such as speech, and suppress irrelevant auditory objects. The attentional enhancement or suppression of sound processing is evident in neural data through a phenomenon called neural speech tracking. Previous studies have identified correlates of neural speech tracking in electroencephalography (EEG) data, but EEG measures are susceptible to motion artefacts, and the association between neural data and auditory objects is vulnerable to distraction. The current study investigated EEG-based auditory attention decoding in realistic everyday scenarios. N=20 participants were exposed to the sound of a busy cafeteria or walked along busy and quiet streets while listening to one or two simultaneous speech streams. We also investigated the robustness of neural speech tracking estimates within subjects. Linear decoding models were used to determine the magnitude of neural speech tracking. The results confirmed that neural speech tracking was strongest in single speaker scenarios. In dual speaker conditions, there was significantly stronger neural speech tracking for the attended speaker compared to the ignored speaker, even in complex environments such as a busy cafeteria or outdoor settings. In conclusion, EEG-based attention decoding is feasible in highly complex and realistic everyday conditions while humans behave naturally.",
+      "resumen": "In our complex world, the auditory system plays a crucial role in perceiving and processing our environment. Humans are able to segment and stream concurrent auditory objects, allowing them to focus on specific sounds, such as speech, and suppress irrelevant auditory objects. The attentional enhancement or suppression of sound processing is evident in neural data through a phenomenon called neural speech tracking. Previous studies have identified correlates of neural speech tracking in electroen...",
+      "autores": [
+        "Lisa Straetmans",
+        "Kamil Adiloglu",
+        "Stefan Debener"
+      ],
+      "palabras_clave": [
+        "mobile EEG",
+        "speech envelope tracking",
+        "auditory attention decoding",
+        "distraction",
+        "movement"
+      ],
+      "doi": "10.3389/fnhum.2024.1483024",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1559
+    },
+    {
+      "id": "40558367",
+      "titulo": "Brain-Inspired Multisensory Learning: A Systematic Review of Neuroplasticity and Cognitive Outcomes in Adult Multicultural and Second Language Acquisition",
+      "fecha_publicacion": "2025-06-12",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40558367/",
+      "contenido_texto": "Background: Multicultural education and second-language acquisition engaged neural networks, supporting executive function, memory, and social cognition in adulthood, represent powerful forms of brain-inspired multisensory learning. The neuroeducational framework integrates neuroscience with pedagogical practice to understand how linguistically and culturally rich environments drive neuroplasticity and cognitive adaptation in adult learners. Objective: This systematic review synthesizes findings from 80 studies examining neuroplasticity and cognitive outcomes in adults undergoing multicultural and second-language acquisition, focusing on underlying neural mechanisms and educational effectiveness. Methods: The analysis included randomized controlled trials and longitudinal studies employing diverse neuroimaging techniques (fMRI, MEG, DTI) to assess structural and functional brain network changes. Interventions varied in terms of immersion intensity (ranging from limited classroom contact to complete environmental immersion), multimodal approaches (integrating visual, auditory, and kinesthetic elements), feedback mechanisms (immediate vs. delayed, social vs. automated), and learning contexts (formal instruction, naturalistic acquisition, and technology-enhanced environments). Outcomes encompassed cognitive domains (executive function, working memory, attention) and socio-emotional processes (empathy, cultural adaptation). Results: Strong evidence demonstrates that multicultural and second-language acquisition induce specific neuroplastic adaptations, including enhanced connectivity between language and executive networks, increased cortical thickness in frontal–temporal regions, and white matter reorganization supporting processing efficiency. These neural changes are correlated with significant improvements in working memory, attentional control, and cognitive flexibility. Immersion intensity, multimodal design features, learning context, and individual differences, including age and sociocultural background, moderate the effectiveness of interventions across adult populations. Conclusions: Adult multicultural and second-language acquisition represents a biologically aligned educational approach that leverages natural neuroplastic mechanisms to enhance cognitive resilience. Findings support the design of interventions that engage integrated neural networks through rich, culturally relevant environments, with significant implications for cognitive health across the adult lifespan and for evidence-based educational practice.",
+      "resumen": "Background: Multicultural education and second-language acquisition engaged neural networks, supporting executive function, memory, and social cognition in adulthood, represent powerful forms of brain-inspired multisensory learning. The neuroeducational framework integrates neuroscience with pedagogical practice to understand how linguistically and culturally rich environments drive neuroplasticity and cognitive adaptation in adult learners. Objective: This systematic review synthesizes findings...",
+      "autores": [
+        "Evgenia Gkintoni",
+        "Stephanos P. Vassilopoulos",
+        "Georgios Nikolaou"
+      ],
+      "palabras_clave": [
+        "brain-inspired learning",
+        "multisensory education",
+        "neuroplasticity",
+        "second language acquisition",
+        "adult cognitive development",
+        "neuroeducation",
+        "functional connectivity",
+        "crosscultural neuroscience",
+        "executive function",
+        "socio-emotional learning",
+        "cognitive resilience",
+        "cultural adaptation"
+      ],
+      "doi": "10.3390/biomimetics10060397",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2567
+    },
+    {
+      "id": "40363153",
+      "titulo": "Advances in Wearable Sensors for Learning Analytics: Trends, Challenges, and Prospects",
+      "fecha_publicacion": "2025-04-25",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40363153/",
+      "contenido_texto": "Wearable sensor technology is increasingly being integrated into educational settings, offering innovative approaches to enhance teaching and learning experiences. These devices track various physiological and environmental variables, providing valuable insights into student engagement, comprehension, and educational environments. However, the extensive and continuous data streams generated by these sensors create significant challenges for learning analytics. This paper presents a comprehensive review of research on learning analytics incorporating wearable technology, systematically identifying methods and approaches that address wearable sensor data challenges. We begin with a systematic review of wearable sensor technologies’ historical development and the current state of sensor data in learning analytics. We then examine multimodal sensor applications in learning analytics and propose research and application trends aligned with educational development needs. Our analysis identifies three key challenges: ethical considerations, explainable learning analytics, and technological and data management issues. The paper concludes by outlining seven future development directions for wearable sensors in educational contexts.",
+      "resumen": "Wearable sensor technology is increasingly being integrated into educational settings, offering innovative approaches to enhance teaching and learning experiences. These devices track various physiological and environmental variables, providing valuable insights into student engagement, comprehension, and educational environments. However, the extensive and continuous data streams generated by these sensors create significant challenges for learning analytics. This paper presents a comprehensive...",
+      "autores": [
+        "Huaqing Hong",
+        "Ling Dai",
+        "Xiulin Zheng"
+      ],
+      "palabras_clave": [
+        "wearable sensors",
+        "learning analytics",
+        "educational technology",
+        "human–computer interaction",
+        "adaptive learning systems"
+      ],
+      "doi": "10.3390/s25092714",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1242
+    },
+    {
+      "id": "35153916",
+      "titulo": "Impacts of Cues on Learning and Attention in Immersive 360-Degree Video: An Eye-Tracking Study",
+      "fecha_publicacion": "2022-01-27",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/35153916/",
+      "contenido_texto": "Immersive 360-degree video has become a new learning resource because of its immersive sensory experience. This study examined the effects of textual and visual cues on learning and attention in immersive 360-degree video by using eye-tracking equipment integrated in a virtual reality head-mounted display. Participants (n = 110) were randomly assigned to one of four conditions: (1) no cues, (2) textual cues in the initial field of view (FOV), (3) textual cues outside the initial FOV, and (4) textual cues outside the initial FOV + visual cues. The results showed that the cues (annotations or annotations + arrows) helped learners achieve better learning outcomes and spend more time focusing on the areas with cues. In addition, the study found a serious imbalance in the distribution of learners’ attention in each region of the video. The attention directed to textual cues in the initial FOV is much higher than the attention directed to textual cues outside the initial FOV. Adding visual cues can effectively direct attention to textual cues outside the initial FOV and alleviate the imbalance of attention distribution. Consequently, adding cues to immersive 360-degree video can be an appropriate approach to promote learning and guide attention in immersive 360-degree video learning environments. This study provided new insights into the design and development of immersive 360-degree video instructional resources.",
+      "resumen": "Immersive 360-degree video has become a new learning resource because of its immersive sensory experience. This study examined the effects of textual and visual cues on learning and attention in immersive 360-degree video by using eye-tracking equipment integrated in a virtual reality head-mounted display. Participants (n = 110) were randomly assigned to one of four conditions: (1) no cues, (2) textual cues in the initial field of view (FOV), (3) textual cues outside the initial FOV, and (4) tex...",
+      "autores": [
+        "Rui Liu",
+        "Xiang Xu",
+        "Hairu Yang",
+        "Zhenhua Li",
+        "Guan Huang"
+      ],
+      "palabras_clave": [
+        "immersive 360-degree video",
+        "signaling",
+        "cues",
+        "learning outcome",
+        "attention allocation",
+        "eye-tracking technologies"
+      ],
+      "doi": "10.3389/fpsyg.2021.792069",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "attention tracking technologies in educational contexts",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1431
+    }
+  ]
+}

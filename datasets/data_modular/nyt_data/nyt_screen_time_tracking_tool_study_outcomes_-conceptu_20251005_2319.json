@@ -1,0 +1,166 @@
+{
+  "metadata": {
+    "termino_busqueda": "screen time tracking tool study outcomes -conceptual",
+    "fecha_descarga": "2025-10-05T23:19:04.046821",
+    "total_articulos": 7
+  },
+  "articulos": [
+    {
+      "id": "nyt://interactive/37cbc240-dab7-5240-9213-98564719e7ac",
+      "titulo": "Tracking Tropical Storm Halong",
+      "fecha_publicacion": "2025-10-05T12:48:03Z",
+      "url": "https://www.nytimes.com/interactive/2025/weather/halong-map-path-tracker.html",
+      "contenido_texto": "See the likely path and wind arrival times for Halong",
+      "resumen": "See the likely path and wind arrival times for Halong",
+      "abstract": "See the likely path and wind arrival times for Halong",
+      "lead_paragraph": "",
+      "seccion": "Weather",
+      "fuente": "New York Times",
+      "tipo_material": "Interactive Feature",
+      "palabras_clave": [
+        "Hurricanes and Tropical Storms",
+        "Japan"
+      ],
+      "por": "By William B. Davis, Madison Dong, Judson Jones, John Keefe, Joey K. Lee and Bea Malsky",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 159
+    },
+    {
+      "id": "nyt://interactive/72896102-19c8-5311-a058-849355fa9ca0",
+      "titulo": "Tracking Hurricane Priscilla",
+      "fecha_publicacion": "2025-10-05T12:25:53Z",
+      "url": "https://www.nytimes.com/interactive/2025/weather/priscilla-map-path-tracker.html",
+      "contenido_texto": "See the likely path and wind arrival times for Priscilla",
+      "resumen": "See the likely path and wind arrival times for Priscilla",
+      "abstract": "See the likely path and wind arrival times for Priscilla",
+      "lead_paragraph": "",
+      "seccion": "Weather",
+      "fuente": "New York Times",
+      "tipo_material": "Interactive Feature",
+      "palabras_clave": [
+        "Hurricanes and Tropical Storms"
+      ],
+      "por": "By William B. Davis, Madison Dong, Judson Jones, John Keefe, Joey K. Lee and Bea Malsky",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 168
+    },
+    {
+      "id": "nyt://article/e4229354-91f5-595f-a889-e6c5924dcd74",
+      "titulo": "Quiet! I’m Working Here.",
+      "fecha_publicacion": "2025-10-05T09:01:16Z",
+      "url": "https://www.nytimes.com/2025/10/05/business/quiet-im-working-here.html",
+      "contenido_texto": "Why does anyone expect me to get anything done amid the noise and constant pings of my workplace?",
+      "resumen": "Why does anyone expect me to get anything done amid the noise and constant pings of my workplace?",
+      "abstract": "Why does anyone expect me to get anything done amid the noise and constant pings of my workplace?",
+      "lead_paragraph": "",
+      "seccion": "Business",
+      "fuente": "New York Times",
+      "tipo_material": "News",
+      "palabras_clave": [
+        "your-feed-selfcare",
+        "Workplace Environment",
+        "Productivity",
+        "Work-Life Balance",
+        "Eyal, Nir",
+        "Liming, Sheila",
+        "Indistractable: How to Control Your Attention and Choose Your Life (Book)"
+      ],
+      "por": "By Rachel Dry",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 291
+    },
+    {
+      "id": "nyt://article/0f01dcca-3260-58ba-871d-84fed1c4ebc9",
+      "titulo": "The Shutdown, Explained",
+      "fecha_publicacion": "2025-10-02T10:50:38Z",
+      "url": "https://www.nytimes.com/2025/10/02/briefing/the-shutdown-explained.html",
+      "contenido_texto": "It’s the second day of a shutdown of the federal government. We explain what’s happening.",
+      "resumen": "It’s the second day of a shutdown of the federal government. We explain what’s happening.",
+      "abstract": "It’s the second day of a shutdown of the federal government. We explain what’s happening.",
+      "lead_paragraph": "",
+      "seccion": "Briefing",
+      "fuente": "New York Times",
+      "tipo_material": "briefing",
+      "palabras_clave": [
+        "Trump, Donald J",
+        "Shutdowns (Institutional)",
+        "Politics and Government",
+        "Senate"
+      ],
+      "por": "By Adam B. Kushner",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 267
+    },
+    {
+      "id": "nyt://interactive/fda9d972-e54d-5967-8138-34c12eef14c8",
+      "titulo": "Tracking Post-Tropical Cyclone Imelda",
+      "fecha_publicacion": "2025-09-28T18:02:35Z",
+      "url": "https://www.nytimes.com/interactive/2025/weather/imelda-map-path-tracker.html",
+      "contenido_texto": "See the likely path and wind arrival times for Imelda",
+      "resumen": "See the likely path and wind arrival times for Imelda",
+      "abstract": "See the likely path and wind arrival times for Imelda",
+      "lead_paragraph": "",
+      "seccion": "Weather",
+      "fuente": "New York Times",
+      "tipo_material": "Interactive Feature",
+      "palabras_clave": [
+        "Hurricanes and Tropical Storms"
+      ],
+      "por": "By William B. Davis, Madison Dong, Judson Jones, John Keefe, Joey K. Lee and Bea Malsky",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 159
+    },
+    {
+      "id": "nyt://interactive/38a627d1-05f3-5e3d-b4fa-5857e0741054",
+      "titulo": "Who Left the Federal Workforce",
+      "fecha_publicacion": "2025-09-27T09:02:15Z",
+      "url": "https://www.nytimes.com/interactive/2025/09/27/us/federal-workers-trump-layoffs.html",
+      "contenido_texto": "The New York Times photographed and interviewed two dozen former federal workers from across the country to get a sense of what they left behind and what they face next.",
+      "resumen": "The New York Times photographed and interviewed two dozen former federal workers from across the country to get a sense of what they left behind and what they face next.",
+      "abstract": "The New York Times photographed and interviewed two dozen former federal workers from across the country to get a sense of what they left behind and what they face next.",
+      "lead_paragraph": "",
+      "seccion": "U.S.",
+      "fuente": "New York Times",
+      "tipo_material": "Interactive Feature",
+      "palabras_clave": [
+        "Government Employees",
+        "Layoffs and Job Reductions",
+        "United States Politics and Government",
+        "Trump, Donald J",
+        "Musk, Elon",
+        "Government Efficiency Department (US)"
+      ],
+      "por": "By Minho Kim, Aishvarya Kavi and Jared Soares",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 507
+    },
+    {
+      "id": "nyt://article/639ac227-328e-5805-85fd-088e905ab3c8",
+      "titulo": "Whom Might the Trump Administration Go After Next?",
+      "fecha_publicacion": "2025-09-26T12:01:50Z",
+      "url": "https://www.nytimes.com/2025/09/26/business/dealbook/trump-soros-hoffman.html",
+      "contenido_texto": "The president suggested more foes, including the billionaire Democratic donors George Soros and Reid Hoffman, could face legal scrutiny. Could others follow?",
+      "resumen": "The president suggested more foes, including the billionaire Democratic donors George Soros and Reid Hoffman, could face legal scrutiny. Could others follow?",
+      "abstract": "The president suggested more foes, including the billionaire Democratic donors George Soros and Reid Hoffman, could face legal scrutiny. Could others follow?",
+      "lead_paragraph": "",
+      "seccion": "Business",
+      "fuente": "New York Times",
+      "tipo_material": "News",
+      "palabras_clave": [
+        "live-detached",
+        "United States Politics and Government",
+        "Federal Bureau of Investigation",
+        "Bondi, Pamela J",
+        "Halligan, Lindsey",
+        "Hoffman, Reid Garrett",
+        "Siebert, Erik S",
+        "Soros, George",
+        "Trump, Donald J",
+        "Justice Department"
+      ],
+      "por": "By Andrew Ross Sorkin, Bernhard Warner, Sarah Kessler, Michael J. de la Merced, Niko Gallogly and Ian Mount",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 471
+    }
+  ]
+}

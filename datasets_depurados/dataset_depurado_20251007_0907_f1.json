@@ -1,0 +1,695 @@
+{
+  "metadata": {
+    "proyecto": "Dataset Depurado - Fase 1 Mejorada",
+    "fecha_depuracion": "2025-10-07T09:07:32.717208",
+    "total_articulos_original": 8288,
+    "total_articulos_depurados": 26,
+    "tasa_retencion": "0.3%",
+    "filtros_aplicados": [
+      "Palabras clave con verificacion de proximidad",
+      "Inclusion y exclusion de secciones especificas",
+      "Eliminacion de duplicados mejorada",
+      "Longitud minima de contenido aumentada",
+      "Verificacion de contexto relevante"
+    ]
+  },
+  "articulos_depurados": [
+    {
+      "id": "https://apnews.com/article/helicopter-jet-crash-military-training-pilot-washington-52ce1c031a705ab7b40bf1f727d24857",
+      "titulo": "Midair collision draws attention to military helicopter training and previous accidents | AP News",
+      "fecha_publicacion": "2025-10-03",
+      "url": "https://apnews.com/article/helicopter-jet-crash-military-training-pilot-washington-52ce1c031a705ab7b40bf1f727d24857",
+      "contenido_texto": "To learn to fly a military helicopter is to take a master class in multitasking.\nYou need both hands and both feet to control the aircraft while keeping a close eye on the horizon and your altitude. If it’s nighttime and you’re flying low, you may be scanning the ground for familiar landmarks using night-vision goggles while also checking GPS instruments.\n“You have six to seven radios to mess with,” said retired U.S. Army Lt. Col. Darin Gaub, who flewBlack Hawkhelicopters for 22 years. “You’re using everything. And by the way, you’re also supposed to fly the aircraft, which is why most military aircraft are crewed by a minimum of two pilots.”\nThe training for U.S. military helicopter pilots is getting heightened attention in the wake ofWednesday night’s fatal midair collisionbetween anArmy Black Hawk helicopter and a passenger jetin the skies above Washington.\nThe accident follows a dozen fatal crashes duringArmy Black Hawk training missionssince January 2014 that have claimed the lives of 47 service members.\nBut former military helicopter pilots and experts stood by the nation’s rigorous military training Thursday, insisting that it’s the world’s best.\n“Once you get it down and get proficient at it, it’s amazing what you can do in it,” said Mark Miller, an associate professor at the College of Aviation at Embry-Riddle Aeronautical University on its Honolulu campus, and a former Marine helicopter pilot. “But it’s all about training where you really become one with the helicopter.”\nThe education includes intense classroom training about aerodynamics, aircraft systems and the many things that can go wrong, Miller said.\n“There are real idiosyncrasies on just landing the helicopter,” he said. “You can actually flip over a helicopter really easily if you don’t know what you’re doing. But you become very well-versed in that stuff. And then you learn as you go. And you can actually see these things happen and know what to do.”\nPilots are trained to fly visually by looking out of the windows and to fly using their instruments in bad weather and at night. The instruments can include an attitude indicator that informs the pilot of the helicopter’s orientation in relation to the horizon as well GPS instruments and night vision goggles.\n“You get that instrument scan down right away, sometimes painfully so,” Miller said of the training. “It’s not that easy. And then you get it to the point where you’re proficient at it. And at night, you use those instruments all the time.”\nChallenges remain, Miller said. Artificial light on the ground potentially can be blinding when viewed through night vision goggles. Bodies of water can present visual illusions, depending on the lighting and other factors.\nNickolas Macchiarella, an aeronautical science professor at Embry-Riddle in Daytona, Florida, said helicopter pilots at night also rely on “pilotage,” which is using identifiable locations on the ground, such as the side of a building or a piece of shoreline jutting into a river.\nThis is particularly important when flying low and near restricted airspace, Macchiarella said. GPS can tell you where you are, but pilotage can tell you where you’ll be in five seconds.\n“If the helicopter is 100 feet above the ground and traveling at 120 knots, the pilot has to project forward in time where they’ll be in like 10 seconds,” he said. “A few seconds can make the difference in being in the proper airspace and being wrong.”\nPilots operating around Reagan National Airport face unique challenges and must have a “heightened level of awareness” when navigating the area, said Clint Balog, an associate professor at Embry-Riddle.\nThe Washington-area airport, known to pilots by its abbreviation DCA, is relatively small and doused in light pollution from the surrounding metropolitan area, said Balog, who has flown dozens of corporate flights in and out of the airport.\n“In DCA, whenever I’ve flown in there, I found that the light pollution there is among the worst I’ve flown into,” he said. It’s always pretty bad, especially early at night.”\nBalog said pilots have to be precise, especially when landing, because that light can distort the surroundings. He said other cities also have light pollution but the compactness of Reagan Airport intensifies the potential confusion.\n“All the lighting starts to look the same,” he said.\nGaub, the retired Black Hawk pilot, said there have been thousands of military helicopter flights over many years in that particularly dense airspace.\n“And this is one that didn’t go right out of all those thousands,” he said. “So it’s a testimony to the great procedures that are there, to the pilots that train there and how they operate on a daily basis. It’s basically a highly choreographed dance with very little room for maneuver.”\nArmy leaders sounded the alarm over a rash of helicopter crashes last year, andin April they ordered extra measuresincluding added training.\nIn a briefing with Pentagon reporters after the crash on Thursday, Army aviation chief of staff Jonathan Koziol said there was “a spike in incidents” last year that prompted the Army to do a safety stand-down, in which units pause flight operations to evaluate safety procedures “to not allow these types of incidents to happen,” Koziol said.\nAt the time of the stand-down, there were about a dozen Army helicopter accidents that caused 14 deaths in a six-month period, about twice the rate of the previous 10 years, according to Army officials. The Black Hawk helicopter involved in Wednesday’s crash is one of many helicopter types used by the military.\nMaj. Gen. Walter Rugen, director of Army aviation, told reporters last year that “spatial disorientation” was a trend in the spike in accidents. Rugen said training must reinforce that pilots know “where you are and where your aircraft is with respect to the ground.”\nTwelve crashes of the Army Black Hawk helicopter since 2014 have killed 47 service members, according to data provided by the military.\nOne of the crashes was a nighttime midaircollision of two Black Hawk helicoptersnear Fort Campbell, Kentucky, in 2023 that killed nine service members. The pilots were wearing night vision goggles during the training exercise, army officials said.\nThe most recent crash was on Nov. 10, 2023, when five Army soldiers were killed during aerial refueling training in the Mediterranean Sea.\n___\nAssociated Press journalists Tara Copp and Kevin Vineys contributed to this report.",
+      "resumen": "To learn to fly a military helicopter is to take a master class in multitasking.\nYou need both hands and both feet to control the aircraft while keeping a close eye on the horizon and your altitude. I...",
+      "autores": [],
+      "temas": [
+        "evidence based attention training programs adolescents"
+      ],
+      "fuente": "AP News",
+      "termino_busqueda": "evidence based attention training programs adolescents",
+      "longitud_contenido": 6472,
+      "fuente_contenido": "articulo_completo"
+    },
+    {
+      "id": "37067079",
+      "titulo": "Cognition, body, and mind: A three‐in‐one coordinate‐based",
+      "fecha_publicacion": "2023-04-17",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/37067079/",
+      "contenido_texto": "While mounting evidence shows promising effects of brain training on cognitive functioning in healthy and pathological conditions, the spread of variable training approaches highlights the need to compare their efficacy and identify their neural correlates, representing possible targets for neuromodulation treatments. We performed coordinate‐based functional magnetic resonance imaging meta‐analyses to compare the neural correlates and the cognitive outcomes of cognitive ( Growing longevity has sparked interest in cognitive, physical, and meditative training. We performed a coordinate‐based functional magnetic resonance imaging meta‐analysis to detect their cognitive and neural effects. The three training types recruited adjacent sectors of posterior fronto‐medial cortex. Cognitive and physical training elicited a significant cognitive improvement. Structured protocols are required to ensure comparable and reliable findings.",
+      "resumen": "While mounting evidence shows promising effects of brain training on cognitive functioning in healthy and pathological conditions, the spread of variable training approaches highlights the need to compare their efficacy and identify their neural correlates, representing possible targets for neuromodulation treatments. We performed coordinate‐based functional magnetic resonance imaging meta‐analyses to compare the neural correlates and the cognitive outcomes of cognitive ( Growing longevity has s...",
+      "autores": [
+        "Sara Lo Presti",
+        "Sara Origlia",
+        "Claudia Gianelli",
+        "Nicola Canessa"
+      ],
+      "palabras_clave": [
+        "cognitive training",
+        "fMRI",
+        "medial prefrontal cortex",
+        "meditative training",
+        "meta‐analysis",
+        "physical training",
+        "treatment"
+      ],
+      "doi": "10.1002/hbm.26312",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "mindfulness-based cognitive training attention adolescents",
+      "tipo_publicacion": "",
+      "longitud_contenido": 937
+    },
+    {
+      "id": "35608666",
+      "titulo": "The effectiveness of a single session of mindfulness-based cognitive training on cardiac vagal control and core symptoms in children and adolescents with attention-deficit/hyperactivity disorder (ADHD): a preliminary randomized controlled trial",
+      "fecha_publicacion": "2022-05-24",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/35608666/",
+      "contenido_texto": "This study examined the effectiveness of a mindfulness-based intervention (MBI) on Conners’ continuous performance test scores (CPTs), cardiac vagal control (CVC) assessed by vagally mediated heart rate variability (HRV), and mood in children and adolescents with ADHD. We conducted a randomized controlled trial (RCT) recruiting 70 children and adolescents (M age 11.03, SD 2.78) with a clinical diagnosis of ADHD, which were allocated to either 1 session of mindfulness cognitive training, or an active control condition and were examined at baseline, post-treatment and 4-week follow-up. See clinicaltrials.gov: Clinicaltrials.gov:",
+      "resumen": "This study examined the effectiveness of a mindfulness-based intervention (MBI) on Conners’ continuous performance test scores (CPTs), cardiac vagal control (CVC) assessed by vagally mediated heart rate variability (HRV), and mood in children and adolescents with ADHD. We conducted a randomized controlled trial (RCT) recruiting 70 children and adolescents (M age 11.03, SD 2.78) with a clinical diagnosis of ADHD, which were allocated to either 1 session of mindfulness cognitive training, or an ac...",
+      "autores": [
+        "Andreea Robe",
+        "Anca Dobrean"
+      ],
+      "palabras_clave": [
+        "ADHD",
+        "Children",
+        "Mindfulness",
+        "Vagal activity",
+        "Mood"
+      ],
+      "doi": "10.1007/s00787-022-02005-7",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "mindfulness-based cognitive training attention adolescents",
+      "tipo_publicacion": "",
+      "longitud_contenido": 634
+    },
+    {
+      "id": "38384348",
+      "titulo": "Combining mindfulness and cognitive training in children with attention deficit hyperactivity disorder: study protocol of a pilot randomized controlled trial (the NeuroMind study)",
+      "fecha_publicacion": "2024-02-07",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/38384348/",
+      "contenido_texto": "Attention Deficit Hyperactivity Disorder (ADHD) has a global mean prevalence of 5%. Cognitive Training (CT) and Mindfulness-Based Interventions (MBIs) have shown promising results in managing ADHD symptoms, but they are not its Treatment-As-Usual (TAU). The NeuroMind Study aims to evaluate the preliminary effectiveness and feasibility of three interventions: Mindfulness for Health (M4H), CT using the NeuronUP® platform (CT), and a combination of both, Mindfulness Cognitive Training (MCT). There is empirical evidence supporting the effectiveness of the M4H and NeuronUP® platform; however, this study explores for the first time the effectiveness of MCT and CT, as well as the integration of M4H into TAU. The objectives of this 5-month Randomized Controlled Trial (RCT) are: (1) To analyze the preliminary effectiveness and feasibility of M4H, CT or a combination of both (MCT) added to TAU for children with ADHD; (2) To evaluate the role of psychological process variables (mindfulness and emotional regulation) as mediators of 5-month follow-up clinical outcomes; (3) To preliminarily explore whether specific sociodemographic and clinical characteristics can predict the short-and medium-term clinical response to the specific treatments. Participants will be 120 children (7 to 12 years) with ADHD recruited at Child and Adolescent Mental Health Service (CAMHS) Sant Joan de Déu Terres de Lleida (Spain) randomly allocated to one of the four study arms: TAU vs. TAU + CT vs. TAU + M4H vs. TAU + MCT. An assessment to collect ADHD symptoms, Executive Functions (EF), comorbid symptoms and global functioning will be conducted pre-intervention, post-intervention (2 months after baseline) and at the 5-month follow-up. Linear mixed models and mediational models will be computed. If the preliminary effectiveness and feasibility of the MCT are demonstrated, this study could be a preliminary basis to do a full RCT with a larger sample to definitively validate the intervention. The MCT could be applied in clinical practice if it is definitively validated.",
+      "resumen": "Attention Deficit Hyperactivity Disorder (ADHD) has a global mean prevalence of 5%. Cognitive Training (CT) and Mindfulness-Based Interventions (MBIs) have shown promising results in managing ADHD symptoms, but they are not its Treatment-As-Usual (TAU). The NeuroMind Study aims to evaluate the preliminary effectiveness and feasibility of three interventions: Mindfulness for Health (M4H), CT using the NeuronUP® platform (CT), and a combination of both, Mindfulness Cognitive Training (MCT). There ...",
+      "autores": [
+        "Tania Badia-Aguarón",
+        "Estíbaliz Royuela-Colomer",
+        "Vanessa Pera-Guardiola",
+        "Pere Vergés-Balasch",
+        "Ausiàs Cebolla",
+        "Juan V. Luciano",
+        "Joaquim Soler",
+        "Albert Feliu-Soler",
+        "Anna Huguet Miguel"
+      ],
+      "palabras_clave": [
+        "ADHD",
+        "children",
+        "executive functions",
+        "mindfulness",
+        "cognitive training",
+        "randomized controlled trial",
+        "effectiveness",
+        "feasibility"
+      ],
+      "doi": "10.3389/fpsyg.2024.1291198",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "mindfulness-based cognitive training attention adolescents",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2066
+    },
+    {
+      "id": "31125095",
+      "titulo": "Efficacy of Mindfulness-Based Cognitive Training in Surgery",
+      "fecha_publicacion": "2019-05-24",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/31125095/",
+      "contenido_texto": "Is there preliminary evidence to support the effectiveness of mindfulness-based stress reduction for improving well-being and performance in postgraduate year 1 surgery residents? In this pilot randomized clinical trial of 21 first-year surgery residents, taking a modified mindfulness-based stress reduction class was associated with higher mindfulness, lower stress, better executive function scores, faster motor skills, and unique activation of neural substrates associated with executive control and self-awareness during an emotional regulation task compared with control participants. Mindfulness-based stress reduction appeared to mitigate stress and enhance executive function in surgery residents, supporting the value of larger, more definitive trials of this promising intervention for surgeons. This follow-up analysis of pilot randomized clinical trial data explores the potential benefits of mindfulness-based stress reduction for improving well-being among postgraduate year 1 surgery residents. Mindfulness meditation training has been shown to be feasible in surgical trainees, but affective, cognitive, and performance benefits seen in other high-stress populations have yet to be evaluated. To explore potential benefits to stress, cognition, and performance in postgraduate year 1 (PGY-1) surgery residents receiving modified mindfulness-based stress reduction (modMBSR). This follow-up study is an analysis of the Mindful Surgeon pilot randomized clinical trial of modMBSR (n = 12) vs an active control (n = 9), evaluated at baseline (T1), postintervention (T2), and 1 year (T3), took place at an academic medical center residency training program among PGY-1 surgery residents. Data were collected between June 2016 and June 2017 and analyzed from June 2017 to December 2017. Weekly 2-hour modMBSR classes and 20 minutes of daily home practice during an 8-week period vs an active control (different content, same structure). Preliminary evidence of efficacy was explored, primarily focusing on perceived stress and executive function and secondarily on burnout, depression, motor skill performance, and changes in blood oxygen level–dependent functional neuroimaging during an emotion regulation task. Group mean scores were calculated at T1, T2, and T3 and in linear mixed-effects multivariate analysis. Effect size for analysis of covariance is presented as partial η Postgraduate year 1 surgery residents (N = 21; 8 [38%] women) were randomized to a modMBSR arm (n = 12) or an active control arm (n = 9). Linear mixed-effects modeling revealed differences at T2 and T3 in perceived stress (mean [SD] difference at T2: modMBSR, 1.42 [5.74]; control, 3.44 [6.71]; η In this pilot randomized clinical trial, modMBSR in PGY-1 surgery residents showed potential benefits to well-being and executive function, suggesting a powerful role for mindfulness-based cognitive training to support resident well-being and performance, as mandated by the Accreditation Council for Graduate Medical Education. ClinicalTrials.gov identifier:",
+      "resumen": "Is there preliminary evidence to support the effectiveness of mindfulness-based stress reduction for improving well-being and performance in postgraduate year 1 surgery residents? In this pilot randomized clinical trial of 21 first-year surgery residents, taking a modified mindfulness-based stress reduction class was associated with higher mindfulness, lower stress, better executive function scores, faster motor skills, and unique activation of neural substrates associated with executive control...",
+      "autores": [
+        "Carter C. Lebares",
+        "Ekaterina V. Guvva",
+        "Maria Olaru",
+        "Leo P. Sugrue",
+        "Adam M. Staffaroni",
+        "Kevin L. Delucchi",
+        "Joel H. Kramer",
+        "Nancy L. Ascher",
+        "Hobart W. Harris"
+      ],
+      "palabras_clave": [],
+      "doi": "10.1001/jamanetworkopen.2019.4108",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "mindfulness-based cognitive training attention adolescents",
+      "tipo_publicacion": "",
+      "longitud_contenido": 3050
+    },
+    {
+      "id": "30587217",
+      "titulo": "Treatment effectiveness of a mindfulness-based inpatient group psychotherapy in adolescent substance use disorder - study protocol for a randomized controlled trial",
+      "fecha_publicacion": "2018-12-27",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/30587217/",
+      "contenido_texto": "Current treatments for adolescents with substance use disorder (SUD) have had only limited success. In recent years, research has underlined the role of self-regulatory processes and impulsivity in the development and maintenance of SUD in adolescents. Mindfulness has gained much attention due to its capacity to influence self-regulatory processes, particularly in adult populations. Initial studies have shown the potential of mindfulness-based approaches in younger SUD patients. The aim of the present clinical trial is to evaluate the added treatment effect of a mindfulness-based group psychotherapy (“Mind it!”) for adolescents with SUD in comparison to the current standard treatment. Moreover, we seek to explore the feasibility of the intervention and possible mediators of treatment effects. There will be This trial is expected to provide evidence of the added effect of a novel, safe, and feasible treatment option for adolescents with SUD. German Register of Clinical Studies,",
+      "resumen": "Current treatments for adolescents with substance use disorder (SUD) have had only limited success. In recent years, research has underlined the role of self-regulatory processes and impulsivity in the development and maintenance of SUD in adolescents. Mindfulness has gained much attention due to its capacity to influence self-regulatory processes, particularly in adult populations. Initial studies have shown the potential of mindfulness-based approaches in younger SUD patients. The aim of the p...",
+      "autores": [
+        "Christiane Baldus",
+        "Laura Mokros",
+        "Anne Daubmann",
+        "Nicolas Arnaud",
+        "Martin Holtmann",
+        "Rainer Thomasius",
+        "Tanja Legenbauer"
+      ],
+      "palabras_clave": [
+        "Substance use disorder",
+        "Adolescents",
+        "Mindfulness-based intervention",
+        "Group psychotherapy",
+        "Child and adolescent psychiatry and psychotherapy"
+      ],
+      "doi": "10.1186/s13063-018-3048-y",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "mindfulness-based cognitive training attention adolescents",
+      "tipo_publicacion": "",
+      "longitud_contenido": 991
+    },
+    {
+      "id": "31488204",
+      "titulo": "A randomized controlled trial to examine the effect of two teaching methods on preschool children’s language and communication, executive functions, socioemotional comprehension, and early math skills",
+      "fecha_publicacion": "2019-09-05",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/31488204/",
+      "contenido_texto": "During the preschool years, children’s development of skills like language and communication, executive functions, and socioemotional comprehension undergo dramatic development. Still, our knowledge of how these skills are enhanced is limited. The preschool contexts constitute a well-suited arena for investigating these skills and hold the potential for giving children an equal opportunity preparing for the school years to come. The present study compared two pedagogical methods in the Swedish preschool context as to their effect on language and communication, executive functions, socioemotional comprehension, and early math. The study targeted children in the age span four-to-six-year-old, with an additional focus on these children’s backgrounds in terms of socioeconomic status, age, gender, number of languages, time spent at preschool, and preschool start. An additional goal of the study was to add to prior research by aiming at disentangling the relationship between the investigated variables. The study constitutes a randomized controlled trial including 18 preschools and 29 preschool units, with a total of 431 children, and 98 teachers. The interventions lasted for 6 weeks, preceded by pre-testing and followed by post-testing of the children. Randomization was conducted on the level of preschool unit, to either of the two interventions or to control. The interventions consisted of a socioemotional and material learning paradigm (SEMLA) and a digitally implemented attention and math training paradigm (DIL). The preschools were further evaluated with ECERS-3. The main analysis was a series of univariate mixed regression models, where the nested structure of individuals, preschool units and preschools were modeled using random variables. The result of the intervention shows that neither of the two intervention paradigms had measurable effects on the targeted skills. However, there were results as to the follow-up questions, such as executive functions predicting all other variables (language and communication, socioemotional comprehension, and math). Background variables were related to each other in patterns congruent with earlier findings, such as socioeconomic status predicting outcome measures across the board. The results are discussed in relation to intervention fidelity, length of intervention, preschool quality, and the impact of background variables on children’s developmental trajectories and life prospects. The online version of this article (10.1186/s40359-019-0325-9) contains supplementary material, which is available to authorized users.",
+      "resumen": "During the preschool years, children’s development of skills like language and communication, executive functions, and socioemotional comprehension undergo dramatic development. Still, our knowledge of how these skills are enhanced is limited. The preschool contexts constitute a well-suited arena for investigating these skills and hold the potential for giving children an equal opportunity preparing for the school years to come. The present study compared two pedagogical methods in the Swedish p...",
+      "autores": [
+        "Tove Gerholm",
+        "Petter Kallioinen",
+        "Signe Tonér",
+        "Sofia Frankenberg",
+        "Susanne Kjällander",
+        "Anna Palmer",
+        "Hillevi Lenz-Taguchi"
+      ],
+      "palabras_clave": [
+        "Intervention",
+        "Preschool",
+        "Language skills",
+        "Communication skills",
+        "Executive functions",
+        "Auditory selective attention",
+        "Socioemotional comprehension",
+        "Early math skills",
+        "Group-based learning",
+        "Digital learning"
+      ],
+      "doi": "10.1186/s40359-019-0325-9",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "randomized controlled trials attention span interventions",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2598
+    },
+    {
+      "id": "32969562",
+      "titulo": "Mindfulness training preserves sustained attention and resting state anticorrelation between default‐mode network and dorsolateral prefrontal cortex: A randomized controlled trial",
+      "fecha_publicacion": "2020-09-24",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/32969562/",
+      "contenido_texto": "Mindfulness training can enhance cognitive control, but the neural mechanisms underlying such enhancement in children are unknown. Here, we conducted a randomized controlled trial (RCT) with sixth graders (mean age 11.76 years) to examine the impact of 8 weeks of school‐based mindfulness training, relative to coding training as an active control, on sustained attention and associated resting‐state functional brain connectivity. At baseline, better performance on a sustained‐attention task correlated with greater anticorrelation between the default mode network (DMN) and right dorsolateral prefrontal cortex (DLPFC), a key node of the central executive network. Following the interventions, children in the mindfulness group preserved their sustained‐attention performance (i.e., fewer lapses of attention) and preserved DMN–DLPFC anticorrelation compared to children in the active control group, who exhibited declines in both sustained attention and DMN–DLPFC anticorrelation. Further, change in sustained‐attention performance correlated with change in DMN–DLPFC anticorrelation only within the mindfulness group. These findings provide the first causal link between mindfulness training and both sustained attention and associated neural plasticity. Administered as a part of sixth graders' school schedule, this RCT supports the beneficial effects of school‐based mindfulness training on cognitive control. Mindfulness training enhances cognitive control by preserving sustained‐attention performance (i.e., fewer lapses of attention) and preserving default mode network–dorsolateral prefrontal cortex (DMN–DLPFC) anticorrelation compared to children in the active control group, who exhibited declines in both sustained attention and DMN–DLPFC anticorrelation. Further, change in sustained‐attention performance correlated with change in DMN–DLPFC anticorrelation only within the mindfulness group. These findings provide the first causal link between mindfulness training and both sustained attention and associated neural plasticity.",
+      "resumen": "Mindfulness training can enhance cognitive control, but the neural mechanisms underlying such enhancement in children are unknown. Here, we conducted a randomized controlled trial (RCT) with sixth graders (mean age 11.76 years) to examine the impact of 8 weeks of school‐based mindfulness training, relative to coding training as an active control, on sustained attention and associated resting‐state functional brain connectivity. At baseline, better performance on a sustained‐attention task correl...",
+      "autores": [
+        "Clemens C. C. Bauer",
+        "Liron Rozenkrantz",
+        "Camila Caballero",
+        "Alfonso Nieto‐Castanon",
+        "Ethan Scherer",
+        "Martin R. West",
+        "Michael Mrazek",
+        "Dawa T. Phillips",
+        "John D. E. Gabrieli",
+        "Susan Whitfield‐Gabrieli"
+      ],
+      "palabras_clave": [
+        "children",
+        "default mode network",
+        "functional connectivity",
+        "mindfulness training",
+        "resting state",
+        "sustained attention"
+      ],
+      "doi": "10.1002/hbm.25197",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "mindfulness in education programs focus improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2047
+    },
+    {
+      "id": "d809ce01cd3380bbd3c7f1a55778725bf189ad1d",
+      "titulo": "Gamified Attention Training in the Primary School Classroom: A Cluster-Randomized Controlled Trial",
+      "fecha_publicacion": "2019-11-13",
+      "url": "https://www.semanticscholar.org/paper/d809ce01cd3380bbd3c7f1a55778725bf189ad1d",
+      "contenido_texto": "Objective: This randomized controlled trial evaluated the efficacy of attention training delivered in class on cognitive attention processes, inattention, hyperactivity, working memory, and numeracy in primary school children. Method: Eight classes (n = 98 children; 5-9 years) were cluster randomized to gamified attention training, a placebo program, or a no-contact control condition. Assessments were conducted at baseline, immediately after the 5-week intervention (posttraining), and 6 months later (follow-up). Results: Posttraining, attention training was associated with reduced inattention and hyperactivity within the classroom compared with controls, and reduced hyperactivity at home compared with the no-contact control. At follow-up, reduced hyperactivity within the classroom compared with the no-contact control persisted. No effects of training on cognitive attention processes, working memory, and numeracy were observed posttraining. Conclusion: Classroom-based attention training has select benefits in reducing inattention and hyperactivity, but may not promote gains in cognitive or academic skills in primary school children.",
+      "resumen": "Objective: This randomized controlled trial evaluated the efficacy of attention training delivered in class on cognitive attention processes, inattention, hyperactivity, working memory, and numeracy in primary school children. Method: Eight classes (n = 98 children; 5-9 years) were cluster randomized to gamified attention training, a placebo program, or a no-contact control condition. Assessments were conducted at baseline, immediately after the 5-week intervention (posttraining), and 6 months later (follow-up). Results: Posttraining, attention training was associated with reduced inattention and hyperactivity within the classroom compared with controls, and reduced hyperactivity at home compared with the no-contact control. At follow-up, reduced hyperactivity within the classroom compared with the no-contact control persisted. No effects of training on cognitive attention processes, working memory, and numeracy were observed posttraining. Conclusion: Classroom-based attention training has select benefits in reducing inattention and hyperactivity, but may not promote gains in cognitive or academic skills in primary school children.",
+      "autores": [
+        "H. Kirk",
+        "M. Spencer-Smith",
+        "J. Wiley",
+        "K. Cornish"
+      ],
+      "temas": [
+        "Psychology",
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 17,
+      "numero_referencias": 63,
+      "venue": "Journal of Attention Disorders",
+      "journal": "Journal of Attention Disorders",
+      "doi": "10.1177/1087054719887435",
+      "pdf_url": "",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 2396
+    },
+    {
+      "id": "8cc2dc3a7cd681f8f17b876a17f961e8112acfeb",
+      "titulo": "The effectiveness of a single session of mindfulness-based cognitive training on cardiac vagal control and core symptoms in children and adolescents with attention-deficit/hyperactivity disorder (ADHD): a preliminary randomized controlled trial",
+      "fecha_publicacion": "2022-05-24",
+      "url": "https://www.semanticscholar.org/paper/8cc2dc3a7cd681f8f17b876a17f961e8112acfeb",
+      "contenido_texto": "This study examined the effectiveness of a mindfulness-based intervention (MBI) on Conners’ continuous performance test scores (CPTs), cardiac vagal control (CVC) assessed by vagally mediated heart rate variability (HRV), and mood in children and adolescents with ADHD. We conducted a randomized controlled trial (RCT) recruiting 70 children and adolescents (M age 11.03, SD 2.78) with a clinical diagnosis of ADHD, which were allocated to either 1 session of mindfulness cognitive training, or an active control condition and were examined at baseline, post-treatment and 4-week follow-up. See clinicaltrials.gov: NCT04316832. There was a significant main effect of time on the primary outcomes measured by CPT scores of attention-related problems (omission errors, reaction time) and hyperactivity–impulsivity (commission errors). However, time-by-group interaction did not achieve statistical significance for commission errors and hit RT, indicating that the changes over time in these outcomes were not significantly different between the MBI and Control conditions. In addition, there was a significant time-by-group interaction for omission errors. Relative to control, MBI resulted in a small ( d  = 0.011) non-statistically significant reduction in omission errors post-treatment. Furthermore, there were no significant differences in detectability. Secondary outcomes were CVC and mood. A small treatment effect on CVC ( d  = 0.37) was observed; there was a slight increase in vagally mediated HRV measure post-treatment. There were no significant differences in mood improvement over time between conditions. One brief session of MBI effectively enhances CVC but does not significantly improve CPT scores of attention-related problems and hyperactivity–impulsivity or mood in children with ADHD. Clinicaltrials.gov: NCT04316832.",
+      "resumen": "This study examined the effectiveness of a mindfulness-based intervention (MBI) on Conners’ continuous performance test scores (CPTs), cardiac vagal control (CVC) assessed by vagally mediated heart rate variability (HRV), and mood in children and adolescents with ADHD. We conducted a randomized controlled trial (RCT) recruiting 70 children and adolescents (M age 11.03, SD 2.78) with a clinical diagnosis of ADHD, which were allocated to either 1 session of mindfulness cognitive training, or an active control condition and were examined at baseline, post-treatment and 4-week follow-up. See clinicaltrials.gov: NCT04316832. There was a significant main effect of time on the primary outcomes measured by CPT scores of attention-related problems (omission errors, reaction time) and hyperactivity–impulsivity (commission errors). However, time-by-group interaction did not achieve statistical significance for commission errors and hit RT, indicating that the changes over time in these outcomes were not significantly different between the MBI and Control conditions. In addition, there was a significant time-by-group interaction for omission errors. Relative to control, MBI resulted in a small ( d  = 0.011) non-statistically significant reduction in omission errors post-treatment. Furthermore, there were no significant differences in detectability. Secondary outcomes were CVC and mood. A small treatment effect on CVC ( d  = 0.37) was observed; there was a slight increase in vagally mediated HRV measure post-treatment. There were no significant differences in mood improvement over time between conditions. One brief session of MBI effectively enhances CVC but does not significantly improve CPT scores of attention-related problems and hyperactivity–impulsivity or mood in children with ADHD. Clinicaltrials.gov: NCT04316832.",
+      "autores": [
+        "A. Robe",
+        "A. Dobrean"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 5,
+      "numero_referencias": 44,
+      "venue": "European Child and Adolescent Psychiatry",
+      "journal": "European Child & Adolescent Psychiatry",
+      "doi": "10.1007/s00787-022-02005-7",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s00787-022-02005-7.pdf",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 3922
+    },
+    {
+      "id": "2e25ed721c326d3000bf8b1e7fd8567a7ed73dc4",
+      "titulo": "Effectiveness and satisfaction of mindfulness-based cognitive therapy for children on anxiety, depression, and internet addiction in adolescents: Study protocol for a randomized control trial.",
+      "fecha_publicacion": "2025-04-09",
+      "url": "https://www.semanticscholar.org/paper/2e25ed721c326d3000bf8b1e7fd8567a7ed73dc4",
+      "contenido_texto": "Adolescents with Internet addiction (IA) frequently encounter elevated levels of anxiety and depression, which subsequently results in the perpetuation of their addiction behaviors. Mindfulness-based cognitive therapy for children (MBCT-C) is an adapted version of traditional MBCT that targets emotional problems in children. The present study aimed to provide a framework for the implementation of a clinical trial for its effectiveness in reducing anxiety, depression, and IA in adolescents with IA. This study protocol proposes a randomized controlled trial with two parallel arms (MBCT-C versus active control). Eighty Iranian adolescents (Persian ethnicity; males and females; 12 to 15 years) diagnosed with IA will be randomly assigned to the intervention group (12 sessions of MBCT-C group therapy) or the control group (12 life skills training sessions). Pre-intervention, post-intervention, and three-month follow-up assessments will be conducted using Mindful Attention Awareness Scale-Adolescents (MAAS-A), Mindfulness Program Satisfaction Questioner (MPSQ), Reynolds Adolescent Depression Scale (RADS), State-Trait Anxiety Inventory-Children (STAI-C), MBCT-C Adherence Scale (MBCT-C-AS), and Internet Addiction Test (IAT). Data will be analyzed using mixed regression model using STATA-18 to assess the effectiveness of MBCT-C. The current study has the potential to make a significant contribution to evaluate the effectiveness of MBCT-C to address IA, anxiety, and depression in adolescents with IA.",
+      "resumen": "Adolescents with Internet addiction (IA) frequently encounter elevated levels of anxiety and depression, which subsequently results in the perpetuation of their addiction behaviors. Mindfulness-based cognitive therapy for children (MBCT-C) is an adapted version of traditional MBCT that targets emotional problems in children. The present study aimed to provide a framework for the implementation of a clinical trial for its effectiveness in reducing anxiety, depression, and IA in adolescents with IA. This study protocol proposes a randomized controlled trial with two parallel arms (MBCT-C versus active control). Eighty Iranian adolescents (Persian ethnicity; males and females; 12 to 15 years) diagnosed with IA will be randomly assigned to the intervention group (12 sessions of MBCT-C group therapy) or the control group (12 life skills training sessions). Pre-intervention, post-intervention, and three-month follow-up assessments will be conducted using Mindful Attention Awareness Scale-Adolescents (MAAS-A), Mindfulness Program Satisfaction Questioner (MPSQ), Reynolds Adolescent Depression Scale (RADS), State-Trait Anxiety Inventory-Children (STAI-C), MBCT-C Adherence Scale (MBCT-C-AS), and Internet Addiction Test (IAT). Data will be analyzed using mixed regression model using STATA-18 to assess the effectiveness of MBCT-C. The current study has the potential to make a significant contribution to evaluate the effectiveness of MBCT-C to address IA, anxiety, and depression in adolescents with IA.",
+      "autores": [
+        "Masume Bakhtiari",
+        "Mojtaba Habibi Asgarabad",
+        "Fahimeh Dehghani",
+        "K. A. Alhosseini",
+        "R. Semple"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 3,
+      "numero_referencias": 114,
+      "venue": "PLoS ONE",
+      "journal": "PloS one",
+      "doi": "10.1371/journal.pone.0317824",
+      "pdf_url": "https://doi.org/10.1371/journal.pone.0317824",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 3220
+    },
+    {
+      "id": "ec57063350c6bb62525da09b88ae1ab506bde455",
+      "titulo": "Combining mindfulness and cognitive training in children with attention deficit hyperactivity disorder: study protocol of a pilot randomized controlled trial (the NeuroMind study)",
+      "fecha_publicacion": "2024-02-07",
+      "url": "https://www.semanticscholar.org/paper/ec57063350c6bb62525da09b88ae1ab506bde455",
+      "contenido_texto": "Introduction Attention Deficit Hyperactivity Disorder (ADHD) has a global mean prevalence of 5%. Cognitive Training (CT) and Mindfulness-Based Interventions (MBIs) have shown promising results in managing ADHD symptoms, but they are not its Treatment-As-Usual (TAU). The NeuroMind Study aims to evaluate the preliminary effectiveness and feasibility of three interventions: Mindfulness for Health (M4H), CT using the NeuronUP® platform (CT), and a combination of both, Mindfulness Cognitive Training (MCT). There is empirical evidence supporting the effectiveness of the M4H and NeuronUP® platform; however, this study explores for the first time the effectiveness of MCT and CT, as well as the integration of M4H into TAU. The objectives of this 5-month Randomized Controlled Trial (RCT) are: (1) To analyze the preliminary effectiveness and feasibility of M4H, CT or a combination of both (MCT) added to TAU for children with ADHD; (2) To evaluate the role of psychological process variables (mindfulness and emotional regulation) as mediators of 5-month follow-up clinical outcomes; (3) To preliminarily explore whether specific sociodemographic and clinical characteristics can predict the short-and medium-term clinical response to the specific treatments. Methods and analysis Participants will be 120 children (7 to 12 years) with ADHD recruited at Child and Adolescent Mental Health Service (CAMHS) Sant Joan de Déu Terres de Lleida (Spain) randomly allocated to one of the four study arms: TAU vs. TAU + CT vs. TAU + M4H vs. TAU + MCT. An assessment to collect ADHD symptoms, Executive Functions (EF), comorbid symptoms and global functioning will be conducted pre-intervention, post-intervention (2 months after baseline) and at the 5-month follow-up. Linear mixed models and mediational models will be computed. Discussion If the preliminary effectiveness and feasibility of the MCT are demonstrated, this study could be a preliminary basis to do a full RCT with a larger sample to definitively validate the intervention. The MCT could be applied in clinical practice if it is definitively validated. Clinical trial registration:ClinicalTrials.gov, identifier, NCT05937347. https://clinicaltrials.gov/study/NCT05937347?locStr=Spain&country=Spain&cond=ADHD&intr=Mindfulness&rank=1.",
+      "resumen": "Introduction Attention Deficit Hyperactivity Disorder (ADHD) has a global mean prevalence of 5%. Cognitive Training (CT) and Mindfulness-Based Interventions (MBIs) have shown promising results in managing ADHD symptoms, but they are not its Treatment-As-Usual (TAU). The NeuroMind Study aims to evaluate the preliminary effectiveness and feasibility of three interventions: Mindfulness for Health (M4H), CT using the NeuronUP® platform (CT), and a combination of both, Mindfulness Cognitive Training (MCT). There is empirical evidence supporting the effectiveness of the M4H and NeuronUP® platform; however, this study explores for the first time the effectiveness of MCT and CT, as well as the integration of M4H into TAU. The objectives of this 5-month Randomized Controlled Trial (RCT) are: (1) To analyze the preliminary effectiveness and feasibility of M4H, CT or a combination of both (MCT) added to TAU for children with ADHD; (2) To evaluate the role of psychological process variables (mindfulness and emotional regulation) as mediators of 5-month follow-up clinical outcomes; (3) To preliminarily explore whether specific sociodemographic and clinical characteristics can predict the short-and medium-term clinical response to the specific treatments. Methods and analysis Participants will be 120 children (7 to 12 years) with ADHD recruited at Child and Adolescent Mental Health Service (CAMHS) Sant Joan de Déu Terres de Lleida (Spain) randomly allocated to one of the four study arms: TAU vs. TAU + CT vs. TAU + M4H vs. TAU + MCT. An assessment to collect ADHD symptoms, Executive Functions (EF), comorbid symptoms and global functioning will be conducted pre-intervention, post-intervention (2 months after baseline) and at the 5-month follow-up. Linear mixed models and mediational models will be computed. Discussion If the preliminary effectiveness and feasibility of the MCT are demonstrated, this study could be a preliminary basis to do a full RCT with a larger sample to definitively validate the intervention. The MCT could be applied in clinical practice if it is definitively validated. Clinical trial registration:ClinicalTrials.gov, identifier, NCT05937347. https://clinicaltrials.gov/study/NCT05937347?locStr=Spain&country=Spain&cond=ADHD&intr=Mindfulness&rank=1.",
+      "autores": [
+        "Tania Badia-Aguarón",
+        "E. Royuela-Colomer",
+        "Vanessa Pera-Guardiola",
+        "Pere Vergés-Balasch",
+        "Ausiàs Cebolla",
+        "J. V. Luciano",
+        "J. Soler",
+        "Albert Feliu-Soler",
+        "Anna Huguet Miguel"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 2,
+      "numero_referencias": 78,
+      "venue": "Frontiers in Psychology",
+      "journal": "Frontiers in Psychology",
+      "doi": "10.3389/fpsyg.2024.1291198",
+      "pdf_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2024.1291198/pdf",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 4761
+    },
+    {
+      "id": "0cb774089870773468d73ca5b25d017f4c260079",
+      "titulo": "Comparison of the Effectiveness of Spiritual Self-Care Training and Mindfulness-Based Cognitive Therapy on Affective Capital in Patients Undergoing Hemodialysis",
+      "fecha_publicacion": "",
+      "url": "https://www.semanticscholar.org/paper/0cb774089870773468d73ca5b25d017f4c260079",
+      "contenido_texto": "Objective: This study aimed to compare the effectiveness of spiritual self-care training and mindfulness-based cognitive therapy on the components of affective capital in patients undergoing hemodialysis.\n\nMethods and Materials: The present research employed a quasi-experimental design with three phases: pre-test, post-test, and follow-up, along with a control group. The statistical population consisted of kidney patients undergoing hemodialysis in Isfahan in autumn 2024, from which 60 patients were purposefully selected and assigned to three groups (20 participants in each group). The Affective Capital Questionnaire (Golparvar, 2016) was used to measure the dependent variable across the three stages. The two intervention groups each received 10 treatment sessions lasting 75 to 90 minutes, while the control group received no intervention. Data were analyzed using repeated measures ANOVA and Bonferroni post hoc test through SPSS version 26.\n\nFindings: The results indicated significant differences between spiritual self-care training and mindfulness-based cognitive therapy compared to the control group in the three components of affective capital: positive affect, sense of vitality, and joy (p < 0.01). The two interventions—spiritual self-care training and mindfulness-based cognitive therapy—had equal effectiveness across all three components of affective capital (p > 0.05).\n\nConclusion: Given the effectiveness of both interventions in enhancing components of affective capital, it is recommended that these training programs be integrated into the treatment plans of kidney patients undergoing hemodialysis alongside biomedical and medical interventions.",
+      "resumen": "Objective: This study aimed to compare the effectiveness of spiritual self-care training and mindfulness-based cognitive therapy on the components of affective capital in patients undergoing hemodialysis.\n\nMethods and Materials: The present research employed a quasi-experimental design with three phases: pre-test, post-test, and follow-up, along with a control group. The statistical population consisted of kidney patients undergoing hemodialysis in Isfahan in autumn 2024, from which 60 patients were purposefully selected and assigned to three groups (20 participants in each group). The Affective Capital Questionnaire (Golparvar, 2016) was used to measure the dependent variable across the three stages. The two intervention groups each received 10 treatment sessions lasting 75 to 90 minutes, while the control group received no intervention. Data were analyzed using repeated measures ANOVA and Bonferroni post hoc test through SPSS version 26.\n\nFindings: The results indicated significant differences between spiritual self-care training and mindfulness-based cognitive therapy compared to the control group in the three components of affective capital: positive affect, sense of vitality, and joy (p < 0.01). The two interventions—spiritual self-care training and mindfulness-based cognitive therapy—had equal effectiveness across all three components of affective capital (p > 0.05).\n\nConclusion: Given the effectiveness of both interventions in enhancing components of affective capital, it is recommended that these training programs be integrated into the treatment plans of kidney patients undergoing hemodialysis alongside biomedical and medical interventions.",
+      "autores": [
+        "Azam Salehi Mobarakeh",
+        "Mohsen Golparvar",
+        "Zahra Yousefi"
+      ],
+      "temas": [],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 0,
+      "numero_referencias": 0,
+      "venue": "Quarterly of Experimental and Cognitive Psychology",
+      "journal": "Quarterly of Experimental and Cognitive Psychology",
+      "doi": "10.61838/qecp.88",
+      "pdf_url": "",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 3514
+    },
+    {
+      "id": "34b2e3ad36c7fbba1e93382dac5182a68f51de2b",
+      "titulo": "Mindfulness-Based Attention Training Improves Cognitive and Affective Processes in Daily Life in Remitted Patients with Recurrent Depression: A Randomized Controlled Trial",
+      "fecha_publicacion": "2018-05-16",
+      "url": "https://www.semanticscholar.org/paper/34b2e3ad36c7fbba1e93382dac5182a68f51de2b",
+      "contenido_texto": "Mindfulness-Based Attention Training Improves Cognitive and Affective Processes in Daily Life in Remitted Patients with Recurrent Depression: A Randomized Controlled Trial",
+      "resumen": "",
+      "autores": [
+        "C. Timm",
+        "Bettina Rachota-Ubl",
+        "Theresa Beddig",
+        "V. Zamoscik",
+        "U. Ebner-Priemer",
+        "I. Reinhard",
+        "P. Kirsch",
+        "C. Kuehner"
+      ],
+      "temas": [
+        "Medicine",
+        "Psychology"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 21,
+      "numero_referencias": 10,
+      "venue": "Psychotherapy and Psychosomatics",
+      "journal": "Psychotherapy and Psychosomatics",
+      "doi": "10.1159/000488862",
+      "pdf_url": "",
+      "fuente_contenido": "title",
+      "longitud_contenido": 342
+    },
+    {
+      "id": "46167ebe77ba4e10cc69cbf2e8bdcc17f862ed53",
+      "titulo": "Perfectionism as Possible Predictor for Treatment Success in Mindfulness-Based Cognitive Therapy and Metacognitive Training as Third-Wave Treatments for Obsessive-Compulsive Disorder",
+      "fecha_publicacion": "2023-03-16",
+      "url": "https://www.semanticscholar.org/paper/46167ebe77ba4e10cc69cbf2e8bdcc17f862ed53",
+      "contenido_texto": "Background Identifying predictors of treatment outcome can guide treatment selection and optimize use of resources. In patients affected by obsessive-compulsive disorder (OCD), perfectionism has emerged as one possible predictor, with some data suggesting that cognitive-behavioral therapy outcomes are poorer for more perfectionistic patients. Findings so far are inconsistent, however, and research has yet to be extended to newer treatment approaches. Methods We administered measures of concern over mistakes, clinical perfectionism, as well as OCD and depression symptom severity to a sample of OCD patients in out-patient group treatments ( N  = 61), namely, metacognitive training (MCT-OCD) or mindfulness-based cognitive therapy (MBCT) for OCD. Hierarchical data over time was submitted to multi-level analysis. Results Neither concern over mistakes nor clinical perfectionism at baseline predicted OCD symptoms across time points. However, concern over mistakes at baseline did significantly predict comorbid depressive symptoms. Furthermore, exploratory analysis revealed change in clinical perfectionism during treatment as a predictor of OCD symptoms at follow-up. Conclusion These results suggest that initial concern over mistakes may not prevent patients with OCD from benefitting from third-wave treatments. Change in clinical perfectionism may present a putative process of therapeutic change. Limitations and avenues for future research are discussed.",
+      "resumen": "Background Identifying predictors of treatment outcome can guide treatment selection and optimize use of resources. In patients affected by obsessive-compulsive disorder (OCD), perfectionism has emerged as one possible predictor, with some data suggesting that cognitive-behavioral therapy outcomes are poorer for more perfectionistic patients. Findings so far are inconsistent, however, and research has yet to be extended to newer treatment approaches. Methods We administered measures of concern over mistakes, clinical perfectionism, as well as OCD and depression symptom severity to a sample of OCD patients in out-patient group treatments ( N  = 61), namely, metacognitive training (MCT-OCD) or mindfulness-based cognitive therapy (MBCT) for OCD. Hierarchical data over time was submitted to multi-level analysis. Results Neither concern over mistakes nor clinical perfectionism at baseline predicted OCD symptoms across time points. However, concern over mistakes at baseline did significantly predict comorbid depressive symptoms. Furthermore, exploratory analysis revealed change in clinical perfectionism during treatment as a predictor of OCD symptoms at follow-up. Conclusion These results suggest that initial concern over mistakes may not prevent patients with OCD from benefitting from third-wave treatments. Change in clinical perfectionism may present a putative process of therapeutic change. Limitations and avenues for future research are discussed.",
+      "autores": [
+        "Nathalie Claus",
+        "Franziska Miegel",
+        "Lena Jelinek",
+        "Sarah Landmann",
+        "S. Moritz",
+        "A. Külz",
+        "J. Rubel",
+        "Barbara Cludius"
+      ],
+      "temas": [],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 2,
+      "numero_referencias": 93,
+      "venue": "Cognitive Therapy and Research",
+      "journal": "Cognitive Therapy and Research",
+      "doi": "10.1007/s10608-023-10361-0",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10608-023-10361-0.pdf",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 3120
+    },
+    {
+      "id": "4dd17b060e58555d92e9413fc86a00d3134aaf13",
+      "titulo": "Efficacy of Mindfulness-Based Cognitive Training in Surgery",
+      "fecha_publicacion": "2019-05-01",
+      "url": "https://www.semanticscholar.org/paper/4dd17b060e58555d92e9413fc86a00d3134aaf13",
+      "contenido_texto": "Key Points Question Is there preliminary evidence to support the effectiveness of mindfulness-based stress reduction for improving well-being and performance in postgraduate year 1 surgery residents? Findings In this pilot randomized clinical trial of 21 first-year surgery residents, taking a modified mindfulness-based stress reduction class was associated with higher mindfulness, lower stress, better executive function scores, faster motor skills, and unique activation of neural substrates associated with executive control and self-awareness during an emotional regulation task compared with control participants. Meaning Mindfulness-based stress reduction appeared to mitigate stress and enhance executive function in surgery residents, supporting the value of larger, more definitive trials of this promising intervention for surgeons.",
+      "resumen": "Key Points Question Is there preliminary evidence to support the effectiveness of mindfulness-based stress reduction for improving well-being and performance in postgraduate year 1 surgery residents? Findings In this pilot randomized clinical trial of 21 first-year surgery residents, taking a modified mindfulness-based stress reduction class was associated with higher mindfulness, lower stress, better executive function scores, faster motor skills, and unique activation of neural substrates associated with executive control and self-awareness during an emotional regulation task compared with control participants. Meaning Mindfulness-based stress reduction appeared to mitigate stress and enhance executive function in surgery residents, supporting the value of larger, more definitive trials of this promising intervention for surgeons.",
+      "autores": [
+        "C. Lebares",
+        "Ekaterina Guvva",
+        "M. Olaru",
+        "Leo P. Sugrue",
+        "A. Staffaroni",
+        "K. Delucchi",
+        "J. Kramer",
+        "N. Ascher",
+        "H. Harris"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 111,
+      "numero_referencias": 71,
+      "venue": "JAMA Network Open",
+      "journal": "JAMA Network Open",
+      "doi": "10.1001/jamanetworkopen.2019.4108",
+      "pdf_url": "https://jamanetwork.com/journals/jamanetworkopen/articlepdf/2734060/lebares_2019_oi_190180.pdf",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 1747
+    },
+    {
+      "id": "06d7b8438efe92eeb129e2c5b273878060d039dd",
+      "titulo": "The Effect of Mindfulness-Based Cognitive Therapy and Emotion-Regulation Training on Rumination and Social Anxiety in Teenagers Prone to Addiction",
+      "fecha_publicacion": "2021-01-01",
+      "url": "https://www.semanticscholar.org/paper/06d7b8438efe92eeb129e2c5b273878060d039dd",
+      "contenido_texto": "Article Info Background: The issue of addiction among teenagers is critically important due to the sensitive nature of this life stage and its role in their future life. The present study aims to investigate the effectiveness of mindfulness-based cognitive therapy and emotionregulation training on rumination and social anxiety in teenagers prone to addiction living in group foster care centers in 2018. Materials and Methods: This is an experimental research with a pre-test, post-test, and follow-up design. The statistical population included all male teenagers aged 13 to 18 years living in group foster care centers of Tehran in 2018. Using the convenience sampling method, 45 teenagers were selected and randomly divided into two experimental groups and a control group (n= 15 per group). The research instrument included the Addiction Potential Scale (APS), the Social Phobia Inventory (SPIN), and the Ruminative Response Scale (RRS). SPSS version 22.0 was further used to analyze the data. Results: The mean of the post-test scores of rumination and physiological symptoms in the cognitive therapy group (55.00±2.00 and 10.47±1.88, respectively) and the emotionregulation group (61.80±5.28 and 11.40±1.24, respectively) were significantly lower than them in the control groups (69.07 ± 1.99 and 13.00 ± 1.55, respectively). The results indicated a significant effect of mindfulness-based cognitive therapy and emotionregulation training on rumination and social anxiety in teenagers (p<0.05). Conclusion: Mindfulness-based cognitive therapy and emotion-regulation training can be used to reduce the social anxiety and rumination of teenagers prone to addiction.",
+      "resumen": "Article Info Background: The issue of addiction among teenagers is critically important due to the sensitive nature of this life stage and its role in their future life. The present study aims to investigate the effectiveness of mindfulness-based cognitive therapy and emotionregulation training on rumination and social anxiety in teenagers prone to addiction living in group foster care centers in 2018. Materials and Methods: This is an experimental research with a pre-test, post-test, and follow-up design. The statistical population included all male teenagers aged 13 to 18 years living in group foster care centers of Tehran in 2018. Using the convenience sampling method, 45 teenagers were selected and randomly divided into two experimental groups and a control group (n= 15 per group). The research instrument included the Addiction Potential Scale (APS), the Social Phobia Inventory (SPIN), and the Ruminative Response Scale (RRS). SPSS version 22.0 was further used to analyze the data. Results: The mean of the post-test scores of rumination and physiological symptoms in the cognitive therapy group (55.00±2.00 and 10.47±1.88, respectively) and the emotionregulation group (61.80±5.28 and 11.40±1.24, respectively) were significantly lower than them in the control groups (69.07 ± 1.99 and 13.00 ± 1.55, respectively). The results indicated a significant effect of mindfulness-based cognitive therapy and emotionregulation training on rumination and social anxiety in teenagers (p<0.05). Conclusion: Mindfulness-based cognitive therapy and emotion-regulation training can be used to reduce the social anxiety and rumination of teenagers prone to addiction.",
+      "autores": [
+        "Jahangir Kashefinishabouri",
+        "Zahra Eftekhar Saadi",
+        "R. Pasha",
+        "A. Heidari",
+        "B. Makvandi"
+      ],
+      "temas": [],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 9,
+      "numero_referencias": 62,
+      "venue": "Journal of Occupational Health and Epidemiology",
+      "journal": "Journal of Occupational Health and Epidemiology",
+      "doi": "10.52547/johe.10.1.1",
+      "pdf_url": "http://johe.rums.ac.ir/files/site1/user_files_2a71e2/eftekhar-A-10-378-1-4a2f150.pdf",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 3488
+    },
+    {
+      "id": "68e7ed7ba14b9e3c39cb9afe24e299ecddc4de66",
+      "titulo": "Can Mindfulness-Based Training Improve Positive Emotion and Cognitive Ability in Chinese Non-clinical Population? A Pilot Study",
+      "fecha_publicacion": "2019-07-03",
+      "url": "https://www.semanticscholar.org/paper/68e7ed7ba14b9e3c39cb9afe24e299ecddc4de66",
+      "contenido_texto": "Objective Based on eastern philosophy, mindfulness is becoming popular for human being’s mental health and well-being in western countries. In this study, we proposed to explore the effectiveness and potential pathway of mindfulness-based training (MBT) on Chinese Non-clinical higher education students’ cognition and emotion. Methods A paired control design was used. 48 higher education students (24 in MBT group, 24 in control group) were recruited in the study. The MBT group engaged in a 12-week MBT. A package of measurements, including sustained attention tasks (The Continuous Performance Test, CPT), executive function task (Stroop) for cognitive functions, the self-reported mindfulness levels (The Mindful Attention Awareness Scale, MAAS) and emotion (The Profile of Mood States, POMS), were apply for all participants at baseline and every 4 weeks during next 12 weeks. Results There were no differences in baseline demographic variables between two groups. Over the 12-week training, participants assigned to MBT group had a significantly greater reduction in CPT reaction time (Cohen’s d 0.72), significantly greater improvement in positive emotion (Vigor-Activity, VA) (Cohen’s d 1.08) and in MAAS (Cohen’s d 0.49) than those assigned to control group. And, MAAS at 4th week could significantly predict the CPT RT and VA at 8th week in the MBT group. VA at 4th week could significantly predict the CPT RT at 8th week (B = 4.88, t = 2.21, p = 0.034, R2= 0.35). Conclusion This study shows the efficiency of 12-week MBT on Chinese Non-clinical students’ cognition and emotion. Mindfulness training may impact cognition and emotion through the improvement in mindfulness level, and may impact cognition through the improvement in positive emotion.",
+      "resumen": "Objective Based on eastern philosophy, mindfulness is becoming popular for human being’s mental health and well-being in western countries. In this study, we proposed to explore the effectiveness and potential pathway of mindfulness-based training (MBT) on Chinese Non-clinical higher education students’ cognition and emotion. Methods A paired control design was used. 48 higher education students (24 in MBT group, 24 in control group) were recruited in the study. The MBT group engaged in a 12-week MBT. A package of measurements, including sustained attention tasks (The Continuous Performance Test, CPT), executive function task (Stroop) for cognitive functions, the self-reported mindfulness levels (The Mindful Attention Awareness Scale, MAAS) and emotion (The Profile of Mood States, POMS), were apply for all participants at baseline and every 4 weeks during next 12 weeks. Results There were no differences in baseline demographic variables between two groups. Over the 12-week training, participants assigned to MBT group had a significantly greater reduction in CPT reaction time (Cohen’s d 0.72), significantly greater improvement in positive emotion (Vigor-Activity, VA) (Cohen’s d 1.08) and in MAAS (Cohen’s d 0.49) than those assigned to control group. And, MAAS at 4th week could significantly predict the CPT RT and VA at 8th week in the MBT group. VA at 4th week could significantly predict the CPT RT at 8th week (B = 4.88, t = 2.21, p = 0.034, R2= 0.35). Conclusion This study shows the efficiency of 12-week MBT on Chinese Non-clinical students’ cognition and emotion. Mindfulness training may impact cognition and emotion through the improvement in mindfulness level, and may impact cognition through the improvement in positive emotion.",
+      "autores": [
+        "Tingfei Zhu",
+        "Jiang Xue",
+        "Astrid Montuclard",
+        "Yuxing Jiang",
+        "W. Weng",
+        "Shulin Chen"
+      ],
+      "temas": [
+        "Medicine",
+        "Psychology"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 20,
+      "numero_referencias": 77,
+      "venue": "Frontiers in Psychology",
+      "journal": "Frontiers in Psychology",
+      "doi": "10.3389/fpsyg.2019.01549",
+      "pdf_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2019.01549/pdf",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 3647
+    },
+    {
+      "id": "e052bf878d6eb91f7980f0238687748a3c6bee33",
+      "titulo": "Brain Exercises Anywhere Anytime: A Self-Training System for Executive Function",
+      "fecha_publicacion": "",
+      "url": "https://www.semanticscholar.org/paper/e052bf878d6eb91f7980f0238687748a3c6bee33",
+      "contenido_texto": "Smartphones are ideal for tracking individuals’ behavioral responses. Traditional laboratory-based psychological trials aimed at training cognitive functions face a problem when participants cannot finish their tasks within a scheduled time. In this paper, we developed a self-training system that helps people to enhance their cognitive functions through mental exercises. The system utilizes the advantages of mobile computing and Internet connection. Participants can finish their mental exercises no matter where they are and can send the results back to the data server. Administrators can track all participants’ status on a web-based system. This study investigates in situ the 20-session use of a mobile application. The results reveal that the users significantly enhanced their level of executive functions. The dropout rate was very small. This application, which uses a cloud data server, makes it more efficient and cost-effective in conducting psychological training programs. The proposed system provides a basic smartphone-based system for psychological trials and can be further improved by combining other techniques such as speech recognition and data-mining techniques.",
+      "resumen": "Smartphones are ideal for tracking individuals’ behavioral responses. Traditional laboratory-based psychological trials aimed at training cognitive functions face a problem when participants cannot finish their tasks within a scheduled time. In this paper, we developed a self-training system that helps people to enhance their cognitive functions through mental exercises. The system utilizes the advantages of mobile computing and Internet connection. Participants can finish their mental exercises no matter where they are and can send the results back to the data server. Administrators can track all participants’ status on a web-based system. This study investigates in situ the 20-session use of a mobile application. The results reveal that the users significantly enhanced their level of executive functions. The dropout rate was very small. This application, which uses a cloud data server, makes it more efficient and cost-effective in conducting psychological training programs. The proposed system provides a basic smartphone-based system for psychological trials and can be further improved by combining other techniques such as speech recognition and data-mining techniques.",
+      "autores": [
+        "Sheng-Hsiang Yu",
+        "Wei-Lun Lin",
+        "Sheng-Wei Wang"
+      ],
+      "temas": [
+        "Computer Science"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 0,
+      "numero_referencias": 0,
+      "venue": "Mobile Information Systems",
+      "journal": "Mob. Inf. Syst.",
+      "doi": "10.1155/2021/3617941",
+      "pdf_url": "https://doi.org/10.1155/2021/3617941",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 2457
+    },
+    {
+      "id": "f97485a284d762505d68e50c2b69dc541f258893",
+      "titulo": "Executive Function Training for Children with Attention Deficit Hyperactivity Disorder",
+      "fecha_publicacion": "2017-03-05",
+      "url": "https://www.semanticscholar.org/paper/f97485a284d762505d68e50c2b69dc541f258893",
+      "contenido_texto": "Background: Accumulating evidence indicates that attention deficit hyperactivity disorder (ADHD) is associated with core deficits in executive function (EF) which predicts poorer academic and occupational functioning. This makes early intervention targeting EF impairments important to prevent long-term negative outcomes. Cognitive training is a potential ADHD treatment target. The present study aimed to explore the efficacy, feasibility, and acceptability of a cognitive training program (targeting child's multiple EF components and involving parent support in daily life), as a nonpharmacological intervention for children with ADHD. Methods: Forty-four school -age children with ADHD and their parents participated in 12 sessions of EF training (last for 12 weeks) and 88 health controls (HC) were also recruited. Training effects were explored using both neuropsychological tests (Stroop color-word test, Rey-Osterrieth complex figure test, trail making test, tower of Hanoi, and false-belief task) and reports of daily life (ADHD rating scale-IV, Conners’ parent rating scale, and behavior rating inventory of executive function [BRIEF]) by analysis of paired sample t-test and Wilcoxon signed-rank test. The differences on EF performances between children with ADHD after training and HC were explored using multivariate analysis. Results: The results (before vs. after EF training) showed that after intervention, the children with ADHD presented better performances of EF both in neuropsychological tests (word interference of Stroop: 36.1 ± 14.6 vs. 27.1 ± 11.1, t = 4.731, P < 0.001; shift time of TMT: 194.9 ± 115.4 vs. 124.8 ± 72.4, Z = –4.639, P < 0.001; false-belief task: &khgr;2 = 6.932, P = 0.008) and reports of daily life (global executive composite of BRIEF: 148.9 ± 17.5 vs. 127.8 ± 17.5, t = 6.433, P < 0.001). The performances on EF tasks for children with ADHD after EF training could match with the level of HC children. The ADHD symptoms (ADHD rating scale total score: 32.4 ± 8.9 vs. 22.9 ± 8.2, t = 6.331, P < 0.001) and behavioral problems of the children as reported by parents also reduced significantly after the intervention. Participants reported that the EF training program was feasible to administer and acceptable. Conclusions: The EF training program was feasible and acceptable to children with ADHD and parents. Although replication with a larger sample and an active control group are needed, EF training program with multiple EF focus and parent involving in real-life activities could be a potentially promising intervention associated with significant EF (near transfer) and ADHD symptoms improvement (far transfer).",
+      "resumen": "Background: Accumulating evidence indicates that attention deficit hyperactivity disorder (ADHD) is associated with core deficits in executive function (EF) which predicts poorer academic and occupational functioning. This makes early intervention targeting EF impairments important to prevent long-term negative outcomes. Cognitive training is a potential ADHD treatment target. The present study aimed to explore the efficacy, feasibility, and acceptability of a cognitive training program (targeting child's multiple EF components and involving parent support in daily life), as a nonpharmacological intervention for children with ADHD. Methods: Forty-four school -age children with ADHD and their parents participated in 12 sessions of EF training (last for 12 weeks) and 88 health controls (HC) were also recruited. Training effects were explored using both neuropsychological tests (Stroop color-word test, Rey-Osterrieth complex figure test, trail making test, tower of Hanoi, and false-belief task) and reports of daily life (ADHD rating scale-IV, Conners’ parent rating scale, and behavior rating inventory of executive function [BRIEF]) by analysis of paired sample t-test and Wilcoxon signed-rank test. The differences on EF performances between children with ADHD after training and HC were explored using multivariate analysis. Results: The results (before vs. after EF training) showed that after intervention, the children with ADHD presented better performances of EF both in neuropsychological tests (word interference of Stroop: 36.1 ± 14.6 vs. 27.1 ± 11.1, t = 4.731, P < 0.001; shift time of TMT: 194.9 ± 115.4 vs. 124.8 ± 72.4, Z = –4.639, P < 0.001; false-belief task: &khgr;2 = 6.932, P = 0.008) and reports of daily life (global executive composite of BRIEF: 148.9 ± 17.5 vs. 127.8 ± 17.5, t = 6.433, P < 0.001). The performances on EF tasks for children with ADHD after EF training could match with the level of HC children. The ADHD symptoms (ADHD rating scale total score: 32.4 ± 8.9 vs. 22.9 ± 8.2, t = 6.331, P < 0.001) and behavioral problems of the children as reported by parents also reduced significantly after the intervention. Participants reported that the EF training program was feasible to administer and acceptable. Conclusions: The EF training program was feasible and acceptable to children with ADHD and parents. Although replication with a larger sample and an active control group are needed, EF training program with multiple EF focus and parent involving in real-life activities could be a potentially promising intervention associated with significant EF (near transfer) and ADHD symptoms improvement (far transfer).",
+      "autores": [
+        "Lan Shuai",
+        "D. Daley",
+        "Yu-Feng Wang",
+        "Jinsong Zhang",
+        "Yan-Ting Kong",
+        "Xin Tan",
+        "Ning Ji"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 70,
+      "numero_referencias": 77,
+      "venue": "Chinese Medical Journal",
+      "journal": "Chinese Medical Journal",
+      "doi": "10.4103/0366-6999.200541",
+      "pdf_url": "https://doi.org/10.4103/0366-6999.200541",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 5416
+    },
+    {
+      "id": "3042f50505ca01c71938cfb0dc0a602c4d0b18ce",
+      "titulo": "Effect of Mobile-based Combined Working Memory and Attention Control Training on Craving, Impulsivity, and Working Memory of Male Opioid Addicts Under Methadone Therapy: A Randomized Controlled Clinical Trial",
+      "fecha_publicacion": "2024-01-01",
+      "url": "https://www.semanticscholar.org/paper/3042f50505ca01c71938cfb0dc0a602c4d0b18ce",
+      "contenido_texto": "Objectives This study aims to investigate the effect of combined working memory training (WMT) and attention control training (ACT) on craving, impulsivity, and working memory of opioid addicts under methadone therapy. Methods This is a randomized controlled clinical trial. Participants were 50 male opioid addicts who were selected from addiction treatment clinics in Mashhad, Iran. After their random allocation to the intervention and control group, the intervention group received WMT+ACT for 4 weeks using a mobile application. Pre- and post-test assessments were conducted using a craving scale, Barratt impulsiveness scale, and Wechsler's digit span test. Descriptive statistics and multivariate analysis of covariance were employed for data analysis. Results The combined intervention significantly reduced craving and impulsivity in the intervention group compared to the control group, but it had no significant effect on working memory (P>0.05). Conclusion The mobile-based WMT+ACT intervention is a useful intervention for male opioid addicts under methadone therapy.",
+      "resumen": "Objectives This study aims to investigate the effect of combined working memory training (WMT) and attention control training (ACT) on craving, impulsivity, and working memory of opioid addicts under methadone therapy. Methods This is a randomized controlled clinical trial. Participants were 50 male opioid addicts who were selected from addiction treatment clinics in Mashhad, Iran. After their random allocation to the intervention and control group, the intervention group received WMT+ACT for 4 weeks using a mobile application. Pre- and post-test assessments were conducted using a craving scale, Barratt impulsiveness scale, and Wechsler's digit span test. Descriptive statistics and multivariate analysis of covariance were employed for data analysis. Results The combined intervention significantly reduced craving and impulsivity in the intervention group compared to the control group, but it had no significant effect on working memory (P>0.05). Conclusion The mobile-based WMT+ACT intervention is a useful intervention for male opioid addicts under methadone therapy.",
+      "autores": [
+        "Farshad Sheybani",
+        "S. Aalaei",
+        "A. Talaei",
+        "Z. Salimi",
+        "Reza Emran"
+      ],
+      "temas": [],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 2,
+      "numero_referencias": 31,
+      "venue": "Iranian Journal of Psychiatry and Clinical Psychology",
+      "journal": "Iranian Journal of Psychiatry and Clinical Psychology",
+      "doi": "10.32598/ijpcp.29.4.4643.1",
+      "pdf_url": "http://ijpcp.iums.ac.ir/files/site1/user_files_350e23/rezaemran-A-10-4643-1-fc5f6f5.pdf",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 2368
+    },
+    {
+      "id": "fcda76051083fc5967434d3eca6eb9f58f510a9b",
+      "titulo": "Advanced EEG-Based Neuroadaptive Systems for Gamified Cognitive Training and Therapy",
+      "fecha_publicacion": "2025-04-28",
+      "url": "https://www.semanticscholar.org/paper/fcda76051083fc5967434d3eca6eb9f58f510a9b",
+      "contenido_texto": "Neuroadaptive systems such as those based on EEG have great potential for cognitive and rehabilitative training. However, there are issues of scalability, noise and when it comes to different types of users they do not perform well. To address these limitations, this study proposes the highly innovative EEG-based neuroadaptive system that incorporates signal processing; deep learning; and adaptive gamified tools. This, in fact, forms the core of the proposed framework that employs empirical mode decomposition (EMD) and the discrete wavelet transform (DWT) for noise reduction and feature extraction in combination with convolutional and recurrent neural networks for automated, high-accuracy classification. He also used assistive technologies - LightSword and PATIENT- therefore; real time EEG feedback was used to adapt cognitive training tasks for example relaxation, concentration and memory training. The noise level efficiency of this experiment was 93.7%, the classifier correctly identified the data with 95.3% efficiency, and there was 27% enhancement in attention span and 21% reduction in stress level. Conducted with reference to different demographic characteristics and in the presence of extraneous noise, reliability testing further supported the flexibility of the proposed system. These results highlight the usefulness of the proposed framework for enhancing the effectiveness of EEG-based cognitive training with relevance to therapeutic, educational, and rehabilitation practices in the future. The studies done so far warrant further enhancement of its applicability, which can be studied by future research on multi-modal data integration and longitudinal studies.",
+      "resumen": "Neuroadaptive systems such as those based on EEG have great potential for cognitive and rehabilitative training. However, there are issues of scalability, noise and when it comes to different types of users they do not perform well. To address these limitations, this study proposes the highly innovative EEG-based neuroadaptive system that incorporates signal processing; deep learning; and adaptive gamified tools. This, in fact, forms the core of the proposed framework that employs empirical mode decomposition (EMD) and the discrete wavelet transform (DWT) for noise reduction and feature extraction in combination with convolutional and recurrent neural networks for automated, high-accuracy classification. He also used assistive technologies - LightSword and PATIENT- therefore; real time EEG feedback was used to adapt cognitive training tasks for example relaxation, concentration and memory training. The noise level efficiency of this experiment was 93.7%, the classifier correctly identified the data with 95.3% efficiency, and there was 27% enhancement in attention span and 21% reduction in stress level. Conducted with reference to different demographic characteristics and in the presence of extraneous noise, reliability testing further supported the flexibility of the proposed system. These results highlight the usefulness of the proposed framework for enhancing the effectiveness of EEG-based cognitive training with relevance to therapeutic, educational, and rehabilitation practices in the future. The studies done so far warrant further enhancement of its applicability, which can be studied by future research on multi-modal data integration and longitudinal studies.",
+      "autores": [
+        "Faris Abuhashish",
+        "Mohd Shahrizal Bin Sunar"
+      ],
+      "temas": [],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 0,
+      "numero_referencias": 23,
+      "venue": "2025 1st International Conference on Computational Intelligence Approaches and Applications (ICCIAA)",
+      "journal": "2025 1st International Conference on Computational Intelligence Approaches and Applications (ICCIAA)",
+      "doi": "10.1109/ICCIAA65327.2025.11013080",
+      "pdf_url": "",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 3470
+    },
+    {
+      "id": "d0faa1ccb195f5e3a1013841f8a5d790baff7641",
+      "titulo": "Ensembled DNN Model Based Enhancing Quality Education: Evaluating the Impact of Mindfulness of Students",
+      "fecha_publicacion": "2025-03-04",
+      "url": "https://www.semanticscholar.org/paper/d0faa1ccb195f5e3a1013841f8a5d790baff7641",
+      "contenido_texto": "Attention and concentration are critical cognitive skills that underpin academic success and overall child development. This study evaluates the impact of mindfulness-based interventions (MBIs) on attention and concentration in school-age children (6–12 years) using an ensembled deep neural network (DNN) model. Participants were stratified by age, gender, and prior mindfulness exposure, ensuring diversity and representation across socio-economic and geographic backgrounds. The MBI program included guided meditation, breathing exercises, and mindful activities delivered over 8–12 weeks, facilitated by certified instructors. Pre- and post-intervention assessments were conducted using standardized tools like the Stroop Test and Continuous Performance Task, supplemented by self-reports, surveys, and behavioral observations. The ensembled DNN model, combining Long Short-Term Memory (LSTM) networks and Convolutional Neural Networks (CNNs), achieved an accuracy of 98.11% on the training set, 97.85% on the validation set, and 97.50% on the testing set. Significant improvements were observed in attention metrics, including response time reduction (from 720ms to 655ms) and increased Stroop Test accuracy (82% to 89%, p< 0.001). Behavioral observations and qualitative feedback corroborated these findings, highlighting increased focus, reduced distractibility, and improved emotional regulation. This study demonstrates the effectiveness of MBIs in enhancing cognitive and emotional skills in children and validates the use of AI models for scalable evaluation. Future research should explore longitudinal effects and adaptability to varied cultural and educational contexts.",
+      "resumen": "Attention and concentration are critical cognitive skills that underpin academic success and overall child development. This study evaluates the impact of mindfulness-based interventions (MBIs) on attention and concentration in school-age children (6–12 years) using an ensembled deep neural network (DNN) model. Participants were stratified by age, gender, and prior mindfulness exposure, ensuring diversity and representation across socio-economic and geographic backgrounds. The MBI program included guided meditation, breathing exercises, and mindful activities delivered over 8–12 weeks, facilitated by certified instructors. Pre- and post-intervention assessments were conducted using standardized tools like the Stroop Test and Continuous Performance Task, supplemented by self-reports, surveys, and behavioral observations. The ensembled DNN model, combining Long Short-Term Memory (LSTM) networks and Convolutional Neural Networks (CNNs), achieved an accuracy of 98.11% on the training set, 97.85% on the validation set, and 97.50% on the testing set. Significant improvements were observed in attention metrics, including response time reduction (from 720ms to 655ms) and increased Stroop Test accuracy (82% to 89%, p< 0.001). Behavioral observations and qualitative feedback corroborated these findings, highlighting increased focus, reduced distractibility, and improved emotional regulation. This study demonstrates the effectiveness of MBIs in enhancing cognitive and emotional skills in children and validates the use of AI models for scalable evaluation. Future research should explore longitudinal effects and adaptability to varied cultural and educational contexts.",
+      "autores": [
+        "D. Anuradha",
+        "Asha Sundaram"
+      ],
+      "temas": [],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 0,
+      "numero_referencias": 15,
+      "venue": "2025 International Conference on Visual Analytics and Data Visualization (ICVADV)",
+      "journal": "2025 International Conference on Visual Analytics and Data Visualization (ICVADV)",
+      "doi": "10.1109/ICVADV63329.2025.10961430",
+      "pdf_url": "",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 3471
+    },
+    {
+      "id": "baa5cd3ec7b92aa28461e76304ffd8eaf1437c6e",
+      "titulo": "Digital Mindfulness-Based Intervention: Assessing Its Impact on Behavioral Outcomes in School Settings",
+      "fecha_publicacion": "2025-03-31",
+      "url": "https://www.semanticscholar.org/paper/baa5cd3ec7b92aa28461e76304ffd8eaf1437c6e",
+      "contenido_texto": "The integration of digital technology in school-based mindfulness programs has gained attention as a potential means to enhance student well-being. This randomized controlled trial examined the effects of a digital mindfulness-based intervention implemented in a classroom setting. A total of 353 students (aged 8–10 years) from three randomly selected schools in Washington, U.S. participated in the study. The schools were assigned to one of three conditions: a structured, sequenced delivery of sessions (DMBI-Playlist, n= 208 students), an ad hoc implementation of sessions without a set order (DMBI-No Playlist, n= 101 students), and a waiting control group (n= 44 students). Results indicated no statistically significant differences between the intervention and control groups in overall behavioral and emotional outcomes. However, students in the DMBI-Playlist condition demonstrated fewer conduct problems and more prosocial behaviors compared to those in the DMBI-No Playlist condition. Several study and intervention conditions that may have contributed to the DMBI's lack of impact are discussed, including sample sizes, teacher training, dosage, students' developmental readiness, and follow-up assessments. While digital interventions hold promise as scalable, accessible and cost-saving tools, further studies on their effectiveness are needed.",
+      "resumen": "The integration of digital technology in school-based mindfulness programs has gained attention as a potential means to enhance student well-being. This randomized controlled trial examined the effects of a digital mindfulness-based intervention implemented in a classroom setting. A total of 353 students (aged 8–10 years) from three randomly selected schools in Washington, U.S. participated in the study. The schools were assigned to one of three conditions: a structured, sequenced delivery of sessions (DMBI-Playlist, n= 208 students), an ad hoc implementation of sessions without a set order (DMBI-No Playlist, n= 101 students), and a waiting control group (n= 44 students). Results indicated no statistically significant differences between the intervention and control groups in overall behavioral and emotional outcomes. However, students in the DMBI-Playlist condition demonstrated fewer conduct problems and more prosocial behaviors compared to those in the DMBI-No Playlist condition. Several study and intervention conditions that may have contributed to the DMBI's lack of impact are discussed, including sample sizes, teacher training, dosage, students' developmental readiness, and follow-up assessments. While digital interventions hold promise as scalable, accessible and cost-saving tools, further studies on their effectiveness are needed.",
+      "autores": [
+        "J. Mihić"
+      ],
+      "temas": [],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 0,
+      "numero_referencias": 0,
+      "venue": "International journal of social policy and education",
+      "journal": "International Journal of Social Policy and Education",
+      "doi": "10.61494/ijspe.v7n1a3",
+      "pdf_url": "",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 2820
+    },
+    {
+      "id": "https://www.unesco.org/en/articles/unescos-ethics-teachers-training-course-fiji-focus-quality-ethics-education-pacific",
+      "titulo": "UNESCO’s Ethics Teachers Training Course in Fiji: Focus on Quality Ethics Education in the Pacific",
+      "fecha_publicacion": "2025-10-04",
+      "url": "https://www.unesco.org/en/articles/unescos-ethics-teachers-training-course-fiji-focus-quality-ethics-education-pacific",
+      "contenido_texto": "UNESCO’s Ethics Teachers Training Course (ETTC) hosted by Fiji National University on 14-18 October 2019 is bringing together ethics educators from around the country for an intensive week of immersive and interactive learning.\nHeld for the first time in the Pacific Small Island Developing State, this ETTC is a collaborative effort between UNESCO and Fiji National University, designed to respond to the bioethics teaching needs in Fiji and a wider Pacific region, with particular emphasis on Small Island Developing States. The participants are exploring effective ways to teach the universal ethical principles enshrined in UNESCO’s global standard-setting instruments, such as the Universal Declaration on Bioethics and Human Rights and the Declaration on Ethical Principles in relation to Climate Change.\nThe Course features sessions delivered by the leading ethics education experts, including the lecturers from theFiji National Universityand University of South Pacific, focusing on two important aspects: what to teach (content), and how to teach (pedagogy). The Programme of the Course also includes teaching demonstrations by the participants, followed by immediate feedback from the experts and the fellow participants.\nThe Ethic Teachers Training Course was developed by UNESCO and a group of experts from diverse cultural backgrounds to build the capacity of ethics educators on the methodology and pedagogy behind ethics teaching. UNESCO’s Bioethics Core Curriculum is a key ethics education tool that provides the structure of the ETTC.\nFor more information on ETTC project, please consult theETTC Brochureor Mr Irakli Khodeli (i.khodeli(at)unesco.org) at UNESCO Office, Jakarta.\nFor the Programme of the ETTC at Fiji National University and the list of facilitators, please clickhere.\nThis article is related to the United Nation’sSustainable Development Goals.",
+      "resumen": "UNESCO’s Ethics Teachers Training Course (ETTC) hosted by Fiji National University on 14-18 October 2019 is bringing together ethics educators from around the country for an intensive week of immersiv...",
+      "autores": [],
+      "temas": [
+        "mindfulness training focus improvement outcomes"
+      ],
+      "fuente": "UNESCO",
+      "termino_busqueda": "mindfulness training focus improvement outcomes",
+      "longitud_contenido": 1879,
+      "fuente_contenido": "articulo_completo",
+      "timestamp_carga": "2025-10-04T07:29:51.171335"
+    },
+    {
+      "id": "https://www.unesco.org/en/articles/unesco-mexico-unesco-associated-schools-focus-education-about-holocaust-and-genocide",
+      "titulo": "UNESCO Mexico & UNESCO Associated Schools focus on Education about the Holocaust and Genocide",
+      "fecha_publicacion": "2025-10-04",
+      "url": "https://www.unesco.org/en/articles/unesco-mexico-unesco-associated-schools-focus-education-about-holocaust-and-genocide",
+      "contenido_texto": "The UNESCO Mexico Office participated in a meeting of UNESCO Associated Schools Network (ASPnet) State coordinators in Mexico that took place from 15 to 16 March 2018 in Monterrey, Mexico. Organized by the Mexican Commission for Cooperation with UNESCO (CONALMEX) and the Secretary for Public Education, the reunion set a focus on education about the Holocaust and genocide.\nThe theme is in line with the values and principles promoted by ASPnet, including fundamental rights and human dignity, respect for diversity and international solidarity.\nDuring the meeting,UNESCO’s Policy Guide on Education about the Holocaust and preventing genocidewas presented to the participating coordinators of the 310 UNESCO ASPnet member- and 395 “ASPnet collaborating” schools in Mexico. Further topical input was provided by the exhibition “State of Deception: The Power of Nazi Propaganda”, on display on the conference premises. The exhibition was originally created by the United States Holocaust Memorial Museum (USHMM) in cooperation with The Holocaust and the United Nations Outreach Programme, to explain how the Nazi party used innovative propaganda techniques to come to power through elections and then drive the country to war and the systematic murder of 6 million Jews in Europe. The exhibit is a tool to help young people better evaluate the messaging they receive, in particular online and through social media.\nIn this context, Adolfo Rodríguez, education specialist from the UNESCO Mexico Office presented UNESCO’s publicationRethinking Education: Towards a global common good?, and highlighted how dealing with such cases of violent pasts relates to the broader role of education in promoting peace, tolerance and contributing to the prevention of violent extremism.\nIn a dedicated session on the second day of the meeting, Yael Siman Druker, from the Ibero-American University in Mexico City, presented on “Holocaust, Genocide and Global Citizenship”. Yael Siman Druker has been part of the two Mexican national teams that participated in the 2015 and 2017International Conference on Education and the Holocaust(ICEH), jointly organized by UNESCO and the USHMM. The conference trains and supports education stakeholders in their efforts to advance education about the Holocaust through the development of initiatives tailored to their respective national contexts.\nAs outcome of the 2015 ICEH, the Mexican national team has implemented a two-day academic conference at the Ibero-American University in cooperation with the Museum of Memory and Tolerance in Mexico City in fall 2016, published an educational handbook for teachers and piloted a bi-national teacher training program with Chile.\nThe 2017 team builds on the success of this first series of projects. Over the course of 2018, the team plans to cooperate with the Mexican Ministry of Education and experts from selected Mexican universities and institutes to continue to advance education about the Holocaust and genocide in Mexico.\nMexico has been increasingly advancing its efforts towards strengthening Education about the Holocaust and genocide in Mexican schools and higher education institutions. Since 2014, Mexico is a member of theUNESCO Latin American Network on Education about the Holocaust.",
+      "resumen": "The UNESCO Mexico Office participated in a meeting of UNESCO Associated Schools Network (ASPnet) State coordinators in Mexico that took place from 15 to 16 March 2018 in Monterrey, Mexico. Organized b...",
+      "autores": [],
+      "temas": [
+        "mindfulness training focus improvement outcomes"
+      ],
+      "fuente": "UNESCO",
+      "termino_busqueda": "mindfulness training focus improvement outcomes",
+      "longitud_contenido": 3271,
+      "fuente_contenido": "articulo_completo",
+      "timestamp_carga": "2025-10-04T08:07:36.187852"
+    }
+  ]
+}

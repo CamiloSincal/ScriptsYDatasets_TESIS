@@ -1,0 +1,1229 @@
+{
+  "metadata": {
+    "termino_busqueda": "media literacy curriculum and attention improvement",
+    "fecha_descarga": "2025-10-06T00:03:04.079759",
+    "total_articulos": 44
+  },
+  "articulos": [
+    {
+      "id": "35820958",
+      "titulo": "Level of health literacy in Latvia and Lithuania: a population-based study",
+      "fecha_publicacion": "2022-07-11",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/35820958/",
+      "contenido_texto": "Measuring and understanding the level of health literacy serves as a starting point for developing various policies in health care. The consequences of weak health literacy competencies are severe; they result in riskier health behaviour, poorer health status, more frequent emergency visits and hospitalizations. This research has three aims: We employ a validated survey tool, the 47-item European Health Literacy Questionnaire (HLS-EU-Q). In addition to the 47 questions in the domains of health care, disease prevention, and health promotion, the participants’ demographic and socioeconomic characteristics are assessed. Face-to-face paper-assisted surveys are conducted with randomly selected residents from Latvia and Lithuania. The level of health literacy is measured by the health literacy index. Spearman correlation analyses and multiple regressions models are employed for investigating the association between the health literacy level and its determinants. The survey tool is complemented with in-depth interviews with six healthcare industry experts in order to assess the most promising ways to improve the level of health literacy. The stratified random sampling with quota elements assured a representative sample in terms of gender, urban/rural distribution and regions. In Latvia, 79% of the population possesses weak health literacy competencies. In Lithuania, 73% of the population can be characterized with inadequate or problematic level of health literacy. The most important determinants of the health literacy level include age, financial situation, social status, and ethnicity. In particular, elderly (aged 76 and over) and the Latvian-speaking population are less health literate, while those having better financial situation and higher social status are more health literate. The three most promising ways to improve the level of health literacy, as suggested by the healthcare industry experts, include health education in schools, provision of structured health-related information in Latvian and Lithuanian, and guidelines for the most common health problems. The proportion of population with inadequate or problematic level of health literacy is higher in Latvia and Lithuania than in several other European countries. There is an urgent need to develop policies to improve it. The online version contains supplementary material available at 10.1186/s13690-022-00886-3.",
+      "resumen": "Measuring and understanding the level of health literacy serves as a starting point for developing various policies in health care. The consequences of weak health literacy competencies are severe; they result in riskier health behaviour, poorer health status, more frequent emergency visits and hospitalizations. This research has three aims: We employ a validated survey tool, the 47-item European Health Literacy Questionnaire (HLS-EU-Q). In addition to the 47 questions in the domains of health c...",
+      "autores": [
+        "Ieva Gatulytė",
+        "Valērija Verdiņa",
+        "Zane Vārpiņa",
+        "Ágnes Lublóy"
+      ],
+      "palabras_clave": [
+        "Health literacy",
+        "Population-based study",
+        "European health literacy survey (HLS-EU)",
+        "Latvia",
+        "Lithuania"
+      ],
+      "doi": "10.1186/s13690-022-00886-3",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2406
+    },
+    {
+      "id": "39246586",
+      "titulo": "Teaching critical thinking about health information and choices in secondary schools: human-centred design of digital resources",
+      "fecha_publicacion": "2024-09-04",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/39246586/",
+      "contenido_texto": "Learning to thinking critically about health information and choices can protect people from unnecessary suffering, harm, and resource waste. Earlier work revealed that children can learn these skills, but printing costs and curricula compatibility remain important barriers to school implementation. We aimed to develop a set of digital learning resources for students to think critically about health that were suitable for use in Kenyan, Rwandan, and Ugandan secondary schools. We conducted work in two phases collaborating with teachers, students, schools, and national curriculum development offices using a human-centred design approach. First, we conducted context analyses and an overview of teaching strategies, prioritised content and collected examples. Next, we developed lessons and guidance iteratively, informed by data from user-testing, individual and group interviews, and school pilots. Final resources include online lesson plans, teachers’ guide, and extra resources, with lesson plans in two modes, for use in a classroom equipped with a blackboard/ﬂip-chart and a projector. The resources are accessible offline for use when electricity or Internet is lacking. Teachers preferred the projector mode, as it provided structure and a focal point for class attention. Feedback was largely positive, with teachers and students appreciating the learning and experiencing it as relevant. Four main challenges included time to teach lessons; incorrect comprehension; identifying suitable examples; and technical, logistical, and behavioural challenges with a student-computer mode that we piloted. We resolved challenges by simplifying and combining lessons; increasing opportunities for review and assessment; developing teacher training materials, creating a searchable set of examples; and deactivating the student-computer mode. Using a human-centred design approach, we created digital resources for teaching secondary school students to think critically about health actions and for training teachers.",
+      "resumen": "Learning to thinking critically about health information and choices can protect people from unnecessary suffering, harm, and resource waste. Earlier work revealed that children can learn these skills, but printing costs and curricula compatibility remain important barriers to school implementation. We aimed to develop a set of digital learning resources for students to think critically about health that were suitable for use in Kenyan, Rwandan, and Ugandan secondary schools. We conducted work i...",
+      "autores": [
+        "Sarah Rosenbaum",
+        "Jenny Moberg",
+        "Faith Chesire",
+        "Michael Mugisha",
+        "Ronald Ssenyonga",
+        "Marlyn A Ochieng",
+        "Clarisse Marie Claudine Simbi",
+        "Esther Nakyejwe",
+        "Benson Ngatia",
+        "Gabriel Rada",
+        "Juan Vásquez-Laval",
+        "José Damián Garrido",
+        "Grace Baguma",
+        "Sam Kuloba",
+        "Edward Sebukyu",
+        "Richard Kabanda",
+        "Irene Mwenyango",
+        "Tonny Muzaale",
+        "Pamela Nandi",
+        "Jane Njue",
+        "Cyril Oyuga",
+        "Florian Rutiyomba",
+        "Felecien Rugengamanzi",
+        "Joan Murungi",
+        "Allen Nsangi",
+        "Daniel Semakula",
+        "Margaret Kaseje",
+        "Nelson Sewankambo",
+        "Laetitia Nyirazinyoye",
+        "Simon Lewin",
+        "Andrew D Oxman",
+        "Matt Oxman",
+        "Cynthia Baur",
+        "Sarah Rosenbaum",
+        "Catherine Mathews",
+        "Anke Steckelberg",
+        "Sarah Rosenbaum"
+      ],
+      "palabras_clave": [
+        "critical thinking",
+        "critical health literacy",
+        "informed decision making",
+        "infodemic",
+        "health education",
+        "secondary school",
+        "educational design",
+        "human centred design"
+      ],
+      "doi": "10.12688/f1000research.132580.3",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2022
+    },
+    {
+      "id": "40697730",
+      "titulo": "The impact of digital literacy on university students' innovation capability: evidence from Ningbo, China",
+      "fecha_publicacion": "2025-07-08",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40697730/",
+      "contenido_texto": "Digital literacy has become a necessary basic ability for university students and has profoundly influenced their learning attitudes and behavior. This study aims to explore the direct effects of digital literacy on innovation capability among university students and whether it varies with students' personal characteristics. This study developed new scales to measure the digital literacy and innovation capability of university students. Data was collected from 12 universities in Ningbo, China ( The findings showed that digital literacy positively correlated with university students' innovation capability (β = 0.76, University students with better digital literacy tend to be more innovative. The study suggests that higher education institutions should emerge from the traditional concept of curriculum systems, accelerate the construction of a digital literacy cultivation ecosystem considering different personal characteristics, and stimulate the innovation drive of university students.",
+      "resumen": "Digital literacy has become a necessary basic ability for university students and has profoundly influenced their learning attitudes and behavior. This study aims to explore the direct effects of digital literacy on innovation capability among university students and whether it varies with students' personal characteristics. This study developed new scales to measure the digital literacy and innovation capability of university students. Data was collected from 12 universities in Ningbo, China ( ...",
+      "autores": [
+        "Xingyu Zhou",
+        "Kaili Sun",
+        "Kai Zhu",
+        "Linru Feng",
+        "Qi Sun",
+        "Dongdong Zhong"
+      ],
+      "palabras_clave": [
+        "digital literacy",
+        "digital competence",
+        "innovation capability",
+        "higher education",
+        "university students"
+      ],
+      "doi": "10.3389/fpsyg.2025.1548817",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 998
+    },
+    {
+      "id": "40606110",
+      "titulo": "Associated factors and mediating effects on traditional Chinese medicine health information literacy in undergraduate nursing students",
+      "fecha_publicacion": "2025-06-18",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40606110/",
+      "contenido_texto": "To investigate the current status and associated factors of health information literacy in Traditional Chinese Medicine (TCM) among undergraduate nursing students and explore the mediating effects of these factors, with the aim of providing empirical evidence for optimizing the reform plan of TCM nursing curriculum. From November 2023 to December 2024, 215 undergraduate nursing students were selected as the research subjects and investigated using a general information questionnaire, the Health information literacy scale in TCM, and the scale of autonomous learning competencies of nursing undergraduates. The overall scores of health information literacy in TCM of undergraduate nursing students was (122.68 ± 33.41). Among the average scores of each dimension, the scores for information morality and cognitive ability of health preserving information in TCM were relatively high, while the scores for retrieving ability of health preserving information in TCM, evaluation ability of health preserving information in TCM and application ability of health preserving information in TCM were in the lower range. The factors associated with health information literacy in TCM were the students’ place of residence, autonomous learning competency, and having access to reliable TCM health information ( The health information literacy in TCM of undergraduate nursing students is associated with multiple factors, particularly their place of residence, autonomous learning competencies, and the availability of reliable health information in TCM. Universities should strengthen the cultivation of nursing undergraduates’ abilities to obtain and evaluate health information and optimize educational strategies for TCM nursing.",
+      "resumen": "To investigate the current status and associated factors of health information literacy in Traditional Chinese Medicine (TCM) among undergraduate nursing students and explore the mediating effects of these factors, with the aim of providing empirical evidence for optimizing the reform plan of TCM nursing curriculum. From November 2023 to December 2024, 215 undergraduate nursing students were selected as the research subjects and investigated using a general information questionnaire, the Health ...",
+      "autores": [
+        "Yanfei Liu",
+        "Jianke Lei",
+        "Luxin Wang",
+        "Zhenyuan Liu",
+        "Yu Wang",
+        "Hongxia Wang",
+        "Lamei Liu",
+        "Weihong Zhang"
+      ],
+      "palabras_clave": [
+        "traditional Chinese medicine",
+        "health information literacy",
+        "nursing students",
+        "autonomous learning competency",
+        "associated factor"
+      ],
+      "doi": "10.3389/fpubh.2025.1570934",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1728
+    },
+    {
+      "id": "36845560",
+      "titulo": "Freire’s hope in radically changing times: a dialogue for curriculum integration from science education to face the climate crisis",
+      "fecha_publicacion": "2023-02-19",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/36845560/",
+      "contenido_texto": "This article advances a dialogue for understanding curriculum integration as a form of radical pedagogy, starting from science education in times of climate crisis. The paper weaves Paulo Freire’s work about a radical form of emancipatory pedagogy, bell hooks’s proposal to transgress boundaries in teaching, and the landscape of identities for science persons in order to embrace a radical pedagogy for facing the climate crisis: an anti-oppressive curriculum integration practice. The issue of climate change education is discussed in its challenges as we present some findings about the role of policy in incorporating climate change in education in Chile and the experience of a teacher, Nataly, coauthor in this work, integrating curriculum as an action-research project. We propose that an anti-oppressive curriculum integration emerges from converging two approaches: curriculum design intended for sustaining democratic societies and thematic investigations proposed for liberatory practices of the oppressed.",
+      "resumen": "This article advances a dialogue for understanding curriculum integration as a form of radical pedagogy, starting from science education in times of climate crisis. The paper weaves Paulo Freire’s work about a radical form of emancipatory pedagogy, bell hooks’s proposal to transgress boundaries in teaching, and the landscape of identities for science persons in order to embrace a radical pedagogy for facing the climate crisis: an anti-oppressive curriculum integration practice. The issue of clim...",
+      "autores": [
+        "Iván Salinas",
+        "M. Beatriz Fernández",
+        "Daniel Johnson",
+        "Nataly Bastías"
+      ],
+      "palabras_clave": [
+        "Curriculum integration",
+        "Climate crisis",
+        "Anti-oppressive curriculum integration",
+        "Climate change education"
+      ],
+      "doi": "10.1007/s11422-023-10157-4",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1017
+    },
+    {
+      "id": "40867461",
+      "titulo": "A Scoping Review of Literacy Interventions Using Signed Languages for School-Age Deaf Students",
+      "fecha_publicacion": "2025-08-14",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40867461/",
+      "contenido_texto": "This scoping review systematically analyzes the nature and implications of existing research on literacy and literacy interventions that use a signed language among deaf students from preschool through college. We identified the findings associated with the use of sign languages on literacy outcomes for deaf students, and we analyzed the scope of the identified studies to uncover potential gaps in the research base. Fifteen empirical studies published between 2014 and 2025 met the inclusion criteria, featuring participants across a range of educational levels. Methodologies varied, with qualitative and group comparison designs most common. Studies addressed key literacy components (i.e., phonological awareness, fluency, vocabulary, comprehension, and composition) and findings indicate that integrating sign language into literacy instruction enhances language access and supports literacy learning. The results highlight the importance of responsive, multimodal instruction and point to the need for further research to fill identified gaps.",
+      "resumen": "This scoping review systematically analyzes the nature and implications of existing research on literacy and literacy interventions that use a signed language among deaf students from preschool through college. We identified the findings associated with the use of sign languages on literacy outcomes for deaf students, and we analyzed the scope of the identified studies to uncover potential gaps in the research base. Fifteen empirical studies published between 2014 and 2025 met the inclusion crit...",
+      "autores": [
+        "Hannah M. Dostal",
+        "Jessica A. Scott",
+        "Marissa D. Chappell",
+        "Christopher Black"
+      ],
+      "palabras_clave": [
+        "sign language",
+        "literacy",
+        "reading",
+        "writing"
+      ],
+      "doi": "10.3390/bs15081104",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1052
+    },
+    {
+      "id": "pubmed_-4824861885313565744",
+      "titulo": "Tools for assessing teacher digital literacy: a review",
+      "fecha_publicacion": "2023-01-19",
+      "url": "",
+      "contenido_texto": "With the rapid advancement of technology, digital literacy has become a key component in educators’ professional development. A wide range of assessment tools has been developed to measure teacher digital literacy; however, there has been no previous attempt to systematically synthesize and scrutinize those tools to improve evaluation of this ability among educators. The current study reviews literature on instruments that assess teacher digital literacy with the purposes of ascertaining the main aspects of it that recent researchers focus on in their evaluation, instrument types used for assessment, and the reliability and validity report, as well as the frameworks or models used to design assessment tools. The review selected 33 English-language publications in the field of educational technology from peer-reviewed journals indexed in the Education Resources Information Center (ERIC), Web of Science, and Scopus. The study period spanned from 2011 to 2022 with the objective of reviewing the tools used to assess teacher digital competence. The major findings demonstrate that scholars focus on digital competence in teachers’ use of educational technology, teaching and learning, professional development, and support for learners through digital competence. Other researchers emphasize the ability of educators to apply technology to the assessment of learner outcomes or to empower students in using technology to enhance learning. Additionally, self-evaluation instruments are common, whereas a few studies promote subjective evaluation in combination with objective assessment to provide a comprehensive understanding of teacher digital competence. The results form the basis for several recommendations for future research for the further examination of teacher digital literacy.",
+      "resumen": "With the rapid advancement of technology, digital literacy has become a key component in educators’ professional development. A wide range of assessment tools has been developed to measure teacher digital literacy; however, there has been no previous attempt to systematically synthesize and scrutinize those tools to improve evaluation of this ability among educators. The current study reviews literature on instruments that assess teacher digital literacy with the purposes of ascertaining the mai...",
+      "autores": [
+        "Lan Anh Thuy Nguyen",
+        "Anita Habók"
+      ],
+      "palabras_clave": [
+        "Digital literacy",
+        "Digital competence",
+        "Literature review",
+        "Assessment tools",
+        "Professional development",
+        "Educational assessment",
+        "Teacher evaluation"
+      ],
+      "doi": "10.1007/s40692-022-00257-5",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1800
+    },
+    {
+      "id": "40001796",
+      "titulo": "Artificial Intelligence in Higher Education: The Impact of Need Satisfaction on Artificial Intelligence Literacy Mediated by Self-Regulated Learning Strategies",
+      "fecha_publicacion": "2025-02-02",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40001796/",
+      "contenido_texto": "Artificial intelligence (AI) technologies have profoundly influenced both professional environments and personal lives. In the rapidly developing sector of AI education, fostering essential AI literacy among university students has become vital. Nevertheless, the factors that determine AI literacy remain insufficiently defined. This research, grounded in self-determination theory (SDT), seeks to investigate the relationships among three components: the fulfillment of university students’ three psychological needs, self-regulated learning strategies (SRLSs), and AI literacy. The aim is to enhance human capital efficiency and prepare students to tackle future workplace challenges effectively. To examine these connections, a cross-sectional survey was administered to 1056 university students. The findings reveal that satisfying the three psychological needs—perceived autonomy, competence, and relatedness—plays a pivotal role in advancing AI literacy among university students. Additionally, four SRLSs—cognitive engagement, metacognitive knowledge, resource management, and motivational beliefs—acted as mediators between these psychological needs and AI literacy. Consequently, this study not only enhances our understanding of the psychological and behavioral development of university students during their engagement with AI education but also provides theoretical support and practical guidance for fostering their AI literacy.",
+      "resumen": "Artificial intelligence (AI) technologies have profoundly influenced both professional environments and personal lives. In the rapidly developing sector of AI education, fostering essential AI literacy among university students has become vital. Nevertheless, the factors that determine AI literacy remain insufficiently defined. This research, grounded in self-determination theory (SDT), seeks to investigate the relationships among three components: the fulfillment of university students’ three p...",
+      "autores": [
+        "Kai Wang",
+        "Wencheng Cui",
+        "Xue Yuan"
+      ],
+      "palabras_clave": [
+        "artificial intelligence literacy",
+        "artificial intelligence in higher education",
+        "self-regulated learning strategies",
+        "self-determination theory",
+        "need satisfaction"
+      ],
+      "doi": "10.3390/bs15020165",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1443
+    },
+    {
+      "id": "35127605",
+      "titulo": "Health Literacy Among University Students: A Systematic Review of Cross-Sectional Studies",
+      "fecha_publicacion": "2022-01-21",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/35127605/",
+      "contenido_texto": "The aim of this systematic review was to provide an overview of cross-sectional studies that examined health literacy among university students and to identify possible determinants related to health literacy. The current review was conducted according to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA). Three databases (PubMed, Scopus, and Web of Science) were systematically searched for cross-sectional studies that examined health literacy among university students. Results of included studies were narratively summarized. The systematic review includes twenty-one research studies. The majority of studies report health literacy scores among university students that are lower compared to reference samples. The health literacy of students is influenced by different variables (age, gender, number of semesters, course of studies/curriculum, parental education, and socioeconomic background). Health literacy activities should target all students. Universities should make use of their resources and offer health literacy courses for students in which content is used from disciplines available at the university (e.g., medicine, health, or psychology). To increase effectiveness, health literacy courses should be adapted according to the different needs and characteristics of the student subgroups.",
+      "resumen": "The aim of this systematic review was to provide an overview of cross-sectional studies that examined health literacy among university students and to identify possible determinants related to health literacy. The current review was conducted according to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA). Three databases (PubMed, Scopus, and Web of Science) were systematically searched for cross-sectional studies that examined health literacy among university studen...",
+      "autores": [
+        "Lucas Kühn",
+        "Philip Bachert",
+        "Claudia Hildebrand",
+        "Jule Kunkel",
+        "Jörg Reitermayer",
+        "Hagen Wäsche",
+        "Alexander Woll"
+      ],
+      "palabras_clave": [
+        "health literacy",
+        "university students",
+        "health-promoting universities",
+        "systematic review",
+        "determinants of health behavior"
+      ],
+      "doi": "10.3389/fpubh.2021.680999",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1340
+    },
+    {
+      "id": "39594308",
+      "titulo": "Latent Profile Analysis of AI Literacy and Trust in Mathematics Teachers and Their Relations with AI Dependency and 21st-Century Skills",
+      "fecha_publicacion": "2024-10-30",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/39594308/",
+      "contenido_texto": "Artificial Intelligence (AI) technology, particularly generative AI, has positively impacted education by enhancing mathematics instruction with personalized learning experiences and improved data analysis. Nonetheless, variations in AI literacy, trust in AI, and dependency on these technologies among mathematics teachers can significantly influence their development of 21st-century skills such as self-confidence, problem-solving, critical thinking, creative thinking, and collaboration. This study aims to identify distinct profiles of AI literacy, trust, and dependency among mathematics teachers and examines how these profiles correlate with variations in the aforementioned skills. Using a cross-sectional research design, the study collected data from 489 mathematics teachers in China. A robust three-step latent profile analysis method was utilized to analyze the data. The research revealed five distinct profiles of AI literacy and trust among the teachers: (1) Basic AI Engagement; (2) Developing AI Literacy, Skeptical of AI; (3) Balanced AI Competence; (4) Advanced AI Integration; and (5) AI Expertise and Confidence. The study found that an increase in AI literacy and trust directly correlates with an increase in AI dependency and a decrease in skills such as self-confidence, problem-solving, critical thinking, creative thinking, and collaboration. The findings underscore the need for careful integration of AI technologies in educational settings. Excessive reliance on AI can lead to detrimental dependencies, which may hinder the development of essential 21st-century skills. The study contributes to the existing literature by providing empirical evidence on the impact of AI literacy and trust on the professional development of mathematics teachers. It also offers practical implications for educational policymakers and institutions to consider balanced approaches to AI integration, ensuring that AI enhances rather than replaces the critical thinking and problem-solving capacities of educators.",
+      "resumen": "Artificial Intelligence (AI) technology, particularly generative AI, has positively impacted education by enhancing mathematics instruction with personalized learning experiences and improved data analysis. Nonetheless, variations in AI literacy, trust in AI, and dependency on these technologies among mathematics teachers can significantly influence their development of 21st-century skills such as self-confidence, problem-solving, critical thinking, creative thinking, and collaboration. This stu...",
+      "autores": [
+        "Tommy Tanu Wijaya",
+        "Qingchun Yu",
+        "Yiming Cao",
+        "Yahan He",
+        "Frederick K. S. Leung"
+      ],
+      "palabras_clave": [
+        "ChatGPT",
+        "AI tools",
+        "latent profile analysis",
+        "dependency",
+        "21st-century skills"
+      ],
+      "doi": "10.3390/bs14111008",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2028
+    },
+    {
+      "id": "37963101",
+      "titulo": "Interventions for improving health literacy in migrants",
+      "fecha_publicacion": "2023-11-14",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/37963101/",
+      "contenido_texto": "Health literacy (HL) is a determinant of health and important for autonomous decision‐making. Migrants are at high risk for limited HL. Improving HL is important for equitable promotion of migrants' health. To assess the effectiveness of interventions for improving HL in migrants. To assess whether female or male migrants respond differently to the identified interventions. We ran electronic searches to 2 February 2022 in CENTRAL, MEDLINE, Embase, PsycInfo and CINAHL. We also searched trial registries. We used a study filter for randomised controlled trials (RCTs) (RCT classifier). We included RCTs and cluster‐RCTs addressing HL either as a concept or its components (access, understand, appraise, apply health information). We used the methodological procedures recommended by Cochrane and followed the PRISMA‐E guidelines. Outcome categories were: a) HL, b) quality of life (QoL), c) knowledge, d) health outcomes, e) health behaviour, f) self‐efficacy, g) health service use and h) adverse events. We conducted meta‐analysis where possible, and reported the remaining results as a narrative synthesis. We included 28 RCTs and six cluster‐RCTs (8249 participants), all conducted in high‐income countries. Participants were migrants with a wide range of conditions. All interventions were adapted to culture, language and literacy. We did not find evidence that HL interventions cause harm, but only two studies assessed adverse events (e.g. anxiety). Many studies reported results for short‐term assessments (less than six weeks after total programme completion), reported here. For several comparisons, there were also findings at later time points, which are presented in the review text. We are uncertain whether narrative videos are superior to factual knowledge videos as the evidence is of very low certainty. Female migrants' diabetes HL may improve slightly more than that of males, when receiving AVE (MD 5.00, 95% CI 0.62 to 9.38; 1 study, 118 participants), but we do not know whether female or male migrants benefit differently from other interventions due to very low‐certainty or a lack of evidence. Adequately powered studies measuring long‐term effects (more than six months) of HL interventions in female and male migrants are needed, using well‐validated tools and representing various healthcare systems. Health literacy (HL) means the knowledge, motivation and competencies (e.g. reading and writing abilities) that people need to find, understand, evaluate and use health information. Migrants are at risk for difficulties in HL (e.g. when they don't know the country's health system well). 'Generic' HL means that people can find, understand and use general health information to make health decisions. 'Disease‐specific' HL means that people can find, understand and use information about a certain disease or that they know about the symptoms of a disease or understand treatment options. We have moderate to low confidence in these findings that some HL interventions have small to moderate positive effects on migrants' HL. This means that these interventions can help people improve their knowledge, recognition and understanding of medical terms, or use of health information. There is a need for larger, well‐designed studies that measure long‐term effects of HL interventions in migrant women and men. Our main goal was to find out whether HL interventions can help migrants to improve their HL. We also wanted to find out if migrant women or migrant men benefit more from these interventions. We searched for studies that looked at interventions for improving HL in migrants. These interventions were compared with 1) no HL intervention (e.g. standard care), 2) written information on the same health topic (e.g. brief brochure), 3) an unrelated HL intervention (participants received a similar intervention, but the information was on a The included studies measured HL either as an overall concept or only components of it (e.g. understanding health information). We compared and summarised the results of studies and rated our confidence in the evidence, based on factors like study methods. We found 34 studies that involved 8249 migrants with a wide range of health conditions. All studies were conducted in high‐income countries. All interventions were adapted to the participants' culture, language and literacy level. None of the studies reported that HL interventions cause harm, but only two studies reported possible harms (anxiety). Many studies reported short‐term results (up to six weeks after the intervention ended, the focus in this summary). There were also several findings at later time points (presented in the main review). We are uncertain if narrative videos are better than factual knowledge videos as the evidence was very uncertain. Migrant women's diabetes HL may improve slightly more than that of migrant men after receiving AVE. For other comparisons and outcomes we either did not find evidence, or we are uncertain about the results. It is possible that people in some studies knew which treatment they were getting. In addition, studies were done in different migrant groups, coming from different regions and with different health conditions, and some studies included few people. This review is up‐to‐date to 2 February 2022.",
+      "resumen": "Health literacy (HL) is a determinant of health and important for autonomous decision‐making. Migrants are at high risk for limited HL. Improving HL is important for equitable promotion of migrants' health. To assess the effectiveness of interventions for improving HL in migrants. To assess whether female or male migrants respond differently to the identified interventions. We ran electronic searches to 2 February 2022 in CENTRAL, MEDLINE, Embase, PsycInfo and CINAHL. We also searched trial regi...",
+      "autores": [
+        "Annika Baumeister",
+        "Angela Aldin",
+        "Digo Chakraverty",
+        "Constanze Hübner",
+        "Anne Adams",
+        "Ina Monsef",
+        "Nicole Skoetz",
+        "Elke Kalbe",
+        "Christiane Woopen"
+      ],
+      "palabras_clave": [
+        "Female",
+        "Humans",
+        "Male",
+        "Anxiety",
+        "Anxiety/therapy",
+        "Diabetes Mellitus",
+        "Health Literacy",
+        "HIV Infections",
+        "Quality of Life",
+        "Randomized Controlled Trials as Topic",
+        "Transients and Migrants"
+      ],
+      "doi": "10.1002/14651858.CD013303.pub2",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 5303
+    },
+    {
+      "id": "35795410",
+      "titulo": "Does Financial Literacy Affect Household Financial Behavior? The Role of Limited Attention",
+      "fecha_publicacion": "2022-06-20",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/35795410/",
+      "contenido_texto": "Financial literacy is essential for every individual concerned with public welfare and household portfolio choices. In this study, we investigate the impact of household financial literacy on individuals’ financial behavior using the China Household Financial Survey Data (CHFS) of 2015 and 2017. The results show that financial knowledge has significant current, long-term, and dynamic effects on financial behavior. This finding suggests that financial literacy is an important factor in shaping and improving financial behavior. Second, financial literacy can improve residents’ limited attention, and residents with high attention tend to have formal bank accounts, participate in the stock market, and engage in financial behaviors in situations such as risky financial markets. High attention also helps to improve residents’ financial behavior. This relationship suggests that financial literacy positively impacts formal bank account holding, participation in financial markets, participation in commercial insurance, participation in pension plans, and credit card holdings through limited attention channels that facilitate access to specific financial information. In addition, heterogeneity analysis showed that the impact of financial literacy on financial behavior differs significantly between urban and rural households, between men and women, and between high and low education levels. The study provides valuable insights for policy implications to enhance financial literacy, such as carrying out financial training to improve residents’ knowledge about financial aspects, which further helps to optimize household financial decision-making.",
+      "resumen": "Financial literacy is essential for every individual concerned with public welfare and household portfolio choices. In this study, we investigate the impact of household financial literacy on individuals’ financial behavior using the China Household Financial Survey Data (CHFS) of 2015 and 2017. The results show that financial knowledge has significant current, long-term, and dynamic effects on financial behavior. This finding suggests that financial literacy is an important factor in shaping an...",
+      "autores": [
+        "Shulin Xu",
+        "Zhen Yang",
+        "Syed Tauseef Ali",
+        "Yunfeng Li",
+        "Jingwen Cui"
+      ],
+      "palabras_clave": [
+        "financial literacy",
+        "limited attention",
+        "financial behavior",
+        "mechanism analysis",
+        "financial information"
+      ],
+      "doi": "10.3389/fpsyg.2022.906153",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1660
+    },
+    {
+      "id": "40977804",
+      "titulo": "Differential impacts of digital interactive media and print media on mental health: mediating mechanism of health literacy and group heterogeneity",
+      "fecha_publicacion": "2025-09-04",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40977804/",
+      "contenido_texto": "In the digital era, media have become critical conduits for information dissemination, exerting increasing influence on mental health. Traditional print media and digital interactive media differ significantly in how individuals access and process information, potentially influencing psychological well-being through distinct mechanisms. Health literacy—the integrated capacity to acquire, understand, and apply health information—has been recognized as a key mediator in the relationship between media use and mental health. However, the precise mechanisms and age-related variations of this mediating effect remain underexplored. This study aims to investigate the differential pathways through which print media and digital interactive media influence depressive symptoms (measured by the Patient Health Questionnaire, PHQ) and anxiety symptoms (measured by the Generalized Anxiety Disorder scale, GAD), with a focus on the mediating role of health literacy and its heterogeneity across age groups. Using data from the 2021 China Mental and Behavioral Survey, a total of 9,966 adults aged 19 and older were selected as the study sample. Key variables included: independent variables—frequency of print media and digital interactive media use; mediating variables—three dimensions of health literacy (healthcare, disease prevention, and health promotion); and dependent variables—scores on depression and anxiety symptoms. Descriptive statistics, Spearman correlation analysis, ANOVA, and bootstrap-based mediation tests (resampled 1,000 times) were conducted to systematically examine how different media types affect mental health through specific mechanisms. Digital interactive media use was significantly positively correlated with all dimensions of health literacy ( Print and digital interactive media influence mental health through different mechanisms, which vary significantly across age groups. Based on these findings, a stratified intervention strategy—\"digital prevention + print promotion”—is recommended: for younger populations, leveraging digital media to enhance disease prevention awareness is essential, while for older populations, an integrated media ecosystem should be developed to reduce cognitive load. This study proposes a media-type-centered framework for mental health intervention, and future research should employ longitudinal designs to establish causal inferences.",
+      "resumen": "In the digital era, media have become critical conduits for information dissemination, exerting increasing influence on mental health. Traditional print media and digital interactive media differ significantly in how individuals access and process information, potentially influencing psychological well-being through distinct mechanisms. Health literacy—the integrated capacity to acquire, understand, and apply health information—has been recognized as a key mediator in the relationship between me...",
+      "autores": [
+        "Junfeng Yuan",
+        "Lin Luo"
+      ],
+      "palabras_clave": [
+        "print media",
+        "digital interactive media",
+        "health literacy",
+        "depression",
+        "anxiety"
+      ],
+      "doi": "10.3389/fpubh.2025.1618570",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2404
+    },
+    {
+      "id": "38558782",
+      "titulo": "Information literacy in the digital age: information sources, evaluation strategies, and perceived teaching competences of pre-service teachers",
+      "fecha_publicacion": "2024-03-15",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/38558782/",
+      "contenido_texto": "Information literacy has become indispensable in navigating today’s fast-paced media environment, with teachers playing a pivotal role in fostering reflective and critical digital citizenship. Positioned as future gatekeepers, pre-service teachers are the key to teaching media skills and especially information literacy to future generations of pupils. Given the particular challenges facing educators today compared to previous generations, it is important to determine whether the next generation of teachers feel adequately prepared and perceive themselves as competent to pass on these skills to their future pupils. However, previous research has highlighted deficiencies in formal learning opportunities at universities, underscoring the need for further investigation into pre-service teachers’ information acquisition, evaluation practices as well as their perceived relevance to teaching, and person-related factors associated with their perceived competence in teaching information literacy. An online questionnaire was presented to participants, employing a mixed-method approach. We qualitatively examined the sources of information used by pre-service teachers and the evaluation strategies they employ, while quantitatively analyzing relationships between pre-service teachers’ person-related factors and their perceived teaching competence. Participants assessed their perceived teaching competence, perceived learning opportunities, self-efficacy (general and related to information assessment), perceived informedness, selective exposure, need for cognition, need for cognitive closure, and mistrust in media coverage. Data from 371 participants revealed digital media dominance in information acquisition over traditional sources, albeit with a prevalence of surface-level evaluation strategies over reflective approaches. Two distinct dimensions of perceived competence in teaching information literacy emerged: one focusing on information assessment while the other centers on the understanding of news creation processes. Perceived competence in teaching information literacy was significantly associated with self-efficacy in information assessment, perceived informedness, selective exposure to information as well as perceived learning opportunities focusing on information evaluation. Moreover, pre-service teachers employing diverse information evaluation strategies demonstrated a heightened sense of perceived competence in teaching information assessment. Our results provide valuable insights into the multifaceted nature of pre-service teachers’ perceived competence in teaching information literacy. Theoretical implications for future research as well as practical implications for teacher education and the structure of future curricula are discussed.",
+      "resumen": "Information literacy has become indispensable in navigating today’s fast-paced media environment, with teachers playing a pivotal role in fostering reflective and critical digital citizenship. Positioned as future gatekeepers, pre-service teachers are the key to teaching media skills and especially information literacy to future generations of pupils. Given the particular challenges facing educators today compared to previous generations, it is important to determine whether the next generation ...",
+      "autores": [
+        "Jessica Trixa",
+        "Kai Kaspar"
+      ],
+      "palabras_clave": [
+        "pre-service teachers",
+        "information literacy",
+        "sources and strategies",
+        "perceived teaching competence",
+        "learning opportunities",
+        "self-efficacy",
+        "selective exposure",
+        "need for cognition"
+      ],
+      "doi": "10.3389/fpsyg.2024.1336436",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2786
+    },
+    {
+      "id": "40591934",
+      "titulo": "The Chain Mediation Role of Self-Efficacy, Health Literacy, and Physical Exercise in the Relationship Between Internet Use and Older Adults’ Health: Cross-Sectional Questionnaire Study",
+      "fecha_publicacion": "2025-07-01",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40591934/",
+      "contenido_texto": "With the widespread use of the internet, the number of older internet users is rapidly increasing. However, the role of individual factors such as self-efficacy, health literacy, and physical exercise in the chain of influence between internet use and the health of older adults is unclear. On the basis of the media effects theory and the health belief model, we aimed to explore the relationship between internet use and self-rated health among Chinese older adults. We also analyzed the mediating roles of self-efficacy, health literacy, and physical exercise and examined how these mediating effects varied by sex, residence, and per capita monthly household income groups. In addition, we investigated the moderating effect of education level. We included 1147 participants aged ≥60 years from the 2021 Psychology and Behavior Investigation of Chinese Residents project in this study. Using a combination of multiple linear regression and bootstrap testing, we constructed a chain mediation model and a moderated chain mediation model to examine how internet use affects older adults’ health through self-efficacy, health literacy, and physical exercise. In addition, we explored the marginal effects of education level within each mediation pathway. Internet use significantly improved the self-rated health of older adults (B=2.183; The findings of this study suggested that internet use can positively influence older adults’ self-rated health through the chain mediated effects of self-efficacy, health literacy, and physical exercise. This chain mediated effect was more pronounced among those with higher levels of education. In the future, efforts should be made to promote internet use among older persons by developing age-friendly digital platforms and expanding digital training and health education. Moreover, older persons should be encouraged to participate in volunteer activities to increase their self-efficacy and improve their health.",
+      "resumen": "With the widespread use of the internet, the number of older internet users is rapidly increasing. However, the role of individual factors such as self-efficacy, health literacy, and physical exercise in the chain of influence between internet use and the health of older adults is unclear. On the basis of the media effects theory and the health belief model, we aimed to explore the relationship between internet use and self-rated health among Chinese older adults. We also analyzed the mediating ...",
+      "autores": [
+        "Weizhen Liao",
+        "Chengyu Ma",
+        "Xiqiao Liu",
+        "Ziwei Sun"
+      ],
+      "palabras_clave": [
+        "chain mediation effect",
+        "digital engagement",
+        "older adult population",
+        "subjective health status"
+      ],
+      "doi": "10.2196/73242",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1958
+    },
+    {
+      "id": "38191385",
+      "titulo": "Awareness and level of digital literacy among students receiving health-based education",
+      "fecha_publicacion": "2024-01-08",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/38191385/",
+      "contenido_texto": "Being digitally literate allows health-based science students to access reliable, up-to-date information efficiently and expands the capacity for continuous learning. Digital literacy facilitates effective communication and collaboration among other healthcare providers. It helps to navigate the ethical implications of using digital technologies and aids the use of digital tools in managing healthcare processes. Our aim in this study is to determine the digital literacy level and awareness of our students receiving health-based education in our university and to pave the way for supporting the current curriculum with courses on digital literacy when necessary. Students from Acibadem University who were registered undergraduate education for at least four years of health-based education, School of Medicine, Nutrition and Dietetics, Nursing, Physiotherapy and Rehabilitation, Psychology, Biomedical Engineering, Molecular Biology, and Genetics were included. The questionnaire consisted of 24 queries evaluating digital literacy in 7 fields: software and multimedia, hardware and technical problem solving, network and communication/collaboration, ethics, security, artificial intelligence (A.I.), and interest/knowledge. Two student groups representing all departments were invited for interviews according to the Delphi method. The survey was completed by 476 students. Female students had less computer knowledge and previous coding education. Spearman correlation test showed that there were weak positive correlations between the years and the “software and multimedia,” “ethics,” “interest and knowledge” domains, and the average score. The students from Nursing scored lowest in the query after those from the Nutrition and Dietetics department. The highest scores were obtained by Biomedical Engineering students, followed by the School of Medicine. Participants scored the highest in “network” and “A.I.” and lowest in “interest-knowledge” domains. It is necessary to define the level of computer skills who start health-based education and shape the curriculum by determining which domains are weak. Creating an educational environment that fosters females’ digital knowledge is recommended. Elective courses across faculties may be offered to enable students to progress and discuss various digital literacy topics. The extent to which students benefit from the digital literacy-supported curriculum may be evaluated. Thus, health-based university students are encouraged to acquire the computer skills required by today’s clinical settings. This study was approved by Acıbadem University and Acıbadem Healthcare Institutions Medical Research Ethics Committee (ATADEK) (11 November 2022, ATADEK registration: 2022-17-138) All methods were carried out in accordance with relevant guidelines and regulations. Informed consent was obtained from the participants. The online version contains supplementary material available at 10.1186/s12909-024-05025-w.",
+      "resumen": "Being digitally literate allows health-based science students to access reliable, up-to-date information efficiently and expands the capacity for continuous learning. Digital literacy facilitates effective communication and collaboration among other healthcare providers. It helps to navigate the ethical implications of using digital technologies and aids the use of digital tools in managing healthcare processes. Our aim in this study is to determine the digital literacy level and awareness of ou...",
+      "autores": [
+        "Alp Aydınlar",
+        "Arda Mavi",
+        "Ece Kütükçü",
+        "Elçim Elgün Kırımlı",
+        "Deniz Alış",
+        "Ata Akın",
+        "Levent Altıntaş"
+      ],
+      "palabras_clave": [
+        "Digital literacy",
+        "Health",
+        "Students",
+        "University",
+        "Education"
+      ],
+      "doi": "10.1186/s12909-024-05025-w",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2972
+    },
+    {
+      "id": "33788064",
+      "titulo": "Improving college students’ fact-checking strategies through lateral reading instruction in a general education civics course",
+      "fecha_publicacion": "2021-03-31",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/33788064/",
+      "contenido_texto": "College students lack fact-checking skills, which may lead them to accept information at face value. We report findings from an institution participating in the Digital Polarization Initiative (DPI), a national effort to teach students lateral reading strategies used by expert fact-checkers to verify online information. Lateral reading requires users to leave the information (website) to find out whether someone has already fact-checked the claim, identify the original source, or learn more about the individuals or organizations making the claim. Instructor-matched sections of a general education civics course implemented the DPI curriculum (",
+      "resumen": "College students lack fact-checking skills, which may lead them to accept information at face value. We report findings from an institution participating in the Digital Polarization Initiative (DPI), a national effort to teach students lateral reading strategies used by expert fact-checkers to verify online information. Lateral reading requires users to leave the information (website) to find out whether someone has already fact-checked the claim, identify the original source, or learn more abou...",
+      "autores": [
+        "Jessica E. Brodsky",
+        "Patricia J. Brooks",
+        "Donna Scimeca",
+        "Ralitsa Todorova",
+        "Peter Galati",
+        "Michael Batson",
+        "Robert Grosso",
+        "Michael Matthews",
+        "Victor Miller",
+        "Michael Caulfield"
+      ],
+      "palabras_clave": [
+        "Fact-checking instruction",
+        "Lateral reading",
+        "Media literacy",
+        "Wikipedia",
+        "College students"
+      ],
+      "doi": "10.1186/s41235-021-00291-4",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 650
+    },
+    {
+      "id": "40106411",
+      "titulo": "A framework to identify opportunities to address socioscientific issues in the elementary school curricula: A case study from England, Italy, and Portugal",
+      "fecha_publicacion": "2025-03-19",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40106411/",
+      "contenido_texto": "Scientific literacy is crucial to address important and complex societal problems, both current and future. Teaching using a socioscientific issues (SSI) approach is a potential strategy to develop students’ scientific literacy, although teachers have reported concerns about its implementation, such as the inability to add additional distinct requirements to already demanding curricula. To facilitate this task, we describe the development of a valid and reliable instrument for curricula analysis, called “Framework for Identifying Opportunities to implement an SSI approach in science school curricula” (FIOSSI), and use it to identify opportunities to implement the SSI approach in the elementary school science curriculum of three European countries (England, Italy and Portugal). The framework categorizes SSI opportunities into three areas: 1) awareness of the issue; 2) socioscientific reasoning; and 3) socioscientific identity. Our analyses of the three countries’ elementary curricula reveal that the current versions have significant opportunities to explore awareness of SSI (especially relating to environmental and human health issues), promote the development of socioscientific reasoning, and foster socioscientific identity. FIOSSI can be a useful tool for education research and practice, and our results can help inform future research and guide educational policies.",
+      "resumen": "Scientific literacy is crucial to address important and complex societal problems, both current and future. Teaching using a socioscientific issues (SSI) approach is a potential strategy to develop students’ scientific literacy, although teachers have reported concerns about its implementation, such as the inability to add additional distinct requirements to already demanding curricula. To facilitate this task, we describe the development of a valid and reliable instrument for curricula analysis...",
+      "autores": [
+        "Patrícia Pessoa",
+        "Joelyn de Lima",
+        "Valentina Piacentini",
+        "Giulia Realdon",
+        "Alex Jeffries",
+        "Lino Ometto",
+        "J. Bernardino Lopes",
+        "Dana L. Zeidler",
+        "Maria João Fonseca",
+        "Bruno Sousa",
+        "Alexandre Pinto",
+        "Xana Sá-Pinto",
+        "Tahir Turk",
+        "Tahir Turk",
+        "Tahir Turk"
+      ],
+      "palabras_clave": [],
+      "doi": "10.1371/journal.pone.0308901",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1389
+    },
+    {
+      "id": "38093815",
+      "titulo": "Centre‐based early education interventions for improving school readiness: A systematic review",
+      "fecha_publicacion": "2023-12-13",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/38093815/",
+      "contenido_texto": "Globally, children are legally obliged to attend school at a certain age (ranging from 4 to 7 years old). Developmental differences are rarely considered at school entry nor are they always reflected in the teaching and learning environment. Children who start school without being ready to cope may be significantly disadvantaged. Failure at school can impact directly on long‐term outcomes such as unemployment, crime, adolescent pregnancy, and psychological and physical morbidity in adulthood. In contrast, experiencing success at school can impact positively on a child's self esteem, behaviour, attitude, and future outcomes. School readiness interventions aim to prepare a child for the academic content of education and the psychosocial competencies considered important for learning such as self‐regulation, listening, following instructions and learning to share in play and other social settings. There is a need for evidence of the effectiveness of centre‐based school readiness interventions. To evaluate the effectiveness of centre‐based interventions for improving school readiness in preschool children. In October 2021 we searched CENTRAL, MEDLINE, Embase, ERIC, PsycINFO, ERIC, eight additional databases and three trials registers. Other eligible studies were identified through handsearches of reference lists, reports, reviews and relevant websites. We included randomised controlled trials (RCTs) and quasi‐RCTs comparing centre‐based school readiness interventions to no intervention, wait‐list control or treatment as usual (TAU) for children (aged three to 7 years before starting compulsory education). The primary outcomes were school readiness and adverse effects. We used standard methodological procedures expected by Cochrane. We used GRADE to assess the certainty of evidence. We included data from 32 trials involving 16,899 children (6590 included in at least one meta‐analysis). Four studies compared centre‐based early education interventions with no treatment controls. Twenty‐two trials compared an enriched school curriculum to treatment as usual (TAU). Children were aged between 3 and 7 years old (mean age 4.4 years), 51.7% were boys and at least 70% were from a racial/ethnic minority group. Most studies were conducted in the USA and mainly located in areas of high socioeconomic deprivation. Interventions were delivered in centre‐based settings (pre‐kindergarten or elementary schools), for at least one half day, 4 days per week over the academic year. Follow‐up ranged from up to 1 year (short‐term), 1–2 years (medium‐term) and over 2 years (long‐term). We judged the certainty of evidence to be very low to moderate across all outcome measures. We downgraded the certainty of the evidence because the included studies were at an unclear or high risk of bias due to poor reporting, imprecision arising from small sample sizes and wide confidence intervals, and inconsistency due to statistical heterogeneity. Most studies were considered to be low or unclear risk for selection, detection, performance, attrition, selective reporting, and other bias. Allocation bias was at high risk in 10 studies. The US federal government funded most of the studies.     None of the studies reported on school readiness, adverse effects, or physical development.      None of the studies measured adverse effects or health development. We found very low, low and moderate‐certainty evidence that centre‐based interventions convey little to no difference to children starting school compared to no intervention or TAU, up to 1 year. More research, measuring relevant outcomes, conducted outside the USA, is required to improve programmes designed to meet the needs of children starting school.",
+      "resumen": "Globally, children are legally obliged to attend school at a certain age (ranging from 4 to 7 years old). Developmental differences are rarely considered at school entry nor are they always reflected in the teaching and learning environment. Children who start school without being ready to cope may be significantly disadvantaged. Failure at school can impact directly on long‐term outcomes such as unemployment, crime, adolescent pregnancy, and psychological and physical morbidity in adulthood. In...",
+      "autores": [
+        "Claire J. McCartan",
+        "Jennifer Roberts",
+        "Julie‐Ann Jordan"
+      ],
+      "palabras_clave": [],
+      "doi": "10.1002/cl2.1363",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 3727
+    },
+    {
+      "id": "35535244",
+      "titulo": "Effectiveness and Implementation Outcome Measures of Mental Health Curriculum Intervention Using Social Media to Improve the Mental Health Literacy of Adolescents",
+      "fecha_publicacion": "2022-05-03",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/35535244/",
+      "contenido_texto": "Globally, adolescent mental health problems reportedly manifest more severely in individuals with lower mental health literacy. Mental health curriculum interventions using social media have been associated with positive implementation outcomes. This study aimed to investigate whether such an intervention significantly improves adolescent mental health literacy and is associated with positive implementation outcome measures. This study employed a quasi-experimental design, comparing the before-and-after difference between the intervention group (n The estimated intervention effect size and difference-in-differences estimates were greater than zero. The effect was greater in the intervention than in the control group (p<0.05) despite sex and age differences. The effect size estimate provided by Cohen’s d and Hedges’ g values was medium-to-large (d/g=0.429–0.767, p<0.05). The difference-in-differences reflected a significant effect (DID=0.348, CI: 0.154–0.542, p<0.001) in increasing mental health literacy despite differences associated with sex, age, and school grade. The intervention program was acceptable, appropriate, feasible, and satisfactory, and more than 80% of participants said they agree to completely agree with these implementation outcomes. Resources and personal and family-related factors were among the perceived influencing factors determining the effectiveness and implementation outcome measures. The intervention program effectively improved the mental health literacy of adolescents. It has been highlighted that social media interventions for mental health promotion could be practical and scalable; however, there is a need to take into account socio-demographic differences and barriers to inclusion/compliance.",
+      "resumen": "Globally, adolescent mental health problems reportedly manifest more severely in individuals with lower mental health literacy. Mental health curriculum interventions using social media have been associated with positive implementation outcomes. This study aimed to investigate whether such an intervention significantly improves adolescent mental health literacy and is associated with positive implementation outcome measures. This study employed a quasi-experimental design, comparing the before-a...",
+      "autores": [
+        "Hailemariam Mamo Hassen",
+        "Manas Ranjan Behera",
+        "Pratap Kumar Jena",
+        "Rebecca S Dewey",
+        "Getachew Abeshu Disassa"
+      ],
+      "palabras_clave": [
+        "adolescent mental health",
+        "mental health promotion",
+        "difference-in-differences",
+        "effect size"
+      ],
+      "doi": "10.2147/JMDH.S361212",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1752
+    },
+    {
+      "id": "39071645",
+      "titulo": "The RMS teaching model with brainstorming technique and student digital literacy as predictors of mathematical literacy",
+      "fecha_publicacion": "2024-07-02",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/39071645/",
+      "contenido_texto": "In the field of educational sciences, combining various research studies is essential for the development of key competencies such as digital and mathematical literacy. However, there is a research gap in understanding the challenges of implementing the Reading, Mind Mapping, and Sharing (RMS) teaching model in Indonesian schools, which requires a model customised for the unique context of the Indonesian education system. The objective of this research is to assess the impact of the RMS teaching model on students' digital and mathematical literacy. The study employed a quasi-experimental design, consisting of two experimental classes and one control class. The first experimental class used the RMS teaching model with brainstorming techniques. The second experimental class used the RMS teaching model without brainstorming. The control class followed standard instruction based on the school curriculum. During the even semester, a total of 96 secondary school students from two different schools in Bandar Lampung, a province in Indonesia, participated in both the experimental and control groups. Data collection was carried out using a questionnaire and a test. To analyse the data, Winstep and SPSS applications were used. The study's findings supported for the effectiveness of the RMS teaching model combined with the brainstorming method in enhancing students' mathematical literacy and digital literacy. Students who were taught this approach demonstrated higher mathematical literacy skills compared to those who received instruction using the RMS teaching model and direct instruction methods. This model can act as a guide for teachers to modify their approaches creating a captivating learning atmosphere that matches the requirements of students.",
+      "resumen": "In the field of educational sciences, combining various research studies is essential for the development of key competencies such as digital and mathematical literacy. However, there is a research gap in understanding the challenges of implementing the Reading, Mind Mapping, and Sharing (RMS) teaching model in Indonesian schools, which requires a model customised for the unique context of the Indonesian education system. The objective of this research is to assess the impact of the RMS teaching...",
+      "autores": [
+        "Komarudin Komarudin",
+        "Suherman Suherman",
+        "Tibor Vidákovich"
+      ],
+      "palabras_clave": [
+        "RMS teaching model",
+        "Brainstorming technique",
+        "Mathematical literacy",
+        "Digital literacy"
+      ],
+      "doi": "10.1016/j.heliyon.2024.e33877",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1769
+    },
+    {
+      "id": "36591098",
+      "titulo": "Chinese senior primary school students’ civic literacy and its affecting factors",
+      "fecha_publicacion": "2022-12-15",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/36591098/",
+      "contenido_texto": "Measuring the current situation of civic literacy of senior primary school students (grade 5 and 6) and exploring its affecting factors is the basis for improving the effectiveness of civic education at this stage. The research developed the measurement questionnaire through item analysis, exploratory factor analysis, and other methods. It then was distributed nationwide online through stratified and cluster sampling, through which 1642 valid questionnaires were finally collected. The study took mean analysis, difference analysis, correlation analysis, and regression analysis. The statistical results eventually showed the civic literacy of China’s senior primary school students is, on the whole, at a comparatively high level. Chinese scholars Zhang Jiajun and Xu Jiao combined the particularity of civic literacy to divide it into four dimensions and the performance of the four dimensions of civic literacy is revealed to be: civic affection > civic cognition > civic competence > civic behavior. Further, a significant difference exists in students’ civic literacy by gender (girls’ civic literacy scores The family social economic status (SES) and school education were significantly positively correlated with students’ civic literacy. Based on this, primary schools should implement educational compensation for cultivating civic literacy among the socioeconomically disadvantaged senior primary school students and carry out civic education according to the specific conditions of civic literacy of senior students.",
+      "resumen": "Measuring the current situation of civic literacy of senior primary school students (grade 5 and 6) and exploring its affecting factors is the basis for improving the effectiveness of civic education at this stage. The research developed the measurement questionnaire through item analysis, exploratory factor analysis, and other methods. It then was distributed nationwide online through stratified and cluster sampling, through which 1642 valid questionnaires were finally collected. The study took...",
+      "autores": [
+        "Yao Yao",
+        "Lian-Yu Cai",
+        "Mohamed Oubibi"
+      ],
+      "palabras_clave": [
+        "senior primary school students",
+        "civic literacy",
+        "family social economic status",
+        "school education",
+        "influencing factors"
+      ],
+      "doi": "10.3389/fpsyg.2022.984920",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1531
+    },
+    {
+      "id": "35972385",
+      "titulo": "The Roles of Information Valence, Media Literacy and Perceived\nInformation Quality on the Association Between Frequent Social Media Exposure\nand COVID-19 Vaccination Intention",
+      "fecha_publicacion": "2023-02-01",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/35972385/",
+      "contenido_texto": "This study aimed to examine the associations between frequent exposure to\npositive/negative information about vaccine efficacy/safety on social media\nand intention of COVID-19 vaccination, and to test if media literacy and\nperceived information quality would moderate such associations. A multi-city cross-sectional survey. At five universities in different regions of China. 6922 university students (a response rate of 72.3%). frequency of exposure to social media information about COVID-19 vaccination,\nmedia literacy, perceived information quality, intention of COVID-19\nvaccination, and sociodemographic characteristics. Logistic regression analysis was conducted to test main and interaction\neffects. Higher exposure to positive information about vaccine efficacy (adjusted odds\nratio [AOR] = 1.30, The valence of social media information regarding the efficacy and safety of\nCOVID-19 vaccines and individuals’ media literacy jointly shaped COVID-19\nvaccination intention. The findings can inform the development of effective\nhealth promotion strategies for enhancing COVID-19 vaccination.",
+      "resumen": "This study aimed to examine the associations between frequent exposure to\npositive/negative information about vaccine efficacy/safety on social media\nand intention of COVID-19 vaccination, and to test if media literacy and\nperceived information quality would moderate such associations. A multi-city cross-sectional survey. At five universities in different regions of China. 6922 university students (a response rate of 72.3%). frequency of exposure to social media information about COVID-19 vaccin...",
+      "autores": [
+        "Meiqi Xin",
+        "Sitong Luo",
+        "Suhua Wang",
+        "Junfeng Zhao",
+        "Guohua Zhang",
+        "Lijuan Li",
+        "Liping Li",
+        "Joseph Tak-Fai Lau"
+      ],
+      "palabras_clave": [
+        "public health communication",
+        "social media",
+        "information valence",
+        "media literacy",
+        "perceived information quality",
+        "COVID-19 vaccination"
+      ],
+      "doi": "10.1177/08901171221121292",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1096
+    },
+    {
+      "id": "34917575",
+      "titulo": "A Framework of AI-Based Approaches to Improving eHealth Literacy and Combating Infodemic",
+      "fecha_publicacion": "2021-11-30",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/34917575/",
+      "contenido_texto": "The global COVID-19 pandemic has put everyone in an urgent need of accessing and comprehending health information online. Meanwhile, there has been vast amount of information/misinformation/disinformation generated over the Internet, particularly social media platforms, resulting in an infodemic. This public health crisis of COVID-19 pandemic has put each individual and the entire society in a test: what is the level of eHealth literacy is needed to seek accurate health information from online resources and to combat infodemic during a pandemic? This article aims to summarize the significances and challenges of improving eHealth literacy in both communicable (e.g., COVID-19) and non-communicable diseases [e.g., cancer, Alzheimer's disease, and cardiovascular diseases (CVDs)]. Also, this article will make our recommendations of a general framework of AI-based approaches to improving eHealth literacy and combating infodemic, including AI-augmented lifelong learning, AI-assisted translation, simplification, and summarization, and AI-based content filtering. This general framework of AI-based approaches to improving eHealth literacy and combating infodemic has the general advantage of matching the right online health information to the right people.",
+      "resumen": "The global COVID-19 pandemic has put everyone in an urgent need of accessing and comprehending health information online. Meanwhile, there has been vast amount of information/misinformation/disinformation generated over the Internet, particularly social media platforms, resulting in an infodemic. This public health crisis of COVID-19 pandemic has put each individual and the entire society in a test: what is the level of eHealth literacy is needed to seek accurate health information from online r...",
+      "autores": [
+        "Tianming Liu",
+        "Xiang Xiao"
+      ],
+      "palabras_clave": [
+        "AI",
+        "eHealth literacy",
+        "education",
+        "infodemic",
+        "public health"
+      ],
+      "doi": "10.3389/fpubh.2021.755808",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1265
+    },
+    {
+      "id": "40279148",
+      "titulo": "AIFM-ed Curriculum Framework for Postgraduate Family Medicine Education on Artificial Intelligence: Mixed Methods Study",
+      "fecha_publicacion": "2025-04-25",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40279148/",
+      "contenido_texto": "As health care moves to a more digital environment, there is a growing need to train future family doctors on the clinical uses of artificial intelligence (AI). However, family medicine training in AI has often been inconsistent or lacking. The aim of the study is to develop a curriculum framework for family medicine postgraduate education on AI called “Artificial Intelligence Training in Postgraduate Family Medicine Education” (AIFM-ed). First, we conducted a comprehensive scoping review on existing AI education frameworks guided by the methodological framework developed by Arksey and O’Malley and Joanna Briggs Institute methodological framework for scoping reviews. We adhered to the PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews) checklist for reporting the results. Next, 2 national expert panels were conducted. Panelists included family medicine educators and residents knowledgeable in AI from family medicine residency programs across Canada. Participants were purposively sampled, and panels were held via Zoom, recorded, and transcribed. Data were analyzed using content analysis. We followed the Standards for Reporting Qualitative Research for panels. An integration of the scoping review results and 2 panel discussions of 14 participants led to the development of the AIFM-ed curriculum framework for AI training in postgraduate family medicine education with five key elements: (1) need and purpose of the curriculum, (2) learning objectives, (3) curriculum content, (4) organization of curriculum content, and (5) implementation aspects of the curriculum. Using the results of this study, we developed the AIFM-ed curriculum framework for AI training in postgraduate family medicine education. This framework serves as a structured guide for integrating AI competencies into medical education, ensuring that future family physicians are equipped with the necessary skills to use AI effectively in their clinical practice. Future research should focus on the validation and implementation of the AIFM-ed framework within family medicine education. Institutions also are encouraged to consider adapting the AIFM-ed framework within their own programs, tailoring it to meet the specific needs of their trainees and health care environments.",
+      "resumen": "As health care moves to a more digital environment, there is a growing need to train future family doctors on the clinical uses of artificial intelligence (AI). However, family medicine training in AI has often been inconsistent or lacking. The aim of the study is to develop a curriculum framework for family medicine postgraduate education on AI called “Artificial Intelligence Training in Postgraduate Family Medicine Education” (AIFM-ed). First, we conducted a comprehensive scoping review on exi...",
+      "autores": [
+        "Raymond Tolentino",
+        "Fanny Hersson-Edery",
+        "Mark Yaffe",
+        "Samira Abbasgholizadeh-Rahimi"
+      ],
+      "palabras_clave": [
+        "artificial intelligence",
+        "family medicine",
+        "curriculum",
+        "framework",
+        "postgraduate education"
+      ],
+      "doi": "10.2196/66828",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2324
+    },
+    {
+      "id": "34169760",
+      "titulo": "Scoping health literacy in Latin America",
+      "fecha_publicacion": "2021-06-25",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/34169760/",
+      "contenido_texto": "Studies evaluating the influence of health literacy on patient behavior and outcomes suggest a positive relationship between health literacy and health knowledge, health behaviors, and health status. In Latin American countries, studies assessing health literacy are few, regional, and demonstrate considerable variation, with reported rates of adequate health literacy ranging from 5.0% to 73.3%. In this paper, we examine and explore the state of health literacy and efforts to promote it in Latin America. Key challenges to those efforts include socioeconomic inequality, social/geographic isolation, and cultural-, language-, and policy-related barriers, many of which disproportionately affect indigenous populations and others living in rural areas. Greater use of infographics, videos, and mobile apps may enhance health literacy and patient empowerment, especially when language barriers exist. This paper provides strategies and tools for tailored programming, examples of successful health literacy interventions, and policy recommendations to improve health literacy in Latin America, intending to spur additional discussion and action. Centrally organized collaboration across multiple sectors of society, with community involvement, will enhance health literacy and improve health and well-being across Latin America.",
+      "resumen": "Studies evaluating the influence of health literacy on patient behavior and outcomes suggest a positive relationship between health literacy and health knowledge, health behaviors, and health status. In Latin American countries, studies assessing health literacy are few, regional, and demonstrate considerable variation, with reported rates of adequate health literacy ranging from 5.0% to 73.3%. In this paper, we examine and explore the state of health literacy and efforts to promote it in Latin ...",
+      "autores": [
+        "E. Arrighi",
+        "E. M. Ruiz de Castilla",
+        "F. Peres",
+        "R. Mejía",
+        "K. Sørensen",
+        "C. Gunther",
+        "R. Lopez",
+        "L. Myers",
+        "J. G. Quijada",
+        "M. Vichnin",
+        "A. Pleasant"
+      ],
+      "palabras_clave": [
+        "health literacy",
+        "health education",
+        "community engagement",
+        "patient empowerment",
+        "Latin American health policy",
+        "health promotion"
+      ],
+      "doi": "10.1177/17579759211016802",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1330
+    },
+    {
+      "id": "38109435",
+      "titulo": "Impact of financial literacy on household stock profit level in China",
+      "fecha_publicacion": "2023-12-18",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/38109435/",
+      "contenido_texto": "The popularization of financial literacy has become a global trend, with governments across the world expressing commitment to continuously enhancing the financial literacy of their citizens to improve the country’s overall financial well-being. However, there is a lack of research evaluating the actual effects of financial literacy on Chinese households. This study first investigated the micro impact of financial literacy on the household stock profit level using data from the 2019 China Household Finance Survey. As most existing studies use factor analysis to measure financial literacy from a single dimension of financial knowledge, our study additionally used the entropy method to construct a composite evaluation system of financial literacy from four dimensions: financial skills, knowledge, attitudes, and behaviors. The ordinary least squares model was utilized as the primary regression model to estimate the correlation, and the average financial literacy of other households in the same community was selected as an instrumental variable. Further instrumental variable regression analysis was conducted using the two-stage least squares method. Three robustness tests were performed to ensure the reliability of the research findings. The results demonstrate that financial literacy significantly enhances household stock profit levels. The mediation effect analysis indicates that financial literacy affects stock profit levels through financial information attention. Moreover, financial literacy has a more substantial promoting effect on stock profit levels for households with members working for state-owned enterprises and those living in first-tier cities. This study confirms the value of financial literacy; identifies important channels for residents to increase their property income; and provides important guidance for the government, educational organizations, and financial institutions. This also injects more vigor into market participation to improve the persistently sluggish Chinese stock market.",
+      "resumen": "The popularization of financial literacy has become a global trend, with governments across the world expressing commitment to continuously enhancing the financial literacy of their citizens to improve the country’s overall financial well-being. However, there is a lack of research evaluating the actual effects of financial literacy on Chinese households. This study first investigated the micro impact of financial literacy on the household stock profit level using data from the 2019 China Househ...",
+      "autores": [
+        "Zhiyuan Luo",
+        "S. M. Ferdous Azam",
+        "Laixi Wang"
+      ],
+      "palabras_clave": [],
+      "doi": "10.1371/journal.pone.0296100",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2036
+    },
+    {
+      "id": "40371276",
+      "titulo": "Developing a model of interactive health literacy among college students majoring in kinesiology: a grounded theory approach",
+      "fecha_publicacion": "2025-04-30",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/40371276/",
+      "contenido_texto": "Health literacy among college students majoring in kinesiology is higher than that among students in other majors. However, the structure of interactive health literacy is poorly understood, which may affect overall health literacy. Despite existing research on health literacy, studies targeting college students majoring in kinesiology are scarce, and a gap remains in translating study results into practical strategies. Therefore, this study constructed a theoretical model of interactive health literacy among college students majoring in kinesiology. Qualitative data were collected from online posts, a literature review, and semi-structured interviews with 11 college students majoring in kinesiology, physical education teachers, and six physical fitness experts in China. Participants were selected using purposive sampling. Interview questions focused on participants' perceptions of the structure and characteristics of interactive health literacy among college students majoring in kinesiology. Data were analyzed based on the grounded theory. The analysis derived three categories with eight subcategories, 60 concepts, and 288 labels. The categories and subcategories were harnessing health information (comprising obtaining health information and comprehending health information), promoting health interactions (comprising perceiving health functions, shaping health awareness, and participating in health communication), and addressing health problems (comprising forming health motivation, making healthy decisions, and practicing healthy living). College students majoring in kinesiology in China exhibited unique trends in interactive health literacy compared to students in other countries. Further large-scale surveys are required to revise and validate the initial exploration of perceptions and investigate the structural system of interactive health literacy in various groups.",
+      "resumen": "Health literacy among college students majoring in kinesiology is higher than that among students in other majors. However, the structure of interactive health literacy is poorly understood, which may affect overall health literacy. Despite existing research on health literacy, studies targeting college students majoring in kinesiology are scarce, and a gap remains in translating study results into practical strategies. Therefore, this study constructed a theoretical model of interactive health ...",
+      "autores": [
+        "Miaomiao Wen",
+        "Xiaorui Wang",
+        "Mei Zhou",
+        "Zhihua Yin",
+        "Shuaiqiang Yuan",
+        "Shaoqiang Liu"
+      ],
+      "palabras_clave": [
+        "kinesiology",
+        "interactive health literacy",
+        "grounded theory",
+        "sports",
+        "China"
+      ],
+      "doi": "10.3389/fpubh.2025.1510035",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1903
+    },
+    {
+      "id": "29357867",
+      "titulo": "Generic health literacy measurement instruments for children and adolescents: a systematic review of the literature",
+      "fecha_publicacion": "2018-01-22",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/29357867/",
+      "contenido_texto": "Health literacy is an important health promotion concern and recently children and adolescents have been the focus of increased academic attention. To assess the health literacy of this population, researchers have been focussing on developing instruments to measure their health literacy. Compared to the wider availability of instruments for adults, only a few tools are known for younger age groups. The objective of this study is to systematically review the field of generic child and adolescent health literacy measurement instruments that are currently available. A systematic literature search was undertaken in five databases (PubMed, CINAHL, PsycNET, ERIC, and FIS) on articles published between January 1990 and July 2015, addressing children and adolescents ≤18 years old. Eligible articles were analysed, data was extracted, and synthesised according to review objectives. Fifteen generic health literacy measurement instruments for children and adolescents were identified. All, except two, are self-administered instruments. Seven are objective measures (performance-based tests), seven are subjective measures (self-reporting), and one uses a mixed-method measurement. Most instruments applied a broad and multidimensional understanding of health literacy. The instruments were developed in eight different countries, with most tools originating in the United States ( Despite the reported paucity of health literacy research involving children and adolescents, an unexpected number of health literacy measurement studies in children’s populations was found. Most instruments tend to measure their own specific understanding of health literacy and not all provide sufficient conceptual information. To advance health literacy instruments, a much more standardised approach is necessary including improved reporting on the development and validation processes. Further research is required to improve health literacy instruments for children and adolescents and to provide knowledge to inform effective interventions. The online version of this article (10.1186/s12889-018-5054-0) contains supplementary material, which is available to authorized users.",
+      "resumen": "Health literacy is an important health promotion concern and recently children and adolescents have been the focus of increased academic attention. To assess the health literacy of this population, researchers have been focussing on developing instruments to measure their health literacy. Compared to the wider availability of instruments for adults, only a few tools are known for younger age groups. The objective of this study is to systematically review the field of generic child and adolescent...",
+      "autores": [
+        "Orkan Okan",
+        "Ester Lopes",
+        "Torsten Michael Bollweg",
+        "Janine Bröder",
+        "Melanie Messer",
+        "Dirk Bruland",
+        "Emma Bond",
+        "Graça S. Carvalho",
+        "Kristine Sørensen",
+        "Luis Saboga-Nunes",
+        "Diane Levin-Zamir",
+        "Diana Sahrai",
+        "Uwe H. Bittlingmayer",
+        "Jürgen M. Pelikan",
+        "Malcolm Thomas",
+        "Ullrich Bauer",
+        "Paulo Pinheiro"
+      ],
+      "palabras_clave": [
+        "Health literacy",
+        "Measurement",
+        "Assessment",
+        "Instrument",
+        "Children",
+        "Adolescents",
+        "Literature review"
+      ],
+      "doi": "10.1186/s12889-018-5054-0",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2168
+    },
+    {
+      "id": "33584408",
+      "titulo": "Home Literacy Environment and Children’s English Language and Literacy Skills in Hong Kong",
+      "fecha_publicacion": "2021-01-29",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/33584408/",
+      "contenido_texto": "Emerging evidence has shown a positive association between the home literacy environment (HLE) and monolingual children’s language and literacy development. Yet, far fewer studies have examined the impact of the HLE on second language development. This study examined relations between the HLE and children’s development of English as a second language in Hong Kong. Participants were 149 ethnic Chinese children (80 girls;",
+      "resumen": "Emerging evidence has shown a positive association between the home literacy environment (HLE) and monolingual children’s language and literacy development. Yet, far fewer studies have examined the impact of the HLE on second language development. This study examined relations between the HLE and children’s development of English as a second language in Hong Kong. Participants were 149 ethnic Chinese children (80 girls;",
+      "autores": [
+        "Carrie Lau",
+        "Ben Richards"
+      ],
+      "palabras_clave": [
+        "home literacy environment",
+        "English as a second language",
+        "language and literacy",
+        "early years",
+        "parent-child engagement"
+      ],
+      "doi": "10.3389/fpsyg.2020.569581",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 423
+    },
+    {
+      "id": "35791351",
+      "titulo": "Distance education and the social literacy of elementary school students during the Covid-19 pandemic",
+      "fecha_publicacion": "2022-06-30",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/35791351/",
+      "contenido_texto": "Despite distance education’s negative impacts on students’ learning and social literacy skills during the Covid-19 pandemic, it still has significant benefits. This study examined the distance education and social literacy of elementary school students during the Covid-19 pandemic. A qualitative research methodology was used: in-depth interviews were employed to collect data, and the sample population included six elementary school teachers who used distance education during the Covid-19 pandemic. This study had three main findings, including: 1) the factors impacting social literacy skills, 2) the effects of distance education on social literacy skills, and 3) the challenges of teaching in distance education and their effect on the development of social literacy skills. Therefore, the findings of this study encourage teachers to seek opportunities to expand the scope of distance education platforms in order to incorporate additional activities that enhance the development of students' social literacy skills. The effects of distance education on the social literacy skills of elementary school students during Covid-19. Factors impacting the social literacy skills of elementary school students during Covid-19. The challenges of teaching and developing the social literacy skills of elementary school students during Covid-19. Parents' roles in their children’s development of social literacy skills during Covid-19. Social literacy; Elementary school students; Covid-19; Distance education; Difficulties and challenges.",
+      "resumen": "Despite distance education’s negative impacts on students’ learning and social literacy skills during the Covid-19 pandemic, it still has significant benefits. This study examined the distance education and social literacy of elementary school students during the Covid-19 pandemic. A qualitative research methodology was used: in-depth interviews were employed to collect data, and the sample population included six elementary school teachers who used distance education during the Covid-19 pandemi...",
+      "autores": [
+        "Merfat Ayesh Alsubaie"
+      ],
+      "palabras_clave": [
+        "Social literacy",
+        "Elementary school students",
+        "Covid-19",
+        "Distance education",
+        "Difficulties and challenges"
+      ],
+      "doi": "10.1016/j.heliyon.2022.e09811",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1537
+    },
+    {
+      "id": "37339527",
+      "titulo": "Development of food literacy in children and adolescents: implications for the design of strategies to promote healthier and more sustainable diets",
+      "fecha_publicacion": "2023-06-20",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/37339527/",
+      "contenido_texto": "Food literacy has emerged as a key individual trait to promote the transformation of food systems toward healthy and sustainable diets. Childhood and adolescence are key periods for establishing the foundations of eating habits. Different food literacy competencies are acquired as children develop different cognitive abilities, skills, and experiences, contributing to the development of critical tools that allow them to navigate a complex food system. Thus, the design and implementation of programs to support the development of food literacy from early childhood can contribute to healthier and more sustainable eating habits. In this context, the aim of the present narrative review is to provide an in-depth description of how different food literacy competencies are developed in childhood and adolescence, integrating the extensive body of evidence on cognitive, social, and food-related development. Implications for the development of multisectoral strategies to target the multidimensional nature of food literacy and promote the development of the 3 types of competencies (relational, functional, and critical) are discussed.",
+      "resumen": "Food literacy has emerged as a key individual trait to promote the transformation of food systems toward healthy and sustainable diets. Childhood and adolescence are key periods for establishing the foundations of eating habits. Different food literacy competencies are acquired as children develop different cognitive abilities, skills, and experiences, contributing to the development of critical tools that allow them to navigate a complex food system. Thus, the design and implementation of progr...",
+      "autores": [
+        "Gastón Ares",
+        "Sofia De Rosso",
+        "Carina Mueller",
+        "Kaat Philippe",
+        "Abigail Pickard",
+        "Sophie Nicklaus",
+        "Ellen van Kleef",
+        "Paula Varela"
+      ],
+      "palabras_clave": [
+        "adolescence",
+        "childhood",
+        "food literacy",
+        "food skills",
+        "nutrition education"
+      ],
+      "doi": "10.1093/nutrit/nuad072",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1139
+    },
+    {
+      "id": "31935296",
+      "titulo": "Shaping Alcohol Health Literacy: A Systematic Concept Analysis and Review",
+      "fecha_publicacion": "2020-01-14",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/31935296/",
+      "contenido_texto": "This study uses an innovative methodology to understand the implications of applying the emerging concept of health literacy to other contexts using the example of alcohol. An evolutionary concept analysis combined with the principles and standards of the systematic review process enables a rigorous analysis of the conceptual representation of alcohol health literacy. Alcohol health literacy includes a wide range of attributes that encompass many different health literacies beyond simply the capacity to understand alcohol-related harms and use that information in decision-making. Alcohol health literacy empowers people to understand alcohol marketing and messages and how alcohol information is distributed through social networks. It is an outcome of media-related alcohol education, and its consequences include health action skills and realistic expectancies of alcohol. The focus on health literacy, which emphasizes not only individual skills but also draws attention to the social determinants of alcohol use and how alcohol health literacy is shaped by social networks and interactions, provides important lessons for alcohol health promotion interventions. Health literacy when applied to alcohol includes many different domains and the innovative method used here provides a framework to develop interventions that build health literacy in different contexts.",
+      "resumen": "This study uses an innovative methodology to understand the implications of applying the emerging concept of health literacy to other contexts using the example of alcohol. An evolutionary concept analysis combined with the principles and standards of the systematic review process enables a rigorous analysis of the conceptual representation of alcohol health literacy. Alcohol health literacy includes a wide range of attributes that encompass many different health literacies beyond simply the cap...",
+      "autores": [
+        "Orkan Okan",
+        "Gill Rowlands",
+        "Susie Sykes",
+        "Jane Wills"
+      ],
+      "palabras_clave": [],
+      "doi": "10.3928/24748307-20191104-01",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1376
+    },
+    {
+      "id": "36969672",
+      "titulo": "Associations between media use, self-efficacy, and health literacy among Chinese rural and urban elderly: A moderated mediation model",
+      "fecha_publicacion": "2023-03-09",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/36969672/",
+      "contenido_texto": "The influence of media use on health literacy among urban and rural elderly has been unknown in China. This study aims to examine the association between media use and health literacy and to explore the mediating role of self-efficacy and the moderating role of urban-rural residency. Based on the cross-sectional study of the Psychology and Behavior Investigation of Chinese Residents (PBICR) in 2022, a total of 4,070 Chinese old people aged 60 years and above were included. We adopted the simplified New General Self-Efficacy Scale (NGSES) and the simplified Health Literacy Scale-Short Form (HLS-SF) to measure self-efficacy and health literacy. Media use was measured using a self-administrated questionnaire. Results showed that Chinese urban elderly had a higher frequency of media use than rural ones in the aspects of social activities, self-presentation, social action, leisure and entertainment, information acquisition, and business transactions through media ( The urban-rural gap in health literacy requires more attention. The promotion of media use and self-efficacy may play a role in eliminating health disparities. As a cross-sectional study, it could not establish cause-effect relationships.",
+      "resumen": "The influence of media use on health literacy among urban and rural elderly has been unknown in China. This study aims to examine the association between media use and health literacy and to explore the mediating role of self-efficacy and the moderating role of urban-rural residency. Based on the cross-sectional study of the Psychology and Behavior Investigation of Chinese Residents (PBICR) in 2022, a total of 4,070 Chinese old people aged 60 years and above were included. We adopted the simplif...",
+      "autores": [
+        "Yebo Yu",
+        "Yibo Wu",
+        "Zhen Huang",
+        "Xinying Sun"
+      ],
+      "palabras_clave": [
+        "media use",
+        "health literacy",
+        "self-efficacy",
+        "urban-rural residents",
+        "Chinese elderly"
+      ],
+      "doi": "10.3389/fpubh.2023.1104904",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1213
+    },
+    {
+      "id": "35545770",
+      "titulo": "Research-based education in undergraduate occupational therapy and physiotherapy education programmes: a scoping review",
+      "fecha_publicacion": "2022-05-11",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/35545770/",
+      "contenido_texto": "In a research-based learning environment, students learn how to become critical thinkers and lifelong learners, and to generate discipline-enriching knowledge. Research training is important for all healthcare professionals and the integration of research in education can be one approach to improve evidence-based practice among future professionals. The purpose of this scoping review was to identify studies reporting on research-based education in undergraduate occupational therapy and physiotherapy curricula to document the current state of knowledge and to map factors that reflect and support the implementation of research-based education in undergraduate occupational therapy and physiotherapy programmes. A scoping review was used to systematically select and summarize existing literature. The search was conducted using a combination of keywords and MeSH terms in the following databases: EBSCO (Academic Search Elite, CINAHL, ERIC), MEDLINE, Embase, Education Source and grey literature. A thematic analysis identified strategies used to implement and promote research-based education in occupational therapy and physiotherapy bachelor programmes. The database search identified 3068 records. 75 were eligible for full-text assessment and 27 studies were included. The studies were published between 1999 and 2021 and were conducted in Norway, Canada, South Africa, Australia, the United Kingdom, the United States, New Zealand, Ireland, Taiwan, Italy, and Iran. The study designs were mainly quantitative and qualitative, and studies included primarily occupational therapy and physiotherapy students. We identified the following four strategies: ‘student engagement in research’, ‘curriculum improvement regarding EBP’, ‘EBP teaching’ and ‘journal club’, where ‘EBP teaching’ was most frequently identified. Findings from this scoping review suggest that ensuring students’ competence in research methods is necessary for students to be able to read and understand research articles, which are important as foundational skills in undergraduate research training. Journal clubs can be a foundation for student engagement with research literature, and students’ basic research skills may be facilitated through their involvement in research projects and by conducting systematic reviews. Further, cooperation with clinical practice is important, and the awareness of research-based education should be increased among both faculty members and students. The online version contains supplementary material available at 10.1186/s12909-022-03354-2.",
+      "resumen": "In a research-based learning environment, students learn how to become critical thinkers and lifelong learners, and to generate discipline-enriching knowledge. Research training is important for all healthcare professionals and the integration of research in education can be one approach to improve evidence-based practice among future professionals. The purpose of this scoping review was to identify studies reporting on research-based education in undergraduate occupational therapy and physiothe...",
+      "autores": [
+        "Kjersti Velde Helgøy",
+        "Tore Bonsaksen",
+        "Kari Røykenes"
+      ],
+      "palabras_clave": [
+        "Research-based education",
+        "Evidence-based practice",
+        "Occupational therapy education",
+        "Physiotherapy education",
+        "Undergraduate education"
+      ],
+      "doi": "10.1186/s12909-022-03354-2",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2559
+    },
+    {
+      "id": "35601087",
+      "titulo": "Rethinking literacy from a lifelong learning perspective in the context of the Sustainable Development Goals and the International Conference on Adult Education",
+      "fecha_publicacion": "2022-05-17",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/35601087/",
+      "contenido_texto": "Despite general agreement that a 21st-century learning society must also be a literate society, there is still a long way to go to achieve a broad consensus on how to achieve this within an explicit lifelong learning vision. The Seventh International Conference on Adult Education (CONFINTEA VII – June 2022) is an excellent opportunity to rethink literacy from a lifelong learning perspective in order to fully tap its transformative potential in the achievement of the United Nations Sustainable Development Goals (SDGs). By using a theoretical framework of",
+      "resumen": "Despite general agreement that a 21st-century learning society must also be a literate society, there is still a long way to go to achieve a broad consensus on how to achieve this within an explicit lifelong learning vision. The Seventh International Conference on Adult Education (CONFINTEA VII – June 2022) is an excellent opportunity to rethink literacy from a lifelong learning perspective in order to fully tap its transformative potential in the achievement of the United Nations Sustainable De...",
+      "autores": [
+        "Ulrike Hanemann",
+        "Clinton Robinson"
+      ],
+      "palabras_clave": [
+        "literacy",
+        "lifelong learning",
+        "lifelong literacy",
+        "adult learning and education (ALE)",
+        "Sustainable Development Goals (SDGs)",
+        "International Conference on Adult Education (CONFINTEA)"
+      ],
+      "doi": "10.1007/s11159-022-09949-7",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 559
+    },
+    {
+      "id": "37803434",
+      "titulo": "Developing and validation of COVID-19 media literacy scale among students during the COVID-19 pandemic",
+      "fecha_publicacion": "2023-10-06",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/37803434/",
+      "contenido_texto": "This cross-sectional validation work evaluated the psychometric features of the COVID-19 Media Literacy Scale (C-19MLs) in Students. The study was conducted on 530 students from a medical university in Hamadan, Iran, who were recruited through a stratified cluster random sampling process in June-July 2020. Intraclass Correlation Coefficient (ICC) and internal consistency were used to assess the reliability. Moreover, CFA (Confirmatory Factor Analyses) and EFA (Exploratory Factor Analyses) were carried out to examine construction validity. CVR (Content Validity Ratio) and CVI (Content Validity Index) were used to examine the content validity. According to the factor analysis, it was indicated that the C-19MLs included 21 items measuring five dimensions (constructedness of credible Covid-19 media messages, contractedness of fake media coronavirus messages, fake media coronavirus messages, audience, with three questions in each factor; format, represented lifestyles in fake media coronavirus messages with six questions in each factor) for an explanation of 58.4% of the prevalent variance. The average scores for the CVI and CVR were respectively 0.94 and 0.77. According to confirmatory factor analysis, the studied model had an appropriate fitting to the data; the relative chi-square (x2/df) = 2.706 < 3, RMSEA = 0.093 ≤ 0.1; CFI = 0.893 ≥ 0.9; TLI = 0.874 ≥ 0.9; GFI = 0.816 ≥ 0.9; and SRMR = 0.06 ≤ 0.08. Further analyses represented acceptable findings for internal consistency reliability values with 0.86 of Cronbach’s alpha. The results proved that the C-19MLs is a reliable and valid tool, and it is suitable and acceptable now and can be utilized in forthcoming investigations. This highlights educators and stakeholders to realize the importance of participating individuals in the new media ecology and new ‘Infomedia’ ecosystems for enabling people in the current digital society. The online version contains supplementary material available at 10.1186/s40359-023-01353-6.",
+      "resumen": "This cross-sectional validation work evaluated the psychometric features of the COVID-19 Media Literacy Scale (C-19MLs) in Students. The study was conducted on 530 students from a medical university in Hamadan, Iran, who were recruited through a stratified cluster random sampling process in June-July 2020. Intraclass Correlation Coefficient (ICC) and internal consistency were used to assess the reliability. Moreover, CFA (Confirmatory Factor Analyses) and EFA (Exploratory Factor Analyses) were c...",
+      "autores": [
+        "Hanieh Jormand",
+        "Majid Barati",
+        "Saeed Bashirian",
+        "Salman Khazaei",
+        "Ensiyeh Jenabi",
+        "Sepideh Zareian"
+      ],
+      "palabras_clave": [
+        "Factor analysis",
+        "Students",
+        "Psychometric",
+        "Digital Society",
+        "Cyberchondria",
+        "COVID-19",
+        "Coronavirus"
+      ],
+      "doi": "10.1186/s40359-023-01353-6",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1999
+    },
+    {
+      "id": "39381769",
+      "titulo": "Psychometric properties of the Spanish version of the media health literacy questionnaire (MeHLit-SV)",
+      "fecha_publicacion": "2024-09-24",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/39381769/",
+      "contenido_texto": "Media health literacy emerges as a response to the vast array of informational disorders prevalent in media communications. Given the absence of a measurement tool for this type of literacy in Spanish-speaking communities, the aim of the present study is to conduct a cross-cultural adaptation of the Media Health Literacy (MeHLit) questionnaire into Spanish and to analyze its psychometric properties in a sample of nursing students. The Spanish version of the MeHLit questionnaire (MeHLit-SV) was obtained through a process involving translation, back-translation, evaluation of the proposed items by a group of 22 experts, and a pilot study with 80 Spanish nursing students. Content validity was assessed using each item’s content validity index (CVI) and Aiken’s V (VdA), while internal consistency was evaluated through Cronbach’s Alpha. Following the translation and adaptation process, the final version of the MeHLit-SV comprised 21 items organized into five dimensions. The CVI values exceeded 0.82 for all items, and the overall content validity index (S-CVI) was 0.9. Furthermore, the results of Aiken’s V surpassed the threshold considered acceptable (0.70). After piloting, the questionnaire demonstrated high internal consistency with a Cronbach’s alpha value of 0.936. The findings of this research support the reliability and validity of the MeHLit-SV for use among nursing students to measure their level of media health literacy. This questionnaire, with satisfactory psychometric properties and ease of administration, is an useful tool for assessing whether individuals possess the necessary skills to accurately analyze health information they encounter on a daily basis.",
+      "resumen": "Media health literacy emerges as a response to the vast array of informational disorders prevalent in media communications. Given the absence of a measurement tool for this type of literacy in Spanish-speaking communities, the aim of the present study is to conduct a cross-cultural adaptation of the Media Health Literacy (MeHLit) questionnaire into Spanish and to analyze its psychometric properties in a sample of nursing students. The Spanish version of the MeHLit questionnaire (MeHLit-SV) was o...",
+      "autores": [
+        "Noelia Navas-Echazarreta",
+        "Raúl Juárez-Vela",
+        "Antonio Martínez-Sabater",
+        "Vicente Gea-Caballero",
+        "Elena Chover-Sierra",
+        "Emmanuel Echaniz-Serrano",
+        "Regina Ruiz de Viñaspre-Hernández",
+        "Blanca Jodrá-Esteban",
+        "Pilar Sánchez-Conde",
+        "María Teresa Fernández-Rodrigo",
+        "Antonio Rodríguez-Calvo",
+        "Pedro José Satústegui-Dordá"
+      ],
+      "palabras_clave": [
+        "media literacy",
+        "media health literacy",
+        "cross-cultural adaptation",
+        "psychometric validation",
+        "questionnaire"
+      ],
+      "doi": "10.3389/fpubh.2024.1440386",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1692
+    },
+    {
+      "id": "38812891",
+      "titulo": "An ethnography of construction and characteristics of curriculum for inheritance of intangible cultural heritage martial arts in universities",
+      "fecha_publicacion": "2024-05-15",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/38812891/",
+      "contenido_texto": "Inheriting excellent traditional Chinese culture is a prerequisite for ensuring the continuity of the cultural genes of the Chinese nation. However, with the historical mission of shaping the national character of the descendants of the Chinese nation, intangible cultural heritage martial arts face the problem of an unclear curriculum content construction mechanism in university inheritance and make it difficult for these martial arts to shoulder the responsibility of cultural inheritance in the era. Educational ethnography as a research method is conducive to the in-depth exploration of the mechanism of curriculum content construction in the inheritance of intangible cultural heritage martial arts in universities. Research suggests that the construction of curriculum content for the inheritance of intangible cultural heritage martial arts in universities relies on the form of cooperation between universities and inheritors, and form three models of curriculum content construction: off campus, on campus, and on-campus cooperation. The construction of curriculum content for off-campus inheritors belongs to the “attachment style” model, which is based on the actual needs of the inheritors and the selection of boxing types. The construction of curriculum content for inheritors on campus belongs to the “reshaping” model, which is the inheritor's “simplification and reorganization” based on traditional routines and subjective and objective conditions of inheritance. The construction of course content in school local cooperation belongs to the “integrated” model, which is the reintegration of course content by universities based on their own development characteristics and the characteristics of various martial arts. In the inheritance of intangible cultural heritage martial arts in universities, emphasis is placed on local knowledge, core skills, cultural traditions, and other characteristics, highlighting the excellence of its cultural inheritance. In the future, the focus of the inheritance of these martial arts in universities should be to cultivate innovative talents who are familiar with both traditional and modern martial arts.",
+      "resumen": "Inheriting excellent traditional Chinese culture is a prerequisite for ensuring the continuity of the cultural genes of the Chinese nation. However, with the historical mission of shaping the national character of the descendants of the Chinese nation, intangible cultural heritage martial arts face the problem of an unclear curriculum content construction mechanism in university inheritance and make it difficult for these martial arts to shoulder the responsibility of cultural inheritance in the...",
+      "autores": [
+        "Yuanlong Cheng",
+        "Nana Guo"
+      ],
+      "palabras_clave": [
+        "curriculum construction",
+        "intangible cultural heritage martial arts",
+        "martial arts education",
+        "traditional culture",
+        "local knowledge"
+      ],
+      "doi": "10.3389/fspor.2024.1395128",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2166
+    },
+    {
+      "id": "38774074",
+      "titulo": "Teaching 21st-century skills in rural secondary schools: From theory to practice",
+      "fecha_publicacion": "2024-05-07",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/38774074/",
+      "contenido_texto": "The concept of “21st-century skills” has become increasingly pervasive in the global educational discourse, and there has been a marked increase in research on how these skills can be integrated into education policy, curriculum, and assessment. Nevertheless, there has been a dearth of research on integrating and implementing 21st-century skills into classroom practices, particularly in peripheral societies. Adopting a mixed-method approach, this study investigates the integration and implementation of 21st-century skills in rural schools in Bangladesh, where many teachers are untrained and under-resourced. Data were obtained from primary and secondary sources through document analysis (n = 3), lesson observations (n = 15), and in-depth interviews with practising teachers (n = 18). Samples were selected purposefully to achieve the study objectives. Likewise, a convenient sampling technique was also followed by the researchers in terms of getting access to the participants. The qualitative content analysis, descriptive statistics, and thematic analysis of data demonstrate that while 21st-century skills are explicitly highlighted in policy documents, including the curriculum, many teachers are uninformed about these skills. Specifically, teachers have a limited pedagogical understanding of how to incorporate these skills into classroom instruction. As a result, both trained and untrained teachers rarely implement 21st-century skills in their classrooms, which results in their deviation from the instructional practices recommended by the curriculum.",
+      "resumen": "The concept of “21st-century skills” has become increasingly pervasive in the global educational discourse, and there has been a marked increase in research on how these skills can be integrated into education policy, curriculum, and assessment. Nevertheless, there has been a dearth of research on integrating and implementing 21st-century skills into classroom practices, particularly in peripheral societies. Adopting a mixed-method approach, this study investigates the integration and implementa...",
+      "autores": [
+        "Mohammod Moninoor Roshid",
+        "Md. Zulfeqar Haider"
+      ],
+      "palabras_clave": [
+        "Classroom practice",
+        "Curriculum",
+        "Education policy",
+        "Rural secondary schools",
+        "21st-century skills"
+      ],
+      "doi": "10.1016/j.heliyon.2024.e30769",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1572
+    },
+    {
+      "id": "35876326",
+      "titulo": "Curriculum, Theory, and Practice: Exploring Nurses’ and Nursing Students’ Knowledge of and Attitudes towards Caring for the Older Adults in Canada",
+      "fecha_publicacion": "2022-07-25",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/35876326/",
+      "contenido_texto": "Caring for older adults is among the most challenging issue of public health and social care systems in modern societies. By enhancing the nursing curriculum, nursing students will be qualified to provide gerontology care, and they will be acknowledging and working to eliminate ageism from the health care system. This study explores nurses’ and nursing students’ knowledge and attitudes in caring for older adults and addresses the factors contributing to nurses’ perspectives. It also examines the nursing curriculum's contributions to nurses’ knowledge and attitudes and provides suggestions aimed at reconfiguring the nursing curriculum for comprehensive gerontology nursing care. A mixed-method research design was utilized, and quantitative and qualitative data were collected from 90 nurses and nursing students through an online questionnaire. Data were analyzed via SPSS and NVivo 12 software programs. The results revealed that most nurses possess neutral attitudes toward caring for older patients, and their knowledge ranged from average to above-average levels. Statistical analysis revealed no statistically significant difference between gender and nurses’ attitudes or between gender and knowledge. Similarly, there was no statistically significant difference between work status and nurses’ attitudes. Results showed a statistically significant positive correlation between nurses’ attitudes and knowledge level. This study demonstrated the positive impact of the Canadian nursing curriculum on nurses’ knowledge and attitudes. The current study recommends providing gerontology nursing courses as a mandatory separate course in nursing education to enhance nursing students’ knowledge and skills for high-quality gerontology nursing care.",
+      "resumen": "Caring for older adults is among the most challenging issue of public health and social care systems in modern societies. By enhancing the nursing curriculum, nursing students will be qualified to provide gerontology care, and they will be acknowledging and working to eliminate ageism from the health care system. This study explores nurses’ and nursing students’ knowledge and attitudes in caring for older adults and addresses the factors contributing to nurses’ perspectives. It also examines the...",
+      "autores": [
+        "Amany Farag Hassan Mohamed",
+        "Isha DeCoito"
+      ],
+      "palabras_clave": [
+        "Nurses’ attitudes",
+        "nursing curriculum",
+        "nurses’ knowledge level",
+        "curriculum development",
+        "contribution of nursing curriculum",
+        "gerontology nursing care"
+      ],
+      "doi": "10.1177/08445621221113734",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1757
+    },
+    {
+      "id": "38585481",
+      "titulo": "Comparing the effectiveness of game literacy education and game coding education in improving problematic internet gaming",
+      "fecha_publicacion": "2024-03-22",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/38585481/",
+      "contenido_texto": "Problematic internet gaming by adolescents has been thought to be associated with low self-esteem, depression, anxiety, and attention problems. We hypothesized that both game literacy and coding education would effectively improve problematic internet use. However, game coding education would be more effective in enhancing self-esteem and social anxiety in adolescents than game literacy education. A total of 733 adolescent volunteers were included and randomly assigned to either the game coding education or game literacy education programs. Both programs consisted of eight sessions, each lasting 45 minutes, over four weeks. The coding education sessions included game planning and development lessons and allowed students to create the game’s characters, stages, and tutorials directly using Scratch, a free coding program. Game literacy education sessions included lessons on enjoying gaming with a healthy rationale and etiquette. Data on demographics, gaming patterns, and psychological status, including positive/negative perceptions of online games, depression, social anxiety, and self-esteem, were collected. Both game coding and game literacy education significantly improved YIAS scores compared to baseline, and there was no significant difference in the YIAS scores between the two groups after the interventions. In the hierarchical logistic regression analysis of all participants, higher YIAS scores, stronger negative perceptions of gaming, and lower attention problem scores at baseline predicted lower levels of internet gaming addiction after interventions. In the hierarchical logistic regression analysis among individuals with game coding education, higher YIAS scores, stronger negative perceptions of gaming, lower attention problem scores, and higher self-esteem scores at baseline predicted lower levels of internet gaming addiction after intervention. In addition, game coding education greatly improved negative perceptions of games, self-esteem, and social anxiety compared to game literacy education. Both game literacy and game coding education effectively mitigate internet game addiction. However, game coding education effectively mitigated problematic internet gaming by improving negative perceptions of games, self-esteem, and social anxiety in adolescents. We found that the application of knowledge by students in creating their own games was more effective than simply developing a conceptual understanding of the games.",
+      "resumen": "Problematic internet gaming by adolescents has been thought to be associated with low self-esteem, depression, anxiety, and attention problems. We hypothesized that both game literacy and coding education would effectively improve problematic internet use. However, game coding education would be more effective in enhancing self-esteem and social anxiety in adolescents than game literacy education. A total of 733 adolescent volunteers were included and randomly assigned to either the game coding ...",
+      "autores": [
+        "Ellie Seunga Han",
+        "YeJi Park",
+        "Deborah Yurgelun-Todd",
+        "Perry F. Renshaw",
+        "Doug Hyun Han"
+      ],
+      "palabras_clave": [
+        "internet gaming disorder",
+        "game coding education",
+        "self-esteem",
+        "depressive symptoms",
+        "game literacy"
+      ],
+      "doi": "10.3389/fpsyt.2024.1377231",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 2467
+    },
+    {
+      "id": "38481351",
+      "titulo": "I feel blue– teacher, can you help me? A study on the effect of digital literacies on language learners’ technostress, on-line engagement, autonomy, and academic success",
+      "fecha_publicacion": "2024-03-13",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/38481351/",
+      "contenido_texto": "This phenomenological study explored the experiences of language learners in the digital age, specifically investigating the intersection of digital literacy, technostress, online engagement, autonomy, and academic success. Twenty participants, selected through purposive sampling, shared Chinese as their native language and were between 18 and 20 years old, with five participants being female. Employing interviews and document analysis, the study aimed to understand the subjective meanings, emotions, and perceptions associated with these phenomena. The findings revealed the multifaceted nature of technostress, the crucial role of digital literacy in shaping online engagement and autonomy, and the nuanced impact on academic success. These qualitative insights contribute to a deeper understanding of the complex relationships in the digital language learning landscape. The study has implications for educators, materials developers, syllabus designers, and policy-makers, providing practical insights to enhance language learning experiences in the digital era. Future research may further explore specific dimensions uncovered in this study to adapt educational practices to the evolving digital terrain.",
+      "resumen": "This phenomenological study explored the experiences of language learners in the digital age, specifically investigating the intersection of digital literacy, technostress, online engagement, autonomy, and academic success. Twenty participants, selected through purposive sampling, shared Chinese as their native language and were between 18 and 20 years old, with five participants being female. Employing interviews and document analysis, the study aimed to understand the subjective meanings, emot...",
+      "autores": [
+        "Xiuxia Feng",
+        "Huying Liu"
+      ],
+      "palabras_clave": [
+        "Academic success",
+        "Autonomy",
+        "Digital Literacy",
+        "Online Engagement",
+        "Technostress"
+      ],
+      "doi": "10.1186/s40359-024-01637-5",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1215
+    },
+    {
+      "id": "33841252",
+      "titulo": "Improving Debt Literacy by 2/3 Through Four Simple Infographics Requires Numeracy and Not Focusing on Negatives of Debt",
+      "fecha_publicacion": "2021-03-26",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/33841252/",
+      "contenido_texto": "Borrowing behavior may be more resistant to formal educational treatments than other financial behaviors. In order to study the process and results of infographics-based debt education, we used eye tracking technology (SMI RED 500 Hz) to monitor the oculomotor behavior of 108 participants (68 females) aged 18 to 60 who were shown 4 infographics. The study used an experimental design with repeated measures and an internal comparison group. We also used scales of debt literacy and a set of information literacy scales: numerical, graph, and linguistic. The results confirm that short-term infographics-based debt education can improve debt literacy significantly. The difference in processing the educational contents that were not known to participants before the educational session suggests that participants with better information literacy make more considerable debt literacy progress. Specifically, we found that numerical literacy is a significant mediator of debt education results, depending on the initial level of debt literacy; this relation is moderated by the focus of visual attention on negatives of debt. We found no significant relationship between debt literacy education results and those of graph and linguistic literacy.",
+      "resumen": "Borrowing behavior may be more resistant to formal educational treatments than other financial behaviors. In order to study the process and results of infographics-based debt education, we used eye tracking technology (SMI RED 500 Hz) to monitor the oculomotor behavior of 108 participants (68 females) aged 18 to 60 who were shown 4 infographics. The study used an experimental design with repeated measures and an internal comparison group. We also used scales of debt literacy and a set of informa...",
+      "autores": [
+        "Robert Porzak",
+        "Andrzej Cwynar",
+        "Wiktor Cwynar"
+      ],
+      "palabras_clave": [
+        "debt education",
+        "visual attention",
+        "numeracy",
+        "graph literacy",
+        "linguistic literacy",
+        "focus on debt positives and negatives",
+        "debt literacy"
+      ],
+      "doi": "10.3389/fpsyg.2021.621312",
+      "fuente": "PubMed Central",
+      "termino_busqueda": "media literacy curriculum and attention improvement",
+      "tipo_publicacion": "",
+      "longitud_contenido": 1246
+    }
+  ]
+}

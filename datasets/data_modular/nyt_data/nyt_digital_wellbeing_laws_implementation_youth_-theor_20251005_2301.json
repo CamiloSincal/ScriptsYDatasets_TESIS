@@ -1,0 +1,109 @@
+{
+  "metadata": {
+    "termino_busqueda": "digital wellbeing laws implementation youth -theory",
+    "fecha_descarga": "2025-10-05T23:01:49.659010",
+    "total_articulos": 4
+  },
+  "articulos": [
+    {
+      "id": "nyt://article/85ced5c5-8cae-5742-8886-b4fe93ee44c6",
+      "titulo": "President Trump’s War on Cartels",
+      "fecha_publicacion": "2025-10-03T11:01:46Z",
+      "url": "https://www.nytimes.com/2025/10/03/briefing/president-trumps-war-on-cartels.html",
+      "contenido_texto": "Plus, we’re covering the government shutdown.",
+      "resumen": "Plus, we’re covering the government shutdown.",
+      "abstract": "Plus, we’re covering the government shutdown.",
+      "lead_paragraph": "",
+      "seccion": "Briefing",
+      "fuente": "New York Times",
+      "tipo_material": "briefing",
+      "palabras_clave": [
+        "United States Politics and Government",
+        "United States Defense and Military Forces",
+        "United States International Relations",
+        "Defense and Military Forces"
+      ],
+      "por": "By Tom Wright-Piersanti",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 135
+    },
+    {
+      "id": "nyt://article/96071fef-04b5-5a38-bd31-c12f2d6b96f2",
+      "titulo": "Annie Lennox Often Reads Books Back to Front",
+      "fecha_publicacion": "2025-10-02T09:00:06Z",
+      "url": "https://www.nytimes.com/2025/10/02/books/review/annie-lennox-retrospective.html",
+      "contenido_texto": "Why? Curiosity, “general impatience and all-around quirkiness.” Her first book (which proceeds chronologically) is a visual memoir of her life and musical career.",
+      "resumen": "Why? Curiosity, “general impatience and all-around quirkiness.” Her first book (which proceeds chronologically) is a visual memoir of her life and musical career.",
+      "abstract": "Why? Curiosity, “general impatience and all-around quirkiness.” Her first book (which proceeds chronologically) is a visual memoir of her life and musical career.",
+      "lead_paragraph": "",
+      "seccion": "Books",
+      "fuente": "New York Times",
+      "tipo_material": "News",
+      "palabras_clave": [
+        "Books and Literature",
+        "Content Type: Personal Profile",
+        "Pop and Rock Music",
+        "Eurythmics (Music Group)",
+        "Lennox, Annie",
+        "Annie Lennox: Retrospective (Book)"
+      ],
+      "por": "",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 486
+    },
+    {
+      "id": "nyt://article/239c9348-4f5d-5667-acf8-95156215d956",
+      "titulo": "What It Takes to Get Lunch Delivered to the 70th Floor",
+      "fecha_publicacion": "2025-09-30T02:00:10Z",
+      "url": "https://www.nytimes.com/2025/09/29/world/asia/china-delivery-shenzhen.html",
+      "contenido_texto": "An informal network of last-mile runners close the gap between harried delivery drivers and hungry office workers in a Shenzhen skyscraper.",
+      "resumen": "An informal network of last-mile runners close the gap between harried delivery drivers and hungry office workers in a Shenzhen skyscraper.",
+      "abstract": "An informal network of last-mile runners close the gap between harried delivery drivers and hungry office workers in a Shenzhen skyscraper.",
+      "lead_paragraph": "",
+      "seccion": "World",
+      "fuente": "New York Times",
+      "tipo_material": "News",
+      "palabras_clave": [
+        "Delivery Services",
+        "Elevators and Escalators",
+        "China",
+        "Shenzhen (China)",
+        "Freelancing, Self-Employment and Independent Contracting",
+        "Labor and Jobs",
+        "E-Commerce",
+        "Food"
+      ],
+      "por": "By Vivian Wang and Gilles Sabrié",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 417
+    },
+    {
+      "id": "nyt://article/2979eb2d-67d8-5a21-b8cd-06cf002e4bf7",
+      "titulo": "Hawaii’s Tiny Homes Offer a New Model of Disaster Recovery",
+      "fecha_publicacion": "2025-09-27T09:00:31Z",
+      "url": "https://www.nytimes.com/2025/09/27/headway/lahaina-hawaii-modular-homes-wildfires.html",
+      "contenido_texto": "After Lahaina burned in August 2023, the state invested in a modular home development, hoping to nurture community and leave behind permanent infrastructure.",
+      "resumen": "After Lahaina burned in August 2023, the state invested in a modular home development, hoping to nurture community and leave behind permanent infrastructure.",
+      "abstract": "After Lahaina burned in August 2023, the state invested in a modular home development, hoping to nurture community and leave behind permanent infrastructure.",
+      "lead_paragraph": "",
+      "seccion": "Headway",
+      "fuente": "New York Times",
+      "tipo_material": "News",
+      "palabras_clave": [
+        "Wildfires",
+        "Real Estate and Housing (Residential)",
+        "Hawaii",
+        "Maui (Hawaii)",
+        "Lahaina (Hawaii)",
+        "Federal Emergency Management Agency",
+        "Prices (Fares, Fees and Rates)",
+        "Tiny Homes and Micro-Housing",
+        "Native Hawaiians",
+        "Green, Josh (1970- )"
+      ],
+      "por": "By Issie Lapowsky and Brendan George Ko",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 471
+    }
+  ]
+}

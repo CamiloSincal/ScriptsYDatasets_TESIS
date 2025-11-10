@@ -1,0 +1,1322 @@
+{
+  "metadata": {
+    "termino_busqueda": "meta-analysis focus improvement techniques students",
+    "fecha_descarga": "2025-10-05T23:45:23.751119",
+    "total_papers": 50
+  },
+  "papers": [
+    {
+      "id": "d2095344b9d7a0fd8b5955630c356b19da523c22",
+      "titulo": "Does Generative Artificial Intelligence Improve the Academic Achievement of College Students? A Meta-Analysis",
+      "fecha_publicacion": "2024-08-27",
+      "url": "https://www.semanticscholar.org/paper/d2095344b9d7a0fd8b5955630c356b19da523c22",
+      "contenido_texto": "The use of generative artificial intelligence (Gen-AI) to assist college students in their studies has become a trend. However, there is no academic consensus on whether Gen-AI can enhance the academic achievement of college students. Using a meta-analytic approach, this study aims to investigate the effectiveness of Gen-AI in improving the academic achievement of college students and to explore the effects of different moderating variables. A total of 28 articles (65 independent studies, 1909 participants) met the inclusion criteria for this study. The results showed that Gen-AI significantly improved college students’ academic achievement with a medium effect size (Hedges’s g = 0.533, 95% CI [0.408,0.659], p < .05). There were within-group differences in the three moderator variables, activity categories, sample size, and generated content, when the generated content was text (g = 0.554, p < .05), and sample size of 21–40 (g = 0.776, p < .05), the use of independent learning styles (g = 0.600, p < .05) had the most significant improvement in college student’s academic achievement. The intervention duration, the discipline types, and the assessment tools also had a moderate positive impact on college students’ academic achievement, but there were no significant within-group differences in any of the moderating variables. This study provides a theoretical basis and empirical evidence for the scientific application of Gen-AI and the development of educational technology policy.",
+      "resumen": "The use of generative artificial intelligence (Gen-AI) to assist college students in their studies has become a trend. However, there is no academic consensus on whether Gen-AI can enhance the academic achievement of college students. Using a meta-analytic approach, this study aims to investigate the effectiveness of Gen-AI in improving the academic achievement of college students and to explore the effects of different moderating variables. A total of 28 articles (65 independent studies, 1909 participants) met the inclusion criteria for this study. The results showed that Gen-AI significantly improved college students’ academic achievement with a medium effect size (Hedges’s g = 0.533, 95% CI [0.408,0.659], p < .05). There were within-group differences in the three moderator variables, activity categories, sample size, and generated content, when the generated content was text (g = 0.554, p < .05), and sample size of 21–40 (g = 0.776, p < .05), the use of independent learning styles (g = 0.600, p < .05) had the most significant improvement in college student’s academic achievement. The intervention duration, the discipline types, and the assessment tools also had a moderate positive impact on college students’ academic achievement, but there were no significant within-group differences in any of the moderating variables. This study provides a theoretical basis and empirical evidence for the scientific application of Gen-AI and the development of educational technology policy.",
+      "autores": [
+        "Lihui Sun",
+        "Liang Zhou"
+      ],
+      "temas": [],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 36,
+      "numero_referencias": 105,
+      "venue": "Journal of educational computing research",
+      "journal": "Journal of Educational Computing Research",
+      "doi": "10.1177/07356331241277937",
+      "pdf_url": "",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 3111
+    },
+    {
+      "id": "a07e6c87e5eb62789ceb05991217fcb687186e2c",
+      "titulo": "Digital Platforms and the Improvement of Learning Outcomes: Evidence Extracted from Meta-Analysis",
+      "fecha_publicacion": "2023-01-10",
+      "url": "https://www.semanticscholar.org/paper/a07e6c87e5eb62789ceb05991217fcb687186e2c",
+      "contenido_texto": "Digital platforms are one of the educational resources that were used in education prior to Covid-19 pandemic. Nevertheless, the pandemic has led to a complete shift to learning via digital platforms, and therefore they have become a strategic alternative for sustainable education. Given that previous studies regarding the impact of digital platforms on learning outcomes have yielded conflicting results, the present study aims to determine whether or not digital platforms improve learning outcomes. To achieve this aim, meta-analysis approach was used through the examination of the overall effect size of these platforms on the learning outcomes besides the examination of the effect size of a set of mediating variables including study period, subject area, student rating, and publication type. Thirty studies published between 2015 and 2021 comparing learning via digital platforms and learning in traditional classrooms were accounted for. The focus on this period of time was because the fourth industrial revolution took place in that time where the use of digital platforms in teaching was prosperous. Findings showed that the overall effect size using the random effect model (g = 0.278; p < 0.001; α = 0.05) was small and positive, from (0.123–0.433) in favor of learning via digital platforms, and so no evidence regarding publication bias could be discovered in these data. The result of the current study may be useful to universities and e-learning centers on how to use digital platforms to improve learning outcomes.",
+      "resumen": "Digital platforms are one of the educational resources that were used in education prior to Covid-19 pandemic. Nevertheless, the pandemic has led to a complete shift to learning via digital platforms, and therefore they have become a strategic alternative for sustainable education. Given that previous studies regarding the impact of digital platforms on learning outcomes have yielded conflicting results, the present study aims to determine whether or not digital platforms improve learning outcomes. To achieve this aim, meta-analysis approach was used through the examination of the overall effect size of these platforms on the learning outcomes besides the examination of the effect size of a set of mediating variables including study period, subject area, student rating, and publication type. Thirty studies published between 2015 and 2021 comparing learning via digital platforms and learning in traditional classrooms were accounted for. The focus on this period of time was because the fourth industrial revolution took place in that time where the use of digital platforms in teaching was prosperous. Findings showed that the overall effect size using the random effect model (g = 0.278; p < 0.001; α = 0.05) was small and positive, from (0.123–0.433) in favor of learning via digital platforms, and so no evidence regarding publication bias could be discovered in these data. The result of the current study may be useful to universities and e-learning centers on how to use digital platforms to improve learning outcomes.",
+      "autores": [
+        "Farhan Mohammed Alshammary",
+        "Waleed Salim Alhalafawy"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 73,
+      "numero_referencias": 109,
+      "venue": "Sustainability",
+      "journal": "Sustainability",
+      "doi": "10.3390/su15021305",
+      "pdf_url": "https://www.mdpi.com/2071-1050/15/2/1305/pdf?version=1673347863",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 3171
+    },
+    {
+      "id": "c1e6eb39fbfc69e7543ca40c3d86d5af494fc3f1",
+      "titulo": "Acute Effects of Various Stretching Techniques on Range of Motion: A Systematic Review with Meta-Analysis",
+      "fecha_publicacion": "2023-11-14",
+      "url": "https://www.semanticscholar.org/paper/c1e6eb39fbfc69e7543ca40c3d86d5af494fc3f1",
+      "contenido_texto": "1 The meta-analysis on joint range of motion (ROM) increases revealed a small effect size in favor of an acute bout of stretching compared to the control condition. 2 Subgroup analysis revealed a significant increase in ROM with sit and reach, hamstrings, and triceps surae tests, but no improvement with the hip adductor tests. Whereas all moderating variables presented significant increases in ROM, further subgroup analyses revealed no significant difference in ROM gains with the stretch intensity, trained state of the participants, stretching techniques, and sex. 3 A meta-regression showed no relationship between the effect sizes to age and stretch duration, respectively. Background Although stretching can acutely increase joint range of motion (ROM), there are a variety of factors which could influence the extent of stretch-induced flexibility such as participant characteristics, stretching intensities, durations, type (technique), and muscle or joint tested. Objective The objective of this systematic review and meta-analysis was to investigate the acute effects of stretching on ROM including moderating variables such as muscles tested, stretch techniques, intensity, sex, and trained state. Methods A random-effect meta-analysis was performed from 47 eligible studies (110 effect sizes). A mixed-effect meta-analysis subgroup analysis was also performed on the moderating variables. A meta-regression was also performed between age and stretch duration. GRADE analysis was used to assess the quality of evidence obtained from this meta-analysis. Results The meta-analysis revealed a small ROM standard mean difference in favor of an acute bout of stretching compared to non-active control condition (ES = −0.555; Z = −8.939; CI (95%) −0.677 to −0.434; p  < 0.001; I^2 = 33.32). While there were ROM increases with sit and reach ( P  = 0.038), hamstrings ( P  < 0.001), and triceps surae ( P  = 0.002) tests, there was no change with the hip adductor test ( P  = 0.403). Further subgroup analyses revealed no significant difference in stretch intensity ( P  = 0.76), trained state ( P  = 0.99), stretching techniques ( P  = 0.72), and sex ( P  = 0.89). Finally, meta-regression showed no relationship between the ROM standard mean differences to age (R^2 = −0.03; P  = 0.56) and stretch duration ( R ^2 = 0.00; P  = 0.39), respectively. GRADE analysis indicated that we can be moderately confident in the effect estimates. Conclusion A single bout of stretching can be considered effective for providing acute small magnitude ROM improvements for most ROM tests, which are not significantly affected by stretch intensity, participants’ trained state, stretching techniques, and sex.",
+      "resumen": "1 The meta-analysis on joint range of motion (ROM) increases revealed a small effect size in favor of an acute bout of stretching compared to the control condition. 2 Subgroup analysis revealed a significant increase in ROM with sit and reach, hamstrings, and triceps surae tests, but no improvement with the hip adductor tests. Whereas all moderating variables presented significant increases in ROM, further subgroup analyses revealed no significant difference in ROM gains with the stretch intensity, trained state of the participants, stretching techniques, and sex. 3 A meta-regression showed no relationship between the effect sizes to age and stretch duration, respectively. Background Although stretching can acutely increase joint range of motion (ROM), there are a variety of factors which could influence the extent of stretch-induced flexibility such as participant characteristics, stretching intensities, durations, type (technique), and muscle or joint tested. Objective The objective of this systematic review and meta-analysis was to investigate the acute effects of stretching on ROM including moderating variables such as muscles tested, stretch techniques, intensity, sex, and trained state. Methods A random-effect meta-analysis was performed from 47 eligible studies (110 effect sizes). A mixed-effect meta-analysis subgroup analysis was also performed on the moderating variables. A meta-regression was also performed between age and stretch duration. GRADE analysis was used to assess the quality of evidence obtained from this meta-analysis. Results The meta-analysis revealed a small ROM standard mean difference in favor of an acute bout of stretching compared to non-active control condition (ES = −0.555; Z = −8.939; CI (95%) −0.677 to −0.434; p  < 0.001; I^2 = 33.32). While there were ROM increases with sit and reach ( P  = 0.038), hamstrings ( P  < 0.001), and triceps surae ( P  = 0.002) tests, there was no change with the hip adductor test ( P  = 0.403). Further subgroup analyses revealed no significant difference in stretch intensity ( P  = 0.76), trained state ( P  = 0.99), stretching techniques ( P  = 0.72), and sex ( P  = 0.89). Finally, meta-regression showed no relationship between the ROM standard mean differences to age (R^2 = −0.03; P  = 0.56) and stretch duration ( R ^2 = 0.00; P  = 0.39), respectively. GRADE analysis indicated that we can be moderately confident in the effect estimates. Conclusion A single bout of stretching can be considered effective for providing acute small magnitude ROM improvements for most ROM tests, which are not significantly affected by stretch intensity, participants’ trained state, stretching techniques, and sex.",
+      "autores": [
+        "D. Behm",
+        "S. Alizadeh",
+        "A. Daneshjoo",
+        "Saman Hadjizedah Anvar",
+        "Andrew Graham",
+        "Ali Zahiri",
+        "R. Goudini",
+        "Chris Edwards",
+        "Robyn Culleton",
+        "Carina Scharf",
+        "A. Konrad"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 38,
+      "numero_referencias": 133,
+      "venue": "Sports Medicine - Open",
+      "journal": "Sports Medicine - Open",
+      "doi": "10.1186/s40798-023-00652-x",
+      "pdf_url": "https://sportsmedicine-open.springeropen.com/counter/pdf/10.1186/s40798-023-00652-x",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 5509
+    },
+    {
+      "id": "928ba0d081d1c3ad28e18d4b299bdcc513f88979",
+      "titulo": "University students’ use of mental health services: a systematic review and meta-analysis",
+      "fecha_publicacion": "2022-12-17",
+      "url": "https://www.semanticscholar.org/paper/928ba0d081d1c3ad28e18d4b299bdcc513f88979",
+      "contenido_texto": "Background International estimates suggest around a third of students arrives at university with symptoms indicative of a common mental disorder, many in late adolescence at a developmentally high-risk period for the emergence of mental disorder. Universities, as settings, represent an opportunity to contribute to the improvement of population mental health. We sought to understand what is known about the management of student mental health, and asked: (1) What proportion of students use mental health services when experiencing psychological distress? (2) Does use by students differ across health service types? Methods A systematic review was conducted following PRISMA guidelines using a Context, Condition, Population framework (CoCoPop) with a protocol preregistered on Prospero (CRD42021238273). Electronic database searches in Medline, Embase, PsycINFO, ERIC and CINAHL Plus, key authors were contacted, citation searches were conducted, and the reference list of the WHO World Mental Health International College Student Initiative (WMH-ICS) was searched. Data extraction was performed using a pre-defined framework, and quality appraisal using the Joanna Briggs Institute tool. Data were synthesised narratively and meta-analyses at both the study and estimate level. Results 7789 records were identified through the search strategies, with a total of 44 studies meeting inclusion criteria. The majority of included studies from the USA (n = 36), with remaining studies from Bangladesh, Brazil, Canada, China, Ethiopia and Italy. Overall, studies contained 123 estimates of mental health service use associated with a heterogeneous range of services, taking highly variable numbers of students across a variety of settings. Discussion This is the first systematic quantitative survey of student mental health service use. The empirical literature to date is very limited in terms of a small number of international studies outside of the USA; studies of how services link together, and of student access. The significant variation we found in the proportions of students using services within and between studies across different settings and populations suggests the current services described in the literature are not meeting the needs of all students.",
+      "resumen": "Background International estimates suggest around a third of students arrives at university with symptoms indicative of a common mental disorder, many in late adolescence at a developmentally high-risk period for the emergence of mental disorder. Universities, as settings, represent an opportunity to contribute to the improvement of population mental health. We sought to understand what is known about the management of student mental health, and asked: (1) What proportion of students use mental health services when experiencing psychological distress? (2) Does use by students differ across health service types? Methods A systematic review was conducted following PRISMA guidelines using a Context, Condition, Population framework (CoCoPop) with a protocol preregistered on Prospero (CRD42021238273). Electronic database searches in Medline, Embase, PsycINFO, ERIC and CINAHL Plus, key authors were contacted, citation searches were conducted, and the reference list of the WHO World Mental Health International College Student Initiative (WMH-ICS) was searched. Data extraction was performed using a pre-defined framework, and quality appraisal using the Joanna Briggs Institute tool. Data were synthesised narratively and meta-analyses at both the study and estimate level. Results 7789 records were identified through the search strategies, with a total of 44 studies meeting inclusion criteria. The majority of included studies from the USA (n = 36), with remaining studies from Bangladesh, Brazil, Canada, China, Ethiopia and Italy. Overall, studies contained 123 estimates of mental health service use associated with a heterogeneous range of services, taking highly variable numbers of students across a variety of settings. Discussion This is the first systematic quantitative survey of student mental health service use. The empirical literature to date is very limited in terms of a small number of international studies outside of the USA; studies of how services link together, and of student access. The significant variation we found in the proportions of students using services within and between studies across different settings and populations suggests the current services described in the literature are not meeting the needs of all students.",
+      "autores": [
+        "T. Osborn",
+        "S. Li",
+        "R. Saunders",
+        "P. Fonagy"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 60,
+      "numero_referencias": 91,
+      "venue": "International Journal of Mental Health Systems",
+      "journal": "International Journal of Mental Health Systems",
+      "doi": "10.1186/s13033-022-00569-0",
+      "pdf_url": "https://ijmhs.biomedcentral.com/counter/pdf/10.1186/s13033-022-00569-0",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 4629
+    },
+    {
+      "id": "c7ff1a6265086d59aa38eca562c7c2ad86e5c0f6",
+      "titulo": "Characteristics of shunt failure in 38,095 adult shunt insertion surgeries: a systematic review and meta-analysis.",
+      "fecha_publicacion": "2023-04-01",
+      "url": "https://www.semanticscholar.org/paper/c7ff1a6265086d59aa38eca562c7c2ad86e5c0f6",
+      "contenido_texto": "OBJECTIVE\nThe management of excess CSF in patients with hydrocephalus typically requires using a shunt to divert CSF. Unfortunately, there is a high rate of shunt failure despite improvements in device components and insertion techniques. Reoperation is frequently necessary, which contributes to patient harm and increased healthcare costs. While factors affecting shunt failure are well defined in the pediatric population, information regarding adults is lacking. The authors undertook a systematic review and meta-analysis to determine how shunt failure in the adult population is reported and investigated the etiologies of shunt failure.\n\n\nMETHODS\nThis review is reported according to PRIMSA and utilized the MEDLINE, Embase, and Google Scholar databases. Abstracts were screened by two independent reviewers, and data were extracted in duplicate by two independent reviewers. Statistical analyses were performed using SPSS and Stata.\n\n\nRESULTS\nThe pooled rates of shunt failure were 10% (95% CI 5%-15%) in studies with a mean follow-up time of less than 1 year, 12% (95% CI 8%-14%) with a follow-up time between 1 and 2 years, and 32% in studies with a follow-up time of 2 years or greater (95% CI 19%-43%). The pooled rate of failure was 17% across all studies. The most common cause of shunt failure was obstruction at 3.0% (95% CI 2%-4%), accounting for 23.2% of shunt failures. Infection was the second most common at 2.8% (95% CI 2%-3%), accounting for 22.5% of shunt failures. The most common location of shunt failure was the distal catheter, with a failure rate of 4.0% (95% CI 3%-5%), accounting for 33.4% of shunt failures. The definition of shunt failure was heterogeneous and varied depending on institutional practices. The combination of symptoms with either CT or MRI was the most frequently reported method for assessing shunt failure.\n\n\nCONCLUSIONS\nImportant variation regarding how to define, investigate, and report shunt failure was identified. The overall shunt failure rate in adults is at least 32% after 2 years, which, while lower than that typically reported in the pediatric population, is significant. The most common causes of shunt failure in adults are infection and obstruction. The most common site of failure occurred at the distal catheter, highlighting the need to develop strategies to both report and mitigate distal shunt failure in adult shunt patients.",
+      "resumen": "OBJECTIVE\nThe management of excess CSF in patients with hydrocephalus typically requires using a shunt to divert CSF. Unfortunately, there is a high rate of shunt failure despite improvements in device components and insertion techniques. Reoperation is frequently necessary, which contributes to patient harm and increased healthcare costs. While factors affecting shunt failure are well defined in the pediatric population, information regarding adults is lacking. The authors undertook a systematic review and meta-analysis to determine how shunt failure in the adult population is reported and investigated the etiologies of shunt failure.\n\n\nMETHODS\nThis review is reported according to PRIMSA and utilized the MEDLINE, Embase, and Google Scholar databases. Abstracts were screened by two independent reviewers, and data were extracted in duplicate by two independent reviewers. Statistical analyses were performed using SPSS and Stata.\n\n\nRESULTS\nThe pooled rates of shunt failure were 10% (95% CI 5%-15%) in studies with a mean follow-up time of less than 1 year, 12% (95% CI 8%-14%) with a follow-up time between 1 and 2 years, and 32% in studies with a follow-up time of 2 years or greater (95% CI 19%-43%). The pooled rate of failure was 17% across all studies. The most common cause of shunt failure was obstruction at 3.0% (95% CI 2%-4%), accounting for 23.2% of shunt failures. Infection was the second most common at 2.8% (95% CI 2%-3%), accounting for 22.5% of shunt failures. The most common location of shunt failure was the distal catheter, with a failure rate of 4.0% (95% CI 3%-5%), accounting for 33.4% of shunt failures. The definition of shunt failure was heterogeneous and varied depending on institutional practices. The combination of symptoms with either CT or MRI was the most frequently reported method for assessing shunt failure.\n\n\nCONCLUSIONS\nImportant variation regarding how to define, investigate, and report shunt failure was identified. The overall shunt failure rate in adults is at least 32% after 2 years, which, while lower than that typically reported in the pediatric population, is significant. The most common causes of shunt failure in adults are infection and obstruction. The most common site of failure occurred at the distal catheter, highlighting the need to develop strategies to both report and mitigate distal shunt failure in adult shunt patients.",
+      "autores": [
+        "A. Isaacs",
+        "Runze Yang",
+        "M. Cadieux",
+        "D. Ben-Israel",
+        "Nicholas Sader",
+        "M. Opoku-Darko",
+        "L. Frizon",
+        "H. Yong",
+        "Z. Premji",
+        "S. Nagel",
+        "M. Hamilton"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 8,
+      "numero_referencias": 50,
+      "venue": "Neurosurgical Focus",
+      "journal": "Neurosurgical focus",
+      "doi": "10.3171/2023.1.FOCUS22637",
+      "pdf_url": "https://thejns.org/downloadpdf/journals/neurosurg-focus/54/4/article-pE2.pdf",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 4914
+    },
+    {
+      "id": "08b07b0951e0c0ec241554a1bc878184b69293b2",
+      "titulo": "Emotional Eating and Stress in College Students: A Meta-Analysis Study",
+      "fecha_publicacion": "2025-03-30",
+      "url": "https://www.semanticscholar.org/paper/08b07b0951e0c0ec241554a1bc878184b69293b2",
+      "contenido_texto": "\nThis study fills a knowledge gap regarding the relationship between emotional eating and stress in college students, which has not received adequate attention and there have not been many studies that examine the relationship between these two variables in the context of college students. Stress that cannot be managed properly will lead to emotional eating behavior, which, in the future, can have both physical and mental effects on the sufferer; therefore, this research is needed. This study aimed to determine the effect of emotional eating on stress and to detect variations among studies using meta-analysis techniques. This study hypothesizes that there is a significant relationship between emotional eating and stress in university students. This study analyzed 9 primary studies using the keywords \"emotional eating, stress, college\" and \"emotional eating, stress, adolescent\" involving a total sample of n=3005 published in various journals and selected based on specific eligibility criteria. The analysis was conducted using VOSviewer to determine the distribution of publication variables and the PRISMA flow for reviewing the articles obtained in 9 studies. The meta-analysis was conducted using JASP software. The heterogeneity test results showed that the 9 studies were heterogeneous with a p-value <0.001; Q = 27,351. The mean effect size analysis results revealed a significant positive correlation between emotional eating and stress of 0.274 and included in the low category. The results of this meta-analysis are reliable because there is no publication bias and the results can be scientifically validated. This study has several limitations. First, there were only 9 studies analyzed, so the data obtained could have been more extensive. Second, changes in eating patterns based on emotions and responses to stress vary with time and geographical location. Meta-analyses include studies from different times or places that face difficulties in consistently evaluating changes.\n",
+      "resumen": "\nThis study fills a knowledge gap regarding the relationship between emotional eating and stress in college students, which has not received adequate attention and there have not been many studies that examine the relationship between these two variables in the context of college students. Stress that cannot be managed properly will lead to emotional eating behavior, which, in the future, can have both physical and mental effects on the sufferer; therefore, this research is needed. This study aimed to determine the effect of emotional eating on stress and to detect variations among studies using meta-analysis techniques. This study hypothesizes that there is a significant relationship between emotional eating and stress in university students. This study analyzed 9 primary studies using the keywords \"emotional eating, stress, college\" and \"emotional eating, stress, adolescent\" involving a total sample of n=3005 published in various journals and selected based on specific eligibility criteria. The analysis was conducted using VOSviewer to determine the distribution of publication variables and the PRISMA flow for reviewing the articles obtained in 9 studies. The meta-analysis was conducted using JASP software. The heterogeneity test results showed that the 9 studies were heterogeneous with a p-value <0.001; Q = 27,351. The mean effect size analysis results revealed a significant positive correlation between emotional eating and stress of 0.274 and included in the low category. The results of this meta-analysis are reliable because there is no publication bias and the results can be scientifically validated. This study has several limitations. First, there were only 9 studies analyzed, so the data obtained could have been more extensive. Second, changes in eating patterns based on emotions and responses to stress vary with time and geographical location. Meta-analyses include studies from different times or places that face difficulties in consistently evaluating changes.\n",
+      "autores": [
+        "Nihayatul Faizah",
+        "E. Purwandari"
+      ],
+      "temas": [],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 0,
+      "numero_referencias": 47,
+      "venue": "People and Behavior Analysis",
+      "journal": "People and Behavior Analysis",
+      "doi": "10.31098/pba.v3i1.3160",
+      "pdf_url": "",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 4080
+    },
+    {
+      "id": "4f50ed00aa409345e602f8054b18b399dd51480f",
+      "titulo": "Students’ Well-Being and Academic Achievement: A Meta-Analysis Study",
+      "fecha_publicacion": "2021-04-06",
+      "url": "https://www.semanticscholar.org/paper/4f50ed00aa409345e602f8054b18b399dd51480f",
+      "contenido_texto": "Students’ Well-Being and Academic Achievement: A Meta-Analysis Study",
+      "resumen": "",
+      "autores": [
+        "Metin Kaya",
+        "Cahit Erdem"
+      ],
+      "temas": [
+        "Psychology"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 124,
+      "numero_referencias": 99,
+      "venue": "Child Indicators Research",
+      "journal": "Child Indicators Research",
+      "doi": "10.1007/s12187-021-09821-4",
+      "pdf_url": "",
+      "fuente_contenido": "title",
+      "longitud_contenido": 136
+    },
+    {
+      "id": "8a014e11ea9adea373b353f38b6938e7b75afae2",
+      "titulo": "Mindfulness to improve the mental health of university students. A systematic review and meta-analysis",
+      "fecha_publicacion": "2023-12-04",
+      "url": "https://www.semanticscholar.org/paper/8a014e11ea9adea373b353f38b6938e7b75afae2",
+      "contenido_texto": "Objectives This systematic review and meta-analysis was to analyze the effects of a mindfulness program on mental health in university students. Methods A systematic review was conducted using the databases Pubmed, Scopus, Web of Science and CINAHL. The selected studies had to incorporate a mindfulness intervention in university students. The methodological quality of the collected articles was evaluated using the PEDro scale. Results We initially identified 321 studies, of which 21 were included in this review. The interventions focused on mindfulness with durations ranging from 8 weeks to 3 months. The results demonstrated significant effects of a mindfulness intervention on mental health in university students. Conclusion This systematic review and meta-analysis found that mindfulness is effective for improving the mental health of college students. Systematic Review Registration identifier: CRD42023441453.",
+      "resumen": "Objectives This systematic review and meta-analysis was to analyze the effects of a mindfulness program on mental health in university students. Methods A systematic review was conducted using the databases Pubmed, Scopus, Web of Science and CINAHL. The selected studies had to incorporate a mindfulness intervention in university students. The methodological quality of the collected articles was evaluated using the PEDro scale. Results We initially identified 321 studies, of which 21 were included in this review. The interventions focused on mindfulness with durations ranging from 8 weeks to 3 months. The results demonstrated significant effects of a mindfulness intervention on mental health in university students. Conclusion This systematic review and meta-analysis found that mindfulness is effective for improving the mental health of college students. Systematic Review Registration identifier: CRD42023441453.",
+      "autores": [
+        "A. González-Martín",
+        "A. Aibar-Almazán",
+        "Yulieth Rivas-Campo",
+        "Y. Castellote-Caballero",
+        "María del Carmen Carcelén-Fraile"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 29,
+      "numero_referencias": 74,
+      "venue": "Frontiers in Public Health",
+      "journal": "Frontiers in Public Health",
+      "doi": "10.3389/fpubh.2023.1284632",
+      "pdf_url": "https://www.frontiersin.org/articles/10.3389/fpubh.2023.1284632/pdf?isPublishedV2=False",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 1948
+    },
+    {
+      "id": "2651aab9eb7b0c50055f052e6e9bb995f62b0ffd",
+      "titulo": "Strengthening the Research Base That Informs STEM Instructional Improvement Efforts: A Meta-Analysis",
+      "fecha_publicacion": "2019-06-03",
+      "url": "https://www.semanticscholar.org/paper/2651aab9eb7b0c50055f052e6e9bb995f62b0ffd",
+      "contenido_texto": "We present results from a meta-analysis of 95 experimental and quasi-experimental pre-K–12 science, technology, engineering, and mathematics (STEM) professional development and curriculum programs, seeking to understand what content, activities, and formats relate to stronger student outcomes. Across rigorously conducted studies, we found an average weighted impact estimate of +0.21 standard deviations. Programs saw stronger outcomes when they helped teachers learn to use curriculum materials; focused on improving teachers’ content knowledge, pedagogical content knowledge, and/or understanding of how students learn; incorporated summer workshops; and included teacher meetings to troubleshoot and discuss classroom implementation. We discuss implications for policy and practice.",
+      "resumen": "We present results from a meta-analysis of 95 experimental and quasi-experimental pre-K–12 science, technology, engineering, and mathematics (STEM) professional development and curriculum programs, seeking to understand what content, activities, and formats relate to stronger student outcomes. Across rigorously conducted studies, we found an average weighted impact estimate of +0.21 standard deviations. Programs saw stronger outcomes when they helped teachers learn to use curriculum materials; focused on improving teachers’ content knowledge, pedagogical content knowledge, and/or understanding of how students learn; incorporated summer workshops; and included teacher meetings to troubleshoot and discuss classroom implementation. We discuss implications for policy and practice.",
+      "autores": [
+        "Kathleen Lynch",
+        "H. Hill",
+        "Kathryn E. Gonzalez",
+        "Cynthia Pollard"
+      ],
+      "temas": [],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 119,
+      "numero_referencias": 0,
+      "venue": "Educational Evaluation and Policy Analysis",
+      "journal": "Educational Evaluation and Policy Analysis",
+      "doi": "10.3102/0162373719849044",
+      "pdf_url": "https://doi.org/10.3102/0162373719849044",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 1674
+    },
+    {
+      "id": "9493b1019f1cb794163045e47b7483d577321480",
+      "titulo": "A Meta-Analysis of Interventions to Promote Self-Determination for Students With Disabilities",
+      "fecha_publicacion": "2018-10-04",
+      "url": "https://www.semanticscholar.org/paper/9493b1019f1cb794163045e47b7483d577321480",
+      "contenido_texto": "Promoting self-determination is critical to enabling young people to achieve education-related goals and positive postschool employment, community participation, and quality of life outcomes. By developing skills associated with self-determination such as choice-making, decision-making, problem solving, goal setting and attainment, planning, self-management, self-advocacy, self-awareness, and self-knowledge, students with disabilities are better prepared to make purposeful decisions and choices. We conducted a meta-analysis of the literature on interventions to promote self-determination and associated skills with students with disabilities in the school context. We analyzed the types of interventions, populations of students with whom they were implemented, outcomes, and rigor of research. Results demonstrated that interventions to promote self-determination can be effective for students across grade levels, disability labels, and settings. There remains a need for increased focus on promoting self-determination within inclusive, general education settings with students with and without disabilities and of diverse backgrounds. Future researchers should also focus on the rigor of methodological design and associated reporting when conducting school-based research. Additional implications for research and practice are discussed.",
+      "resumen": "Promoting self-determination is critical to enabling young people to achieve education-related goals and positive postschool employment, community participation, and quality of life outcomes. By developing skills associated with self-determination such as choice-making, decision-making, problem solving, goal setting and attainment, planning, self-management, self-advocacy, self-awareness, and self-knowledge, students with disabilities are better prepared to make purposeful decisions and choices. We conducted a meta-analysis of the literature on interventions to promote self-determination and associated skills with students with disabilities in the school context. We analyzed the types of interventions, populations of students with whom they were implemented, outcomes, and rigor of research. Results demonstrated that interventions to promote self-determination can be effective for students across grade levels, disability labels, and settings. There remains a need for increased focus on promoting self-determination within inclusive, general education settings with students with and without disabilities and of diverse backgrounds. Future researchers should also focus on the rigor of methodological design and associated reporting when conducting school-based research. Additional implications for research and practice are discussed.",
+      "autores": [
+        "Kathryn M. Burke",
+        "Sheida K. Raley",
+        "K. Shogren",
+        "Mayumi Hagiwara",
+        "Cristina Mumbardó‐Adam",
+        "Hatice Uyanik",
+        "Sarah Behrens"
+      ],
+      "temas": [
+        "Psychology"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 142,
+      "numero_referencias": 74,
+      "venue": "Remedial and special education",
+      "journal": "Remedial and Special Education",
+      "doi": "10.1177/0741932518802274",
+      "pdf_url": "",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 2791
+    },
+    {
+      "id": "c66587518785570e811d1b199a622f76fb6a2e0c",
+      "titulo": "Meta-analysis: The Effectiveness of the Integrated STEM Technology Pedagogical Content Knowledge Learning Model on the 21st Century Skills of High School Students in the Science Department",
+      "fecha_publicacion": "2022-08-06",
+      "url": "https://www.semanticscholar.org/paper/c66587518785570e811d1b199a622f76fb6a2e0c",
+      "contenido_texto": "This study aims to analyze the effect of the STEM integrated Technology Pedagogical Content Knowledge learning model on the 21st Century skills of high school students majoring in science. This research is a type of meta-analysis research. The sample of this research comes from the analysis of international and national journals indexed by Scopus, SINTA and DOAJ, totaling 12 journals. The sample search was carried out by searching the google scholar database, Sciencedirect, Eric Journal, Taylor and Francis, Wiley Journal, Sage Journal and Emerald. The sampling technique is purposive sampling technique. The data that can be sampled is related to the STEM integrated TPACK learning model in 21st Century Student skills. The data analysis technique is a quantitative data analysis technique by calculating the Effect Size (ES) and N-Gain values with JSAP software. The results of the study conclude that the application of the integrated STEM Technology Pedagogical Content Knowledge learning model is effective in improving the 21st century skills of high school students with an effect size value of 1.79 with an N-Gain of 0.56 and an SD value of 0.29. So, the STEM-integrated TPACK learning model is very effectively applied in high school biology learning.",
+      "resumen": "This study aims to analyze the effect of the STEM integrated Technology Pedagogical Content Knowledge learning model on the 21st Century skills of high school students majoring in science. This research is a type of meta-analysis research. The sample of this research comes from the analysis of international and national journals indexed by Scopus, SINTA and DOAJ, totaling 12 journals. The sample search was carried out by searching the google scholar database, Sciencedirect, Eric Journal, Taylor and Francis, Wiley Journal, Sage Journal and Emerald. The sampling technique is purposive sampling technique. The data that can be sampled is related to the STEM integrated TPACK learning model in 21st Century Student skills. The data analysis technique is a quantitative data analysis technique by calculating the Effect Size (ES) and N-Gain values with JSAP software. The results of the study conclude that the application of the integrated STEM Technology Pedagogical Content Knowledge learning model is effective in improving the 21st century skills of high school students with an effect size value of 1.79 with an N-Gain of 0.56 and an SD value of 0.29. So, the STEM-integrated TPACK learning model is very effectively applied in high school biology learning.",
+      "autores": [
+        "Zulkifli Zulkifli",
+        "Agus Supriyadi",
+        "Erwinsyah Satria",
+        "Tomi Apra Santosa"
+      ],
+      "temas": [],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 81,
+      "numero_referencias": 0,
+      "venue": "International Journal of Education and Literature",
+      "journal": "International Journal of Education and Literature",
+      "doi": "10.55606/ijel.v1i2.32",
+      "pdf_url": "",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 2718
+    },
+    {
+      "id": "6d237e8bc8a66072afef4a55bb5085a66b3ff2b9",
+      "titulo": "The prevalence of feeding and eating disorders symptomology in medical students: an updated systematic review, meta-analysis, and meta-regression",
+      "fecha_publicacion": "2022-01-24",
+      "url": "https://www.semanticscholar.org/paper/6d237e8bc8a66072afef4a55bb5085a66b3ff2b9",
+      "contenido_texto": "Medical students have a higher risk of developing psychological issues, such as feeding and eating disorders (FEDs). In the past few years, a major increase was observed in the number of studies on the topic. The goal of this review was to estimate the prevalence risk of FEDs and its associated risk factors in medical students. Nine electronic databases were used to conduct an electronic search from the inception of the databases until 15th September 2021. The DerSimonian–Laird technique was used to pool the estimates using random-effects meta-analysis. The prevalence of FEDs risk in medical students was the major outcome of interest. Data were analyzed globally, by country, by research measure and by culture. Sex, age, and body mass index were examined as potential confounders using meta-regression analysis. A random-effects meta-analysis evaluating the prevalence of FEDs in medical students (K = 35, N = 21,383) generated a pooled prevalence rate of 17.35% (95% CI 14.15–21.10%), heterogeneity [Q = 1528 (34), P = 0.001], τ2 = 0.51 (95% CI 0.36–1.05), τ = 0.71 (95% CI 0.59–1.02), I2 = 97.8%; H = 6.70 (95% CI 6.19–7.26). Age and sex were not significant predictors. Body mass index, culture and used research tool were significant confounders. The prevalence of FEDs symptoms in medical students was estimated to be 17.35%. Future prospective studies are urgently needed to construct prevention and treatment programs to provide better outcomes for students at risk of or suffering from FEDs. Level I, systematic review and meta-analysis.",
+      "resumen": "Medical students have a higher risk of developing psychological issues, such as feeding and eating disorders (FEDs). In the past few years, a major increase was observed in the number of studies on the topic. The goal of this review was to estimate the prevalence risk of FEDs and its associated risk factors in medical students. Nine electronic databases were used to conduct an electronic search from the inception of the databases until 15th September 2021. The DerSimonian–Laird technique was used to pool the estimates using random-effects meta-analysis. The prevalence of FEDs risk in medical students was the major outcome of interest. Data were analyzed globally, by country, by research measure and by culture. Sex, age, and body mass index were examined as potential confounders using meta-regression analysis. A random-effects meta-analysis evaluating the prevalence of FEDs in medical students (K = 35, N = 21,383) generated a pooled prevalence rate of 17.35% (95% CI 14.15–21.10%), heterogeneity [Q = 1528 (34), P = 0.001], τ2 = 0.51 (95% CI 0.36–1.05), τ = 0.71 (95% CI 0.59–1.02), I2 = 97.8%; H = 6.70 (95% CI 6.19–7.26). Age and sex were not significant predictors. Body mass index, culture and used research tool were significant confounders. The prevalence of FEDs symptoms in medical students was estimated to be 17.35%. Future prospective studies are urgently needed to construct prevention and treatment programs to provide better outcomes for students at risk of or suffering from FEDs. Level I, systematic review and meta-analysis.",
+      "autores": [
+        "F. Fekih-Romdhane",
+        "Suhad Daher-Nashif",
+        "Amthal Alhuwailah",
+        "Haifa Mohammed Saleh Al Gahtani",
+        "Suad Hubail",
+        "Hanaa Ahmed Mohamed Shuwiekh",
+        "M. F. Khudhair",
+        "O. Alhaj",
+        "N. Bragazzi",
+        "Haitham A. Jahrami"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 43,
+      "numero_referencias": 133,
+      "venue": "Eating and Weight Disorders",
+      "journal": "Eating and Weight Disorders",
+      "doi": "10.1007/s40519-021-01351-w",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s40519-021-01351-w.pdf",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 3253
+    },
+    {
+      "id": "5eb42a9cd5da69c22f254e641705dd4ab7e56501",
+      "titulo": "Mediating factors of statistics anxiety in university students: a systematic review and meta‐analysis",
+      "fecha_publicacion": "2022-01-10",
+      "url": "https://www.semanticscholar.org/paper/5eb42a9cd5da69c22f254e641705dd4ab7e56501",
+      "contenido_texto": "Statistics plays a key role in many areas of modern society, including technology, social and behavior studies, economics, and the sciences. Statistics anxiety (SA) has a detrimental impact on academic experiences in university populations, although the mediating factors remain underexplored. We conducted the first systematic review and meta‐analysis focused on SA in university students in the context of statistical performance, individual differences in statistical learning, self‐perceptions regarding the statistics course and instructor, and sociodemographic factors. Searches were carried out in the PsycINFO, PubMed, Scielo, and Web of Science databases according to our preregistration. Forty studies were selected for systematic review. Seventeen were included in a series of six meta‐analyses concerning academic achievement, attitudes, self‐perception, procrastination, and gender. The findings reveal learning strategies, procrastination, self‐efficacy, and self‐awareness as predictors of SA. However, the impact of sociodemographic data in these moderators is still uncharted. We conclude with a critical appraisal of the selected studies and present future directions for research in SA.",
+      "resumen": "Statistics plays a key role in many areas of modern society, including technology, social and behavior studies, economics, and the sciences. Statistics anxiety (SA) has a detrimental impact on academic experiences in university populations, although the mediating factors remain underexplored. We conducted the first systematic review and meta‐analysis focused on SA in university students in the context of statistical performance, individual differences in statistical learning, self‐perceptions regarding the statistics course and instructor, and sociodemographic factors. Searches were carried out in the PsycINFO, PubMed, Scielo, and Web of Science databases according to our preregistration. Forty studies were selected for systematic review. Seventeen were included in a series of six meta‐analyses concerning academic achievement, attitudes, self‐perception, procrastination, and gender. The findings reveal learning strategies, procrastination, self‐efficacy, and self‐awareness as predictors of SA. However, the impact of sociodemographic data in these moderators is still uncharted. We conclude with a critical appraisal of the selected studies and present future directions for research in SA.",
+      "autores": [
+        "A. P. Trassi",
+        "Sophie J Leonard",
+        "Larissa D Rodrigues",
+        "José A. Rodas",
+        "Flávia H. Santos"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 32,
+      "numero_referencias": 88,
+      "venue": "Annals of the New York Academy of Sciences",
+      "journal": "Annals of the New York Academy of Sciences",
+      "doi": "10.1111/nyas.14746",
+      "pdf_url": "https://osf.io/ats9h/download",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 2511
+    },
+    {
+      "id": "6996a8d31feb0fbac4cd7e23b1deb482707b613e",
+      "titulo": "The impact of formative peer feedback on higher education students’ academic writing: a Meta-Analysis",
+      "fecha_publicacion": "2018-12-29",
+      "url": "https://www.semanticscholar.org/paper/6996a8d31feb0fbac4cd7e23b1deb482707b613e",
+      "contenido_texto": "Abstract Peer feedback is frequently implemented with academic writing tasks in higher education. However, a quantitative synthesis is still lacking for the impact that peer feedback has on students’ writing performance. The current study conveyed two types of observations. First, regarding the impact of peer feedback on writing performance, this study synthesized the results of 24 quantitative studies reporting on higher education students’ academic writing performance after peer feedback. Engagement in peer feedback resulted in larger writing improvements compared to (no-feedback) controls (g = 0.91 [0.41, 1.42]) and compared to self-assessment (g = 0.33 [0.01, 0.64]). Peer feedback and teacher feedback resulted in similar writing improvements (g = 0.46 [-0.44, 1.36]). The nature of the peer feedback significantly moderated the impact that peer feedback had on students’ writing improvement, whereas only a theoretically plausible, though non-significant moderating pattern was found for the number of peers that students engaged with. Second, this study shows that the number of well-controlled studies into the effects of peer feedback on writing is still low, indicating the need for more quantitative, methodologically sound research in this field. Findings and implications are discussed both for higher education teaching practice and future research approaches and directions.",
+      "resumen": "Abstract Peer feedback is frequently implemented with academic writing tasks in higher education. However, a quantitative synthesis is still lacking for the impact that peer feedback has on students’ writing performance. The current study conveyed two types of observations. First, regarding the impact of peer feedback on writing performance, this study synthesized the results of 24 quantitative studies reporting on higher education students’ academic writing performance after peer feedback. Engagement in peer feedback resulted in larger writing improvements compared to (no-feedback) controls (g = 0.91 [0.41, 1.42]) and compared to self-assessment (g = 0.33 [0.01, 0.64]). Peer feedback and teacher feedback resulted in similar writing improvements (g = 0.46 [-0.44, 1.36]). The nature of the peer feedback significantly moderated the impact that peer feedback had on students’ writing improvement, whereas only a theoretically plausible, though non-significant moderating pattern was found for the number of peers that students engaged with. Second, this study shows that the number of well-controlled studies into the effects of peer feedback on writing is still low, indicating the need for more quantitative, methodologically sound research in this field. Findings and implications are discussed both for higher education teaching practice and future research approaches and directions.",
+      "autores": [
+        "B. Huisman",
+        "Nadira Saab",
+        "P. W. van den Broek",
+        "J. V. van Driel"
+      ],
+      "temas": [
+        "Psychology"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 220,
+      "numero_referencias": 73,
+      "venue": "Assessment & Evaluation in Higher Education",
+      "journal": "Assessment & Evaluation in Higher Education",
+      "doi": "10.1080/02602938.2018.1545896",
+      "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/02602938.2018.1545896?needAccess=true",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 2895
+    },
+    {
+      "id": "d45bc09f823acfaff5a1c14472d62cdc348c49a6",
+      "titulo": "Non‐invasive brain stimulation for fine motor improvement after stroke: a meta‐analysis",
+      "fecha_publicacion": "2018-08-01",
+      "url": "https://www.semanticscholar.org/paper/d45bc09f823acfaff5a1c14472d62cdc348c49a6",
+      "contenido_texto": "Non‐invasive brain stimulation for fine motor improvement after stroke: a meta‐analysis",
+      "resumen": "",
+      "autores": [
+        "A. T. O'Brien",
+        "Federica Bertolucci",
+        "Gabriel Torrealba-Acosta",
+        "R. Huerta",
+        "Felipe Fregni",
+        "Aurore Thibaut"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 95,
+      "numero_referencias": 65,
+      "venue": "European Journal of Neurology",
+      "journal": "European Journal of Neurology",
+      "doi": "10.1111/ene.13643",
+      "pdf_url": "https://orbi.uliege.be/bitstream/2268/254439/1/OBrien2018_metaanalysis_stroke.pdf",
+      "fuente_contenido": "title",
+      "longitud_contenido": 174
+    },
+    {
+      "id": "1016f832cb994fa36bd96a515015eb5bacbd71e9",
+      "titulo": "Can impaired working memory functioning be improved by training? A meta-analysis with a special focus on brain injured patients.",
+      "fecha_publicacion": "2016-02-01",
+      "url": "https://www.semanticscholar.org/paper/1016f832cb994fa36bd96a515015eb5bacbd71e9",
+      "contenido_texto": "Can impaired working memory functioning be improved by training? A meta-analysis with a special focus on brain injured patients.",
+      "resumen": "",
+      "autores": [
+        "Juliane Weicker",
+        "A. Villringer",
+        "A. Thöne-Otto"
+      ],
+      "temas": [
+        "Psychology",
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 128,
+      "numero_referencias": 162,
+      "venue": "Neuropsychology",
+      "journal": "Neuropsychology",
+      "doi": "10.1037/neu0000227",
+      "pdf_url": "https://ul.qucosa.de/api/qucosa%3A74241/attachment/ATT-0/",
+      "fuente_contenido": "title",
+      "longitud_contenido": 256
+    },
+    {
+      "id": "65220c1f731aa091febdad76f378bba44a588530",
+      "titulo": "Deep Learning for Change Detection in Remote Sensing Images: Comprehensive Review and Meta-Analysis",
+      "fecha_publicacion": "2020-06-10",
+      "url": "https://www.semanticscholar.org/paper/65220c1f731aa091febdad76f378bba44a588530",
+      "contenido_texto": "Deep learning (DL) algorithms are considered as a methodology of choice for remote-sensing image analysis over the past few years. Due to its effective applications, deep learning has also been introduced for automatic change detection and achieved great success. The present study attempts to provide a comprehensive review and a meta-analysis of the recent progress in this subfield. Specifically, we first introduce the fundamentals of deep learning methods which are frequently adopted for change detection. Secondly, we present the details of the meta-analysis conducted to examine the status of change detection DL studies. Then, we focus on deep learning-based change detection methodologies for remote sensing images by giving a general overview of the existing methods. Specifically, these deep learning-based methods were classified into three groups; fully supervised learning-based methods, fully unsupervised learning-based methods and transfer learning-based techniques. As a result of these investigations, promising new directions were identified for future research. This study will contribute in several ways to our understanding of deep learning for change detection and will provide a basis for further research. Some source codes of the methods discussed in this paper are available from: https://github.com/lazharkhelifi/deeplearning_changedetection_remotesensing_review.",
+      "resumen": "Deep learning (DL) algorithms are considered as a methodology of choice for remote-sensing image analysis over the past few years. Due to its effective applications, deep learning has also been introduced for automatic change detection and achieved great success. The present study attempts to provide a comprehensive review and a meta-analysis of the recent progress in this subfield. Specifically, we first introduce the fundamentals of deep learning methods which are frequently adopted for change detection. Secondly, we present the details of the meta-analysis conducted to examine the status of change detection DL studies. Then, we focus on deep learning-based change detection methodologies for remote sensing images by giving a general overview of the existing methods. Specifically, these deep learning-based methods were classified into three groups; fully supervised learning-based methods, fully unsupervised learning-based methods and transfer learning-based techniques. As a result of these investigations, promising new directions were identified for future research. This study will contribute in several ways to our understanding of deep learning for change detection and will provide a basis for further research. Some source codes of the methods discussed in this paper are available from: https://github.com/lazharkhelifi/deeplearning_changedetection_remotesensing_review.",
+      "autores": [
+        "Lazhar Khelifi",
+        "M. Mignotte"
+      ],
+      "temas": [
+        "Computer Science"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 280,
+      "numero_referencias": 129,
+      "venue": "IEEE Access",
+      "journal": "IEEE Access",
+      "doi": "10.1109/ACCESS.2020.3008036",
+      "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/8948470/09136674.pdf",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 2885
+    },
+    {
+      "id": "1e0b269fba434621bcbf57d0e9976e202e259317",
+      "titulo": "The efficacy of self-care for graduate students in professional psychology: A meta-analysis.",
+      "fecha_publicacion": "2016-11-01",
+      "url": "https://www.semanticscholar.org/paper/1e0b269fba434621bcbf57d0e9976e202e259317",
+      "contenido_texto": "The efficacy of self-care for graduate students in professional psychology: A meta-analysis.",
+      "resumen": "",
+      "autores": [
+        "Douglas E. Colman",
+        "R. Echon",
+        "M. Lemay",
+        "Jennifer McDonald",
+        "Kathleen R. Smith",
+        "Julie Spencer",
+        "J. Swift"
+      ],
+      "temas": [
+        "Psychology"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 59,
+      "numero_referencias": 44,
+      "venue": "",
+      "journal": "Training and Education in Professional Psychology",
+      "doi": "10.1037/TEP0000130",
+      "pdf_url": "",
+      "fuente_contenido": "title",
+      "longitud_contenido": 184
+    },
+    {
+      "id": "623927bee64cc2febecb701e8d81b933b6d64dde",
+      "titulo": "A Meta-Analysis of Problem Behaviors for Students with Developmental Disabilities",
+      "fecha_publicacion": "2019-08-01",
+      "url": "https://www.semanticscholar.org/paper/623927bee64cc2febecb701e8d81b933b6d64dde",
+      "contenido_texto": "\n\nThe main purpose of this study was to analysis trends in single-target studies that mediate problem behavior for students with developmental disabilities and to focus on whether to perform functional behavioral assessments. In this study, 74 single-target research papers published in the Korean Special Education Journal from 2008 to 2018 were selected as analytical papers. As a result of the analysis, the journal of problem behavioral interventions in students with developmental disabilities continued to increase. The study subjects showed the highest number of elementary school students, regardless of whether a functional behavioral assessment was conducted. The research environment was most often performed in special schools in the case of papers conducting functional behavioral assessments, and papers that did not perform functional behavioral assessments were performed the most in treatment agency. Research design was the most common use of the multiple baseline design that performed functional behavioral evaluations, as well as those that performed functional behavioral evaluations. Indirect assessment mainly conducted in the papers that performed functional behavioral evaluation was a literature review, MAS. Direct assessment was the most used ABC record. Independent variability in the papers conducting functional behavioral evaluations was mainly an intervention package, and studies that did not conduct functional behavioral evaluations were analyzed as being used by a variety of independent varians. Dependents were most often disturbed behavior in papers conducting functional behavioral assessments, and the non-functional behavioral assessment showed the highest proportion of homomorphic behavior. Based on the results of these analyses, we discussed and suggested the future direction of research.\n",
+      "resumen": "\n\nThe main purpose of this study was to analysis trends in single-target studies that mediate problem behavior for students with developmental disabilities and to focus on whether to perform functional behavioral assessments. In this study, 74 single-target research papers published in the Korean Special Education Journal from 2008 to 2018 were selected as analytical papers. As a result of the analysis, the journal of problem behavioral interventions in students with developmental disabilities continued to increase. The study subjects showed the highest number of elementary school students, regardless of whether a functional behavioral assessment was conducted. The research environment was most often performed in special schools in the case of papers conducting functional behavioral assessments, and papers that did not perform functional behavioral assessments were performed the most in treatment agency. Research design was the most common use of the multiple baseline design that performed functional behavioral evaluations, as well as those that performed functional behavioral evaluations. Indirect assessment mainly conducted in the papers that performed functional behavioral evaluation was a literature review, MAS. Direct assessment was the most used ABC record. Independent variability in the papers conducting functional behavioral evaluations was mainly an intervention package, and studies that did not conduct functional behavioral evaluations were analyzed as being used by a variety of independent varians. Dependents were most often disturbed behavior in papers conducting functional behavioral assessments, and the non-functional behavioral assessment showed the highest proportion of homomorphic behavior. Based on the results of these analyses, we discussed and suggested the future direction of research.\n",
+      "autores": [
+        "Jinhyeok Choi",
+        "Minyoung Kim"
+      ],
+      "temas": [],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 1,
+      "numero_referencias": 0,
+      "venue": "Journal of Behavior Analysis and Support",
+      "journal": "Journal of Behavior Analysis and Support",
+      "doi": "10.22874/kaba.2019.6.2.101",
+      "pdf_url": "http://www.jkaba.org/download/download_pdf?pid=jbas-6-2-101",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 3757
+    },
+    {
+      "id": "ecf8a478e51b9a553c7798ab36814a1dda3480c8",
+      "titulo": "Clinical Outcomes of Total Ankle Arthroplasty Versus Ankle Arthrodesis for the Treatment of End-Stage Ankle Arthritis in the Last Decade: a Systematic Review and Meta-analysis.",
+      "fecha_publicacion": "2020-07-21",
+      "url": "https://www.semanticscholar.org/paper/ecf8a478e51b9a553c7798ab36814a1dda3480c8",
+      "contenido_texto": "Ankle arthrodesis (AA) and total ankle arthroplasty (TAA) are the 2 primary surgical treatments for patients with end-stage ankle arthritis. The comparative outcomes between AA and TAA using modern techniques remain unclear. A systematic search to identify all relevant articles comparing AA with TAA was conducted through 3 online databases. The clinical outcomes were extracted for meta-analysis, including AOFAS (American Orthopaedic Foot & Ankle Society) score, VAS (visual analog scale), AOS (Ankle Osteoarthritis Scale), gait analysis, ROM (range of motion), satisfaction, complication, and reoperation. Our meta-analysis shows no heterogeneity in any subgroup analyses. There were no significant differences in AOFAS total, pain, and alignment scores between the AA and TAA groups. The TAA group had significant improvement in AOFAS function score compared with the AA group. There was no significant difference in VAS and AOS total scores between the 2 groups. No significant differences in gait analysis were observed between the 2 groups. The TAA group had significant improvement in both ROM and change in ROM compared with the AA group. There was no significant difference in satisfaction rate between the 2 groups. The TAA group had significantly higher complication and reoperation rates compared with the AA group. Our meta-analysis provides updated evidence on clinical outcomes comparing AA with TAA using third-generation implants. The TAA group had better improvement in AOFAS function and ROM than the AA group. No significant differences in pain relief, gait analysis, or patient satisfaction were observed between the 2 groups.",
+      "resumen": "Ankle arthrodesis (AA) and total ankle arthroplasty (TAA) are the 2 primary surgical treatments for patients with end-stage ankle arthritis. The comparative outcomes between AA and TAA using modern techniques remain unclear. A systematic search to identify all relevant articles comparing AA with TAA was conducted through 3 online databases. The clinical outcomes were extracted for meta-analysis, including AOFAS (American Orthopaedic Foot & Ankle Society) score, VAS (visual analog scale), AOS (Ankle Osteoarthritis Scale), gait analysis, ROM (range of motion), satisfaction, complication, and reoperation. Our meta-analysis shows no heterogeneity in any subgroup analyses. There were no significant differences in AOFAS total, pain, and alignment scores between the AA and TAA groups. The TAA group had significant improvement in AOFAS function score compared with the AA group. There was no significant difference in VAS and AOS total scores between the 2 groups. No significant differences in gait analysis were observed between the 2 groups. The TAA group had significant improvement in both ROM and change in ROM compared with the AA group. There was no significant difference in satisfaction rate between the 2 groups. The TAA group had significantly higher complication and reoperation rates compared with the AA group. Our meta-analysis provides updated evidence on clinical outcomes comparing AA with TAA using third-generation implants. The TAA group had better improvement in AOFAS function and ROM than the AA group. No significant differences in pain relief, gait analysis, or patient satisfaction were observed between the 2 groups.",
+      "autores": [
+        "Chia-Lung Shih",
+        "Shu-Jung Chen",
+        "Peng-Ju Huang"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 77,
+      "numero_referencias": 30,
+      "venue": "Journal of Foot and Ankle Surgery",
+      "journal": "The Journal of foot and ankle surgery : official publication of the American College of Foot and Ankle Surgeons",
+      "doi": "10.1053/j.jfas.2019.10.008",
+      "pdf_url": "",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 3474
+    },
+    {
+      "id": "c40def0f7cc77a6741dce258318d4212b04c8c2e",
+      "titulo": "From hysteroscopy to laparoendoscopic surgery: what is the best surgical approach for symptomatic isthmocele? A systematic review and meta-analysis",
+      "fecha_publicacion": "2020-01-01",
+      "url": "https://www.semanticscholar.org/paper/c40def0f7cc77a6741dce258318d4212b04c8c2e",
+      "contenido_texto": "From hysteroscopy to laparoendoscopic surgery: what is the best surgical approach for symptomatic isthmocele? A systematic review and meta-analysis",
+      "resumen": "",
+      "autores": [
+        "S. Vitale",
+        "A. Ludwin",
+        "G. Vilos",
+        "P. Török",
+        "J. Tesarik",
+        "A. Vitagliano",
+        "R. Lasmar",
+        "B. Chiofalo"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 75,
+      "numero_referencias": 62,
+      "venue": "Archives of Gynecology and Obstetrics",
+      "journal": "Archives of Gynecology and Obstetrics",
+      "doi": "10.1007/s00404-020-05438-0",
+      "pdf_url": "",
+      "fuente_contenido": "title",
+      "longitud_contenido": 294
+    },
+    {
+      "id": "8e644f7de4b9d326bfd52adfd0854b39ff09afd8",
+      "titulo": "A meta-analysis suggests that tACS improves cognition in healthy, aging, and psychiatric populations",
+      "fecha_publicacion": "2023-05-24",
+      "url": "https://www.semanticscholar.org/paper/8e644f7de4b9d326bfd52adfd0854b39ff09afd8",
+      "contenido_texto": "Transcranial alternating current stimulation (tACS) has attracted interest as a technique for causal investigations into how rhythmic fluctuations in brain neural activity influence cognition and for promoting cognitive rehabilitation. We conducted a systematic review and meta-analysis of the effects of tACS on cognitive function across 102 published studies, which included 2893 individuals in healthy, aging, and neuropsychiatric populations. A total of 304 effects were extracted from these 102 studies. We found modest to moderate improvements in cognitive function with tACS treatment that were evident in several cognitive domains, including working memory, long-term memory, attention, executive control, and fluid intelligence. Improvements in cognitive function were generally stronger after completion of tACS (“offline” effects) than during tACS treatment (“online” effects). Improvements in cognitive function were greater in studies that used current flow models to optimize or confirm neuromodulation targets by stimulating electric fields generated in the brain by tACS protocols. In studies targeting multiple brain regions concurrently, cognitive function changed bidirectionally (improved or decreased) according to the relative phase, or alignment, of the alternating current in the two brain regions (in phase versus antiphase). We also noted improvements in cognitive function separately in older adults and in individuals with neuropsychiatric illnesses. Overall, our findings contribute to the debate surrounding the effectiveness of tACS for cognitive rehabilitation, quantitatively demonstrate its potential, and indicate further directions for optimal tACS clinical study design. Description A meta-analysis of 102 published studies demonstrates improvement in cognitive function with tACS in different populations. Editor’s summary Transcranial alternating current stimulation (tACS) is a technique for modulating electrical activity in the human brain. In a meta-analysis of 102 published studies that included 2893 individuals in healthy, aging, and neuropsychiatric populations treated with tACS, Grover et al. report improvements in various types of cognitive function, including working memory, long-term memory, attention, executive control, and fluid intelligence. This meta-analysis suggests that tACS has potential for improving cognition, but further studies are needed to confirm this finding. —Orla Smith",
+      "resumen": "Transcranial alternating current stimulation (tACS) has attracted interest as a technique for causal investigations into how rhythmic fluctuations in brain neural activity influence cognition and for promoting cognitive rehabilitation. We conducted a systematic review and meta-analysis of the effects of tACS on cognitive function across 102 published studies, which included 2893 individuals in healthy, aging, and neuropsychiatric populations. A total of 304 effects were extracted from these 102 studies. We found modest to moderate improvements in cognitive function with tACS treatment that were evident in several cognitive domains, including working memory, long-term memory, attention, executive control, and fluid intelligence. Improvements in cognitive function were generally stronger after completion of tACS (“offline” effects) than during tACS treatment (“online” effects). Improvements in cognitive function were greater in studies that used current flow models to optimize or confirm neuromodulation targets by stimulating electric fields generated in the brain by tACS protocols. In studies targeting multiple brain regions concurrently, cognitive function changed bidirectionally (improved or decreased) according to the relative phase, or alignment, of the alternating current in the two brain regions (in phase versus antiphase). We also noted improvements in cognitive function separately in older adults and in individuals with neuropsychiatric illnesses. Overall, our findings contribute to the debate surrounding the effectiveness of tACS for cognitive rehabilitation, quantitatively demonstrate its potential, and indicate further directions for optimal tACS clinical study design. Description A meta-analysis of 102 published studies demonstrates improvement in cognitive function with tACS in different populations. Editor’s summary Transcranial alternating current stimulation (tACS) is a technique for modulating electrical activity in the human brain. In a meta-analysis of 102 published studies that included 2893 individuals in healthy, aging, and neuropsychiatric populations treated with tACS, Grover et al. report improvements in various types of cognitive function, including working memory, long-term memory, attention, executive control, and fluid intelligence. This meta-analysis suggests that tACS has potential for improving cognition, but further studies are needed to confirm this finding. —Orla Smith",
+      "autores": [
+        "S. Grover",
+        "Renata Fayzullina",
+        "Breanna M. Bullard",
+        "Victoria Levina",
+        "R. Reinhart"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 75,
+      "numero_referencias": 40,
+      "venue": "Science Translational Medicine",
+      "journal": "Science Translational Medicine",
+      "doi": "10.1126/scitranslmed.abo2044",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10860714",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 4990
+    },
+    {
+      "id": "3be9c70975c3c3fffc5d006214c2c58d0da65981",
+      "titulo": "Promoting Positive Youth Development Through School-Based Social and Emotional Learning Interventions: A Meta-Analysis of Follow-Up Effects.",
+      "fecha_publicacion": "2017-07-01",
+      "url": "https://www.semanticscholar.org/paper/3be9c70975c3c3fffc5d006214c2c58d0da65981",
+      "contenido_texto": "Promoting Positive Youth Development Through School-Based Social and Emotional Learning Interventions: A Meta-Analysis of Follow-Up Effects.",
+      "resumen": "",
+      "autores": [
+        "Rebecca D. Taylor",
+        "E. Oberle",
+        "J. Durlak",
+        "R. Weissberg"
+      ],
+      "temas": [
+        "Medicine",
+        "Psychology"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 1656,
+      "numero_referencias": 75,
+      "venue": "Child Development",
+      "journal": "Child development",
+      "doi": "10.1111/cdev.12864",
+      "pdf_url": "",
+      "fuente_contenido": "title",
+      "longitud_contenido": 280
+    },
+    {
+      "id": "426bacdca48e74f528fa942808e136bb03e0d16d",
+      "titulo": "Understanding the mental health of doctoral researchers: a mixed methods systematic review with meta-analysis and meta-synthesis",
+      "fecha_publicacion": "2020-08-26",
+      "url": "https://www.semanticscholar.org/paper/426bacdca48e74f528fa942808e136bb03e0d16d",
+      "contenido_texto": "Background Data from studies with undergraduate and postgraduate taught students suggest that they are at an increased risk of having mental health problems, compared to the general population. By contrast, the literature on doctoral researchers (DRs) is far more disparate and unclear. There is a need to bring together current findings and identify what questions still need to be answered. Methods We conducted a mixed methods systematic review to summarise the research on doctoral researchers’ (DRs) mental health. Our search revealed 52 articles that were included in this review. Results The results of our meta-analysis found that DRs reported significantly higher stress levels compared with population norm data. Using meta-analyses and meta-synthesis techniques, we found the risk factors with the strongest evidence base were isolation and identifying as female. Social support, viewing the PhD as a process, a positive student-supervisor relationship and engaging in self-care were the most well-established protective factors. Conclusions We have identified a critical need for researchers to better coordinate data collection to aid future reviews and allow for clinically meaningful conclusions to be drawn. Systematic review registration PROSPERO registration CRD42018092867",
+      "resumen": "Background Data from studies with undergraduate and postgraduate taught students suggest that they are at an increased risk of having mental health problems, compared to the general population. By contrast, the literature on doctoral researchers (DRs) is far more disparate and unclear. There is a need to bring together current findings and identify what questions still need to be answered. Methods We conducted a mixed methods systematic review to summarise the research on doctoral researchers’ (DRs) mental health. Our search revealed 52 articles that were included in this review. Results The results of our meta-analysis found that DRs reported significantly higher stress levels compared with population norm data. Using meta-analyses and meta-synthesis techniques, we found the risk factors with the strongest evidence base were isolation and identifying as female. Social support, viewing the PhD as a process, a positive student-supervisor relationship and engaging in self-care were the most well-established protective factors. Conclusions We have identified a critical need for researchers to better coordinate data collection to aid future reviews and allow for clinically meaningful conclusions to be drawn. Systematic review registration PROSPERO registration CRD42018092867",
+      "autores": [
+        "Cassie M. Hazell",
+        "L. Chapman",
+        "S. Valeix",
+        "P. Roberts",
+        "J. Niven",
+        "C. Berry"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 92,
+      "numero_referencias": 120,
+      "venue": "Systematic Reviews",
+      "journal": "Systematic Reviews",
+      "doi": "10.1186/s13643-020-01443-1",
+      "pdf_url": "https://systematicreviewsjournal.biomedcentral.com/track/pdf/10.1186/s13643-020-01443-1",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 2710
+    },
+    {
+      "id": "8ec5134b86b858385cc4bb4744e1d95d32c536c6",
+      "titulo": "Is There a Cosmetic Advantage to Single-Incision Laparoscopic Surgical Techniques Over Standard Laparoscopic Surgery? A Systematic Review and Meta-analysis",
+      "fecha_publicacion": "2016-06-01",
+      "url": "https://www.semanticscholar.org/paper/8ec5134b86b858385cc4bb4744e1d95d32c536c6",
+      "contenido_texto": "Is There a Cosmetic Advantage to Single-Incision Laparoscopic Surgical Techniques Over Standard Laparoscopic Surgery? A Systematic Review and Meta-analysis",
+      "resumen": "",
+      "autores": [
+        "L. Evans",
+        "K. Manley"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 11,
+      "numero_referencias": 39,
+      "venue": "Surgical laparoscopy, endoscopy & percutaneous techniques",
+      "journal": "Surgical Laparoscopy, Endoscopy & Percutaneous Techniques",
+      "doi": "10.1097/SLE.0000000000000261",
+      "pdf_url": "",
+      "fuente_contenido": "title",
+      "longitud_contenido": 310
+    },
+    {
+      "id": "294113b7fa449ed8f4b8bb90c7515a26eca72b30",
+      "titulo": "Teachers’ emotion regulation and related environmental, personal, instructional, and well-being factors: A meta-analysis",
+      "fecha_publicacion": "2023-07-12",
+      "url": "https://www.semanticscholar.org/paper/294113b7fa449ed8f4b8bb90c7515a26eca72b30",
+      "contenido_texto": "Teachers experience and express various emotions of different qualities and intensities. They also adopt emotion regulation strategies to increase teaching effectiveness and maintain professionalism. Previous reviews of teachers’ emotion regulation have focused on their emotional labor (i.e., deep and surface acting)—a subdimension of emotion regulation. The present review aims to incorporate multiple perspectives and conceptualizations, hence affording a more comprehensive understanding of teachers’ emotion regulation by examining antecedent- and response-focused strategies. The present meta-analysis included 87 articles investigating the relationships between teachers’ emotion regulation and seven related environmental, personal, instructional, and well-being factors (i.e., work-role interaction expectations, school context, classroom context, personal characteristics, motivation, teaching effectiveness, and teacher well-being). Antecedent-focused strategies demonstrated more adaptive associations with the related factors than response-focused strategies. More specifically, teachers who receive school support, have engaged and disciplined students, and possess favorable personal characteristics (e.g., conscientiousness) tend to adopt antecedent-focused emotion regulation; these teachers also have greater well-being. In contrast, teachers who work at unsupportive schools or who have relatively unfavorable personal characteristics (e.g., neuroticism) tend to use response-focused strategies; these teachers also have poor teaching effectiveness and well-being. Additional moderating analyses found differences concerning the conceptualizations of emotion regulation and cultural backgrounds.",
+      "resumen": "Teachers experience and express various emotions of different qualities and intensities. They also adopt emotion regulation strategies to increase teaching effectiveness and maintain professionalism. Previous reviews of teachers’ emotion regulation have focused on their emotional labor (i.e., deep and surface acting)—a subdimension of emotion regulation. The present review aims to incorporate multiple perspectives and conceptualizations, hence affording a more comprehensive understanding of teachers’ emotion regulation by examining antecedent- and response-focused strategies. The present meta-analysis included 87 articles investigating the relationships between teachers’ emotion regulation and seven related environmental, personal, instructional, and well-being factors (i.e., work-role interaction expectations, school context, classroom context, personal characteristics, motivation, teaching effectiveness, and teacher well-being). Antecedent-focused strategies demonstrated more adaptive associations with the related factors than response-focused strategies. More specifically, teachers who receive school support, have engaged and disciplined students, and possess favorable personal characteristics (e.g., conscientiousness) tend to adopt antecedent-focused emotion regulation; these teachers also have greater well-being. In contrast, teachers who work at unsupportive schools or who have relatively unfavorable personal characteristics (e.g., neuroticism) tend to use response-focused strategies; these teachers also have poor teaching effectiveness and well-being. Additional moderating analyses found differences concerning the conceptualizations of emotion regulation and cultural backgrounds.",
+      "autores": [
+        "Hui Wang",
+        "I. Burić",
+        "Mei-Lin Chang",
+        "J. Gross"
+      ],
+      "temas": [],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 67,
+      "numero_referencias": 143,
+      "venue": "Social Psychology of Education",
+      "journal": "Social Psychology of Education",
+      "doi": "10.1007/s11218-023-09810-1",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11218-023-09810-1.pdf",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 3550
+    },
+    {
+      "id": "93e504976ad4bd013505fa0b92c9c7a5f7c7a922",
+      "titulo": "Effects of Self-Compassion Interventions on Reducing Depressive Symptoms, Anxiety, and Stress: A Meta-Analysis",
+      "fecha_publicacion": "2023-06-05",
+      "url": "https://www.semanticscholar.org/paper/93e504976ad4bd013505fa0b92c9c7a5f7c7a922",
+      "contenido_texto": "A growing body of evidence shows self-compassion can play a key role in alleviating depressive symptoms, anxiety, and stress in various populations. Interventions fostering self-compassion have recently received increased attention. This meta-analysis aimed to identify studies that measured effects of self-compassion focused interventions on reducing depressive symptoms, anxiety, and stress. A comprehensive search was conducted within four databases to identify relevant randomized controlled trials (RCTs). The quality of the included RCTs was assessed using the Cochrane Collaboration risk-of-bias tool. Either a random-effects model or fixed-effects model was used. Subgroup analyses were conducted according to types of control groups, intervention delivery modes, and the involvement of directly targeted populations with psychological distress symptoms. Fifty-six RCTs met the eligibility criteria. Meta-analyses showed self-compassion focused interventions had small to medium effects on reducing depressive symptoms, anxiety, and stress at the immediate posttest and small effects on reducing depressive symptoms and stress at follow-up compared to control conditions. The overall risk of bias across included RCTs was high. Fewer studies were conducted to compare effects of self-compassion interventions to active control conditions. Also, fewer studies involved online self-compassion interventions than in-person interventions and directly targeted people with distress symptoms. Further high-quality studies are needed to verify effects of self-compassion interventions on depressive symptoms, anxiety, and stress. As more studies are implemented, future meta-analyses of self-compassion interventions may consider conducting subgroup analyses according to intervention doses, specific self-compassion intervention techniques involved, and specific comparison or control groups. This study is not preregistered.",
+      "resumen": "A growing body of evidence shows self-compassion can play a key role in alleviating depressive symptoms, anxiety, and stress in various populations. Interventions fostering self-compassion have recently received increased attention. This meta-analysis aimed to identify studies that measured effects of self-compassion focused interventions on reducing depressive symptoms, anxiety, and stress. A comprehensive search was conducted within four databases to identify relevant randomized controlled trials (RCTs). The quality of the included RCTs was assessed using the Cochrane Collaboration risk-of-bias tool. Either a random-effects model or fixed-effects model was used. Subgroup analyses were conducted according to types of control groups, intervention delivery modes, and the involvement of directly targeted populations with psychological distress symptoms. Fifty-six RCTs met the eligibility criteria. Meta-analyses showed self-compassion focused interventions had small to medium effects on reducing depressive symptoms, anxiety, and stress at the immediate posttest and small effects on reducing depressive symptoms and stress at follow-up compared to control conditions. The overall risk of bias across included RCTs was high. Fewer studies were conducted to compare effects of self-compassion interventions to active control conditions. Also, fewer studies involved online self-compassion interventions than in-person interventions and directly targeted people with distress symptoms. Further high-quality studies are needed to verify effects of self-compassion interventions on depressive symptoms, anxiety, and stress. As more studies are implemented, future meta-analyses of self-compassion interventions may consider conducting subgroup analyses according to intervention doses, specific self-compassion intervention techniques involved, and specific comparison or control groups. This study is not preregistered.",
+      "autores": [
+        "A. Han",
+        "Tae Hui Kim"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 61,
+      "numero_referencias": 87,
+      "venue": "Mindfulness",
+      "journal": "Mindfulness",
+      "doi": "10.1007/s12671-023-02148-x",
+      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s12671-023-02148-x.pdf",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 3966
+    },
+    {
+      "id": "9dc25f1d95050e0fbf0776d69f4a43306252139b",
+      "titulo": "The efficacy of bone reconstructive therapies in the management of peri-implantitis. A systematic review and meta-analysis.",
+      "fecha_publicacion": "2023-01-12",
+      "url": "https://www.semanticscholar.org/paper/9dc25f1d95050e0fbf0776d69f4a43306252139b",
+      "contenido_texto": "AIM\nTo evaluate the efficacy of bone reconstructive procedures for the reduction of probing pocket depth (PPD), bleeding on probing (BOP) and suppuration (SOP) in peri-implantitis-related bone defects at ≥ 12-month follow-up.\n\n\nMATERIALS AND METHODS\nThree databases were searched for RCTs and CCTs that compared bone reconstructive therapies to access flap surgery (Focused Question - FQ 1) and RCTs, CCTs and prospective case series that assessed the efficacy of reconstructive therapies (FQ 2). Meta-analysis was performed for FQ1 when ≥3 studies were identified, while for FQ2 a network was drawn based on RCTs with common treatment arms.\n\n\nRESULTS\nSeven RCTs were identified for FQ1, while 5 RCTs and 6 prospective case series for FQ2. There was no significant difference in PPD change between access flap surgery and reconstructive surgery (-0.387; p=0.325) at 12 months. Furthermore, no clear differences in terms of PPD and BOP changes resulted from the different reconstructive therapies included in the network. Only a small percentage of treated cases with any modality achieved peri-implantitis resolution, as defined by different composite outcomes.\n\n\nCONCLUSIONS\nReconstructive surgery does not offer significant improvements in peri-implant clinical parameters as compared to access flap surgery at 12-months. It was not possible to establish a hierarchy of efficacy amongst the different biomaterials employed for reconstructive surgery. This article is protected by copyright. All rights reserved.",
+      "resumen": "AIM\nTo evaluate the efficacy of bone reconstructive procedures for the reduction of probing pocket depth (PPD), bleeding on probing (BOP) and suppuration (SOP) in peri-implantitis-related bone defects at ≥ 12-month follow-up.\n\n\nMATERIALS AND METHODS\nThree databases were searched for RCTs and CCTs that compared bone reconstructive therapies to access flap surgery (Focused Question - FQ 1) and RCTs, CCTs and prospective case series that assessed the efficacy of reconstructive therapies (FQ 2). Meta-analysis was performed for FQ1 when ≥3 studies were identified, while for FQ2 a network was drawn based on RCTs with common treatment arms.\n\n\nRESULTS\nSeven RCTs were identified for FQ1, while 5 RCTs and 6 prospective case series for FQ2. There was no significant difference in PPD change between access flap surgery and reconstructive surgery (-0.387; p=0.325) at 12 months. Furthermore, no clear differences in terms of PPD and BOP changes resulted from the different reconstructive therapies included in the network. Only a small percentage of treated cases with any modality achieved peri-implantitis resolution, as defined by different composite outcomes.\n\n\nCONCLUSIONS\nReconstructive surgery does not offer significant improvements in peri-implant clinical parameters as compared to access flap surgery at 12-months. It was not possible to establish a hierarchy of efficacy amongst the different biomaterials employed for reconstructive surgery. This article is protected by copyright. All rights reserved.",
+      "autores": [
+        "N. Donos",
+        "E. Calciolari",
+        "M. Ghuman",
+        "M. Baccini",
+        "V. Sousa",
+        "L. Nibali"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 37,
+      "numero_referencias": 0,
+      "venue": "Journal of Clinical Periodontology",
+      "journal": "Journal of clinical periodontology",
+      "doi": "10.1111/jcpe.13775",
+      "pdf_url": "",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 3149
+    },
+    {
+      "id": "6249d0d5e49c58ab3a6c6b4c1300d80bb9f5614b",
+      "titulo": "A meta-analysis of peer-assisted learning on examination performance in clinical knowledge and skills education",
+      "fecha_publicacion": "2022-03-05",
+      "url": "https://www.semanticscholar.org/paper/6249d0d5e49c58ab3a6c6b4c1300d80bb9f5614b",
+      "contenido_texto": "Background Peer-assisted learning is a method of active learning that is gaining traction throughout higher education. In the medical curriculum, peer-assisted learning has been the subject of independent studies collecting various types of data. However, an overall analysis of those studies providing objective measurements of the influence of peer-assisted learning could be particularly useful for teachers and students alike in a knowledge-heavy curriculum such as medicine. In this study we set out to analyse the efficacy of peer-assisted learning on medical students’ learning of clinical knowledge and skills that is assessed through some objective examination, and thereby define whether such approaches have a reproducible benefit for inclusion in the medical curriculum. Methods Databases including Pubmed, Embase and Science Direct were searched for relevant studies containing randomized controlled trials (RCTs) of peer-assisted learning published before July 29th ,2020. A meta-analysis was performed by using RevMan 5.3 software. Results Thirteen studies involving 2,003 medical students were analyzed for clinical knowledge and skills gains that included some objective measurement of learning. The results of this meta-analysis indicated that considering all these studies together, peer-assisted learning leads to improvements in clinical knowledge and skills learning for medical students compared with traditional teacher-led passive learning. One study was found likely to be a source of significant heterogeneity, and when this was removed from the meta-analysis, the pooled effect was no longer statistically significant. Conclusions Peer-assisted learning can be an effective method of learning applied to medical student education. Active learning through peer-assisted learning should be seen as complementary to teacher-led approaches. Two of the individual studies on peer-assisted learning show a statistically significant benefit on examination performance compared to the other studies considered, that either show negligible benefits or at worst no detriment in learning. This highlights the need for more high-quality and focused randomized control trials to identify those critical parameters that lead to improved student learning using such approaches.",
+      "resumen": "Background Peer-assisted learning is a method of active learning that is gaining traction throughout higher education. In the medical curriculum, peer-assisted learning has been the subject of independent studies collecting various types of data. However, an overall analysis of those studies providing objective measurements of the influence of peer-assisted learning could be particularly useful for teachers and students alike in a knowledge-heavy curriculum such as medicine. In this study we set out to analyse the efficacy of peer-assisted learning on medical students’ learning of clinical knowledge and skills that is assessed through some objective examination, and thereby define whether such approaches have a reproducible benefit for inclusion in the medical curriculum. Methods Databases including Pubmed, Embase and Science Direct were searched for relevant studies containing randomized controlled trials (RCTs) of peer-assisted learning published before July 29th ,2020. A meta-analysis was performed by using RevMan 5.3 software. Results Thirteen studies involving 2,003 medical students were analyzed for clinical knowledge and skills gains that included some objective measurement of learning. The results of this meta-analysis indicated that considering all these studies together, peer-assisted learning leads to improvements in clinical knowledge and skills learning for medical students compared with traditional teacher-led passive learning. One study was found likely to be a source of significant heterogeneity, and when this was removed from the meta-analysis, the pooled effect was no longer statistically significant. Conclusions Peer-assisted learning can be an effective method of learning applied to medical student education. Active learning through peer-assisted learning should be seen as complementary to teacher-led approaches. Two of the individual studies on peer-assisted learning show a statistically significant benefit on examination performance compared to the other studies considered, that either show negligible benefits or at worst no detriment in learning. This highlights the need for more high-quality and focused randomized control trials to identify those critical parameters that lead to improved student learning using such approaches.",
+      "autores": [
+        "Yanru Zhang",
+        "M. Maconochie"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 50,
+      "numero_referencias": 54,
+      "venue": "BMC Medical Education",
+      "journal": "BMC Medical Education",
+      "doi": "10.1186/s12909-022-03183-3",
+      "pdf_url": "https://bmcmededuc.biomedcentral.com/track/pdf/10.1186/s12909-022-03183-3",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 4691
+    },
+    {
+      "id": "96fba5ff0803cc3048b1d4de2691e645e0d5e94e",
+      "titulo": "Impact of “Assessment and Accreditation” Process on Quality of Higher and Medical Education in India: A Systematic Review and Meta-analysis",
+      "fecha_publicacion": "2025-01-01",
+      "url": "https://www.semanticscholar.org/paper/96fba5ff0803cc3048b1d4de2691e645e0d5e94e",
+      "contenido_texto": "\n \n India’s higher education system is evolving to meet global standards, driven by initiatives like the National Education Policy 2020. Assessment and accreditation play a pivotal role in ensuring the quality and credibility of educational institutions. In India’s vast, diverse landscape, accreditation is a mechanism that enhances institutional performance, boosts accountability, and encourages continuous improvement. Despite this, the true effect of these processes on educational quality has not been thoroughly explored. This systematic review and meta-analysis aims to assess the influence of assessment and accreditation on institutional quality in India’s higher education system.\n \n \n \n Following Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines, a systematic review and meta-analysis were conducted using databases such as Embase, Scopus, PubMed, and Google Scholar. The search focused on studies from 2000 to 2023 that evaluated the impact of accreditation on institutional quality in India. Inclusion criteria were peer-reviewed articles and reports with empirical data on the subject. The selected studies were quantitatively synthesized, and statistical meta-analytical techniques were used to calculate overall effect sizes for various quality indicators such as faculty development, infrastructure, curriculum innovation, and research productivity.\n \n \n \n From 25 studies, the meta-analysis revealed an overall effect size of 0.52 for the positive impact of accreditation on institutional quality. Significant improvements were noted in infrastructure (effect size: 0.61), faculty quality (0.47), curriculum design (0.49), student outcomes (0.54), and research productivity (0.45). Public, urban, and technical institutions experienced greater improvements compared to private and rural institutions.\n \n \n \n Accreditation significantly improves the quality of higher and Medical education in India, positively impacting key areas such as infrastructure, faculty quality, and student outcomes. However, disparities exist, particularly between urban and rural institutions, and between public and private institutions.\n",
+      "resumen": "\n \n India’s higher education system is evolving to meet global standards, driven by initiatives like the National Education Policy 2020. Assessment and accreditation play a pivotal role in ensuring the quality and credibility of educational institutions. In India’s vast, diverse landscape, accreditation is a mechanism that enhances institutional performance, boosts accountability, and encourages continuous improvement. Despite this, the true effect of these processes on educational quality has not been thoroughly explored. This systematic review and meta-analysis aims to assess the influence of assessment and accreditation on institutional quality in India’s higher education system.\n \n \n \n Following Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines, a systematic review and meta-analysis were conducted using databases such as Embase, Scopus, PubMed, and Google Scholar. The search focused on studies from 2000 to 2023 that evaluated the impact of accreditation on institutional quality in India. Inclusion criteria were peer-reviewed articles and reports with empirical data on the subject. The selected studies were quantitatively synthesized, and statistical meta-analytical techniques were used to calculate overall effect sizes for various quality indicators such as faculty development, infrastructure, curriculum innovation, and research productivity.\n \n \n \n From 25 studies, the meta-analysis revealed an overall effect size of 0.52 for the positive impact of accreditation on institutional quality. Significant improvements were noted in infrastructure (effect size: 0.61), faculty quality (0.47), curriculum design (0.49), student outcomes (0.54), and research productivity (0.45). Public, urban, and technical institutions experienced greater improvements compared to private and rural institutions.\n \n \n \n Accreditation significantly improves the quality of higher and Medical education in India, positively impacting key areas such as infrastructure, faculty quality, and student outcomes. However, disparities exist, particularly between urban and rural institutions, and between public and private institutions.\n",
+      "autores": [
+        "Venkata Venu Gopala Raju Srijampana",
+        "Bodhi Sri Vidya Vennam",
+        "Phanindra Dulipala",
+        "Rajesh Potti"
+      ],
+      "temas": [],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 1,
+      "numero_referencias": 15,
+      "venue": "Archives of Medicine and Health Sciences",
+      "journal": "Archives of Medicine and Health Sciences",
+      "doi": "10.4103/amhs.amhs_342_24",
+      "pdf_url": "",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 4469
+    },
+    {
+      "id": "a49b6cac3930721ed3fb24333fcab3a06e5017ac",
+      "titulo": "Examination of nutritional knowledge levels of physical education and sports stakeholders in gender variable: A systematic review and meta-analysis",
+      "fecha_publicacion": "2021-10-30",
+      "url": "https://www.semanticscholar.org/paper/a49b6cac3930721ed3fb24333fcab3a06e5017ac",
+      "contenido_texto": "Background and Study Aim. Nutrition knowledge is related to dietary behavior in athletes. Therefore, it may also have an impact on performance. Athletes with better nutrition knowledge have more healthy dietary habits. This meta-analysis study focused on the impact of gender on the nutrition knowledge levels of physical education and sports stakeholders. \nMaterial and Methods. This study adopted a meta-analysis research design, which is used to analyze, synthesize, and interpret quantitative findings from an array of studies through advanced statistical techniques. A meta-analysis involves combining the findings of studies carried out in different places and at different times on the same topic and obtaining a quantitatively accurate result based on a large sample. This study employed the Comprehensive Meta-Analysis (CMA, v. 2.0) to determine effect sizes and the variance of each study and to compare groups. Cohen’s kappa intercoder reliability and outlier tests were performed using the Statistical Package for Social Sciences (SPSS). \nResults. We focused on 31 studies with a total sample size of 4575. We calculated the effect size of each study. We found a statistically significant effect size in favor of female stakeholders (d = 0.15; 95% CI -0.22 -0.09) in the fixed effects model, which was a weak result according to Cohen’s classification. We determined a statistically significant effect size in favor of female stakeholders (d = 0.15; 95% CI -0.29-0.01) in the random-effects model. These results suggest a slight difference in nutrition knowledge levels between male and female physical education and sports stakeholders. This result can pave the way for further research. \nConclusions. It is understood from the physical education and sports stakeholders that there is a weak difference in the nutritional knowledge levels of women compared to men. It is thought that people who study on sports nutrition and nutrition programs will benefit from the present finding. In addition, it is estimated that the researches to be carried out on the relevant subject will take the current study as a reference.",
+      "resumen": "Background and Study Aim. Nutrition knowledge is related to dietary behavior in athletes. Therefore, it may also have an impact on performance. Athletes with better nutrition knowledge have more healthy dietary habits. This meta-analysis study focused on the impact of gender on the nutrition knowledge levels of physical education and sports stakeholders. \nMaterial and Methods. This study adopted a meta-analysis research design, which is used to analyze, synthesize, and interpret quantitative findings from an array of studies through advanced statistical techniques. A meta-analysis involves combining the findings of studies carried out in different places and at different times on the same topic and obtaining a quantitatively accurate result based on a large sample. This study employed the Comprehensive Meta-Analysis (CMA, v. 2.0) to determine effect sizes and the variance of each study and to compare groups. Cohen’s kappa intercoder reliability and outlier tests were performed using the Statistical Package for Social Sciences (SPSS). \nResults. We focused on 31 studies with a total sample size of 4575. We calculated the effect size of each study. We found a statistically significant effect size in favor of female stakeholders (d = 0.15; 95% CI -0.22 -0.09) in the fixed effects model, which was a weak result according to Cohen’s classification. We determined a statistically significant effect size in favor of female stakeholders (d = 0.15; 95% CI -0.29-0.01) in the random-effects model. These results suggest a slight difference in nutrition knowledge levels between male and female physical education and sports stakeholders. This result can pave the way for further research. \nConclusions. It is understood from the physical education and sports stakeholders that there is a weak difference in the nutritional knowledge levels of women compared to men. It is thought that people who study on sports nutrition and nutrition programs will benefit from the present finding. In addition, it is estimated that the researches to be carried out on the relevant subject will take the current study as a reference.",
+      "autores": [
+        "Şakir Tüfekçi",
+        "H. Böke",
+        "O. Altungül"
+      ],
+      "temas": [],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 0,
+      "numero_referencias": 62,
+      "venue": "Physical Education of Students",
+      "journal": "Physical education of students",
+      "doi": "10.15561/20755279.2021.0506",
+      "pdf_url": "https://doi.org/10.15561/20755279.2021.0506",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 4407
+    },
+    {
+      "id": "182b8494001a455528d9a38419865ea1e886fb2f",
+      "titulo": "Association of Physical Education With Improvement of Health-Related Physical Fitness Outcomes and Fundamental Motor Skills Among Youths: A Systematic Review and Meta-analysis.",
+      "fecha_publicacion": "2020-04-06",
+      "url": "https://www.semanticscholar.org/paper/182b8494001a455528d9a38419865ea1e886fb2f",
+      "contenido_texto": "Importance\nWhether quality- or quantity-based physical education (PE) interventions are associated with improvement of health-related physical fitness outcomes and fundamental motor skills (FMSs) in children and adolescents is unknown.\n\n\nObjective\nTo examine the association of interventions aimed at optimizing PE in terms of quality (teaching strategies or fitness infusion) or quantity (lessons per week) with health-related physical fitness and FMSs in children and adolescents.\n\n\nData Sources\nFor this systematic review and meta-analysis, studies were identified through a systematic search of Ovid MEDLINE, Embase, Cochrane Controlled Trials Registry, and SPORTDiscus databases (from inception to October 10, 2019) with the keywords physical education OR PE OR P.E. AND fitness AND motor ability OR skills. Manual examination of references in selected articles was also performed.\n\n\nStudy Selection\nStudies that assessed the association of quality- or quantity-based PE interventions with improvement in physical fitness and/or FMSs in youths (aged 3-18 years) were included.\n\n\nData Extraction and Synthesis\nData were processed according to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guideline. Random-effects models were used to estimate the pooled effect size (Hedges g).\n\n\nMain Outcomes and Measures\nHealth-related physical fitness outcomes and FMSs.\n\n\nResults\nFifty-six trials composed of 48 185 youths (48% girls) were included in the meta-analysis. Quality-based PE interventions were associated with small increases in health-related physical fitness (cardiorespiratory fitness [Hedges g = 0.24; 95% CI, 0.16-0.32] and muscular strength [Hedges g = 0.19; 95% CI, 0.09-0.29]) and FMSs (Hedges g = 0.38; 95% CI, 0.27-0.49). Subgroup analyses found stronger associations for quality-based PE interventions on body mass index (Hedges g = -0.18; 95% CI, -0.26 to -0.09), body fat (Hedges g = -0.28; 95% CI, -0.37 to -0.18), cardiorespiratory fitness (Hedges g = 0.31; 95% CI, 0.23-0.39), and muscular strength (Hedges g = 0.29; 95% CI, 0.18-0.39). Quantity-based PE interventions were associated with small increases in only cardiorespiratory fitness (Hedges g = 0.42; 95% CI, 0.30-0.55), muscular strength (Hedges g = 0.20; 95% CI, 0.08-0.31), and speed agility (Hedges g = 0.29; 95% CI, 0.07-0.51).\n\n\nConclusions and Relevance\nThe findings suggest that quality-based PE interventions are associated with small increases in both student health-related physical fitness components and FMSs regardless of frequency or duration of PE lessons. Because PE aims to improve more than health, high levels of active learning time may need to be balanced with opportunities for instruction, feedback, and reflection.",
+      "resumen": "Importance\nWhether quality- or quantity-based physical education (PE) interventions are associated with improvement of health-related physical fitness outcomes and fundamental motor skills (FMSs) in children and adolescents is unknown.\n\n\nObjective\nTo examine the association of interventions aimed at optimizing PE in terms of quality (teaching strategies or fitness infusion) or quantity (lessons per week) with health-related physical fitness and FMSs in children and adolescents.\n\n\nData Sources\nFor this systematic review and meta-analysis, studies were identified through a systematic search of Ovid MEDLINE, Embase, Cochrane Controlled Trials Registry, and SPORTDiscus databases (from inception to October 10, 2019) with the keywords physical education OR PE OR P.E. AND fitness AND motor ability OR skills. Manual examination of references in selected articles was also performed.\n\n\nStudy Selection\nStudies that assessed the association of quality- or quantity-based PE interventions with improvement in physical fitness and/or FMSs in youths (aged 3-18 years) were included.\n\n\nData Extraction and Synthesis\nData were processed according to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guideline. Random-effects models were used to estimate the pooled effect size (Hedges g).\n\n\nMain Outcomes and Measures\nHealth-related physical fitness outcomes and FMSs.\n\n\nResults\nFifty-six trials composed of 48 185 youths (48% girls) were included in the meta-analysis. Quality-based PE interventions were associated with small increases in health-related physical fitness (cardiorespiratory fitness [Hedges g = 0.24; 95% CI, 0.16-0.32] and muscular strength [Hedges g = 0.19; 95% CI, 0.09-0.29]) and FMSs (Hedges g = 0.38; 95% CI, 0.27-0.49). Subgroup analyses found stronger associations for quality-based PE interventions on body mass index (Hedges g = -0.18; 95% CI, -0.26 to -0.09), body fat (Hedges g = -0.28; 95% CI, -0.37 to -0.18), cardiorespiratory fitness (Hedges g = 0.31; 95% CI, 0.23-0.39), and muscular strength (Hedges g = 0.29; 95% CI, 0.18-0.39). Quantity-based PE interventions were associated with small increases in only cardiorespiratory fitness (Hedges g = 0.42; 95% CI, 0.30-0.55), muscular strength (Hedges g = 0.20; 95% CI, 0.08-0.31), and speed agility (Hedges g = 0.29; 95% CI, 0.07-0.51).\n\n\nConclusions and Relevance\nThe findings suggest that quality-based PE interventions are associated with small increases in both student health-related physical fitness components and FMSs regardless of frequency or duration of PE lessons. Because PE aims to improve more than health, high levels of active learning time may need to be balanced with opportunities for instruction, feedback, and reflection.",
+      "autores": [
+        "A. García-Hermoso",
+        "A. Alonso-Martínez",
+        "R. Ramírez‐Vélez",
+        "M. A. Pérez-Sousa",
+        "Rodrigo Ramirez-Campillo",
+        "M. Izquierdo"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 134,
+      "numero_referencias": 80,
+      "venue": "JAMA pediatrics",
+      "journal": "JAMA pediatrics",
+      "doi": "10.1001/jamapediatrics.2020.0223",
+      "pdf_url": "https://jamanetwork.com/journals/jamapediatrics/articlepdf/2763829/jamapediatrics_garcahermoso_2020_oi_200010.pdf",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 5680
+    },
+    {
+      "id": "102245ee23550f998b87bf82344e481e50bfe6f6",
+      "titulo": "The prevalence of child maltreatment among Chinese primary and middle school students: a systematic review and meta-analysis",
+      "fecha_publicacion": "2020-07-06",
+      "url": "https://www.semanticscholar.org/paper/102245ee23550f998b87bf82344e481e50bfe6f6",
+      "contenido_texto": "The prevalence of child maltreatment among Chinese primary and middle school students: a systematic review and meta-analysis",
+      "resumen": "",
+      "autores": [
+        "Lu Wang",
+        "Huan Cheng",
+        "Yanhua Qu",
+        "Yu Zhang",
+        "Q. Cui",
+        "H. Zou"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 79,
+      "numero_referencias": 69,
+      "venue": "Social Psychiatry and Psychiatric Epidemiology",
+      "journal": "Social Psychiatry and Psychiatric Epidemiology",
+      "doi": "10.1007/s00127-020-01916-7",
+      "pdf_url": "",
+      "fuente_contenido": "title",
+      "longitud_contenido": 248
+    },
+    {
+      "id": "1cbc575b919f48c75d9fd0168178b2c59af060d1",
+      "titulo": "A meta-analysis of the efficacy of self-regulated learning interventions on academic achievement in online and blended environments in K-12 and higher education",
+      "fecha_publicacion": "2022-12-16",
+      "url": "https://www.semanticscholar.org/paper/1cbc575b919f48c75d9fd0168178b2c59af060d1",
+      "contenido_texto": "ABSTRACT Numerous empirical studies, including meta-analyses, have confirmed the impact of self-regulated learning (SRL) on learners’ academic achievement in traditional or face-to-face learning environments. However, prior meta-analyses rarely examined the efficacy of SRL interventions on academic achievement in online or blended education across elementary education, secondary education, higher education, and adult education. Therefore, this meta-analysis addresses this research gap by focusing on the effect of SRL interventions on students’ academic test performance in online and blended learning environments in elementary, secondary, and higher education settings as well as informal settings. The present meta-analysis compares SRL phase, SRL scaffolds, and SRL strategies between treatment and control groups. We also investigated possible differential effectiveness due to substantive features of the included studies, such as different educational levels of learners (e.g. elementary, secondary, and higher education), academic subjects (STEM vs. non-STEM), and learning contexts (e.g. online learning, blended learning, web-based learning, mobile learning). Consistent with previously published meta-analyses, the present meta-analysis confirmed a positive and moderate effect of SRL intervention (ES = 0.69) on learners’ academic achievement in online and blended environments for learners in elementary, secondary, and higher education as well as informal adult education settings.",
+      "resumen": "ABSTRACT Numerous empirical studies, including meta-analyses, have confirmed the impact of self-regulated learning (SRL) on learners’ academic achievement in traditional or face-to-face learning environments. However, prior meta-analyses rarely examined the efficacy of SRL interventions on academic achievement in online or blended education across elementary education, secondary education, higher education, and adult education. Therefore, this meta-analysis addresses this research gap by focusing on the effect of SRL interventions on students’ academic test performance in online and blended learning environments in elementary, secondary, and higher education settings as well as informal settings. The present meta-analysis compares SRL phase, SRL scaffolds, and SRL strategies between treatment and control groups. We also investigated possible differential effectiveness due to substantive features of the included studies, such as different educational levels of learners (e.g. elementary, secondary, and higher education), academic subjects (STEM vs. non-STEM), and learning contexts (e.g. online learning, blended learning, web-based learning, mobile learning). Consistent with previously published meta-analyses, the present meta-analysis confirmed a positive and moderate effect of SRL intervention (ES = 0.69) on learners’ academic achievement in online and blended environments for learners in elementary, secondary, and higher education as well as informal adult education settings.",
+      "autores": [
+        "Zhihong Xu",
+        "Yingying Zhao",
+        "Bingsheng Zhang",
+        "Jeffrey Liew",
+        "A. Kogut"
+      ],
+      "temas": [
+        "Computer Science"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 37,
+      "numero_referencias": 110,
+      "venue": "Behavior and Information Technology",
+      "journal": "Behaviour & Information Technology",
+      "doi": "10.1080/0144929X.2022.2151935",
+      "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/0144929X.2022.2151935?needAccess=true&role=button",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 3160
+    },
+    {
+      "id": "7d12e03d96b5f6c150683d7c530912aa66b497a5",
+      "titulo": "Neuromodulation techniques for acute and preventive migraine treatment: a systematic review and meta-analysis of randomized controlled trials",
+      "fecha_publicacion": "2020-12-01",
+      "url": "https://www.semanticscholar.org/paper/7d12e03d96b5f6c150683d7c530912aa66b497a5",
+      "contenido_texto": "Background Several neuromodulation methods exists for migraine treatment. The aim of the present study was to perform a systematic review and meta-analysis of randomized controlled trials (RCTs) focusing on migraine treatment using neurostimulation methods. Methods We searched Medline and Embase up to July 1, 2020 for RCTs reporting acute or preventive treatment of migraine with either non-invasive or invasive neurostimulation methods. Two researchers independently assessed the eligibility of the retrieved studies and extracted data. Outcomes for the quantitative synthesis were 2 h pain free for acute treatment and headache days per month for preventive treatment. We performed subgroup analyses by treatment (stimulation method and site of application). Estimates were pooled using random-effects meta-analysis. Results Thirty-eight articles were included in the qualitative analysis (7 acute, 31 preventive) and 34 in the quantitative evaluation (6 acute, 28 preventive). Remote electrical neuromodulation (REN) was effective for acute treatment. Data were insufficient to draw conclusions for any other techniques (single studies). Invasive occipital nerve stimulation (ONS) was effective for migraine prevention, with a large effect size but considerable heterogeneity, whereas supra-orbital transcutaneous electrical nerve stimulation (TENS), percutaneous electrical nerve stimulation (PENS), and high-frequency repetitive transcranial magnetic stimulation (rTMS) over the primary motor cortex (M1) were effective, with small to medium effect sizes. Vagus-nerve stimulation, left prefrontal cortex rTMS, and cathodal transcranial direct current stimulation (tDCS) over the M1 had no significant effect and heterogeneity was high. Conclusion Several neuromodulation methods are of potential interest for migraine management, but the quality of the evidence is very poor. Future large and well-conducted studies are needed and could improve on the present results.",
+      "resumen": "Background Several neuromodulation methods exists for migraine treatment. The aim of the present study was to perform a systematic review and meta-analysis of randomized controlled trials (RCTs) focusing on migraine treatment using neurostimulation methods. Methods We searched Medline and Embase up to July 1, 2020 for RCTs reporting acute or preventive treatment of migraine with either non-invasive or invasive neurostimulation methods. Two researchers independently assessed the eligibility of the retrieved studies and extracted data. Outcomes for the quantitative synthesis were 2 h pain free for acute treatment and headache days per month for preventive treatment. We performed subgroup analyses by treatment (stimulation method and site of application). Estimates were pooled using random-effects meta-analysis. Results Thirty-eight articles were included in the qualitative analysis (7 acute, 31 preventive) and 34 in the quantitative evaluation (6 acute, 28 preventive). Remote electrical neuromodulation (REN) was effective for acute treatment. Data were insufficient to draw conclusions for any other techniques (single studies). Invasive occipital nerve stimulation (ONS) was effective for migraine prevention, with a large effect size but considerable heterogeneity, whereas supra-orbital transcutaneous electrical nerve stimulation (TENS), percutaneous electrical nerve stimulation (PENS), and high-frequency repetitive transcranial magnetic stimulation (rTMS) over the primary motor cortex (M1) were effective, with small to medium effect sizes. Vagus-nerve stimulation, left prefrontal cortex rTMS, and cathodal transcranial direct current stimulation (tDCS) over the M1 had no significant effect and heterogeneity was high. Conclusion Several neuromodulation methods are of potential interest for migraine management, but the quality of the evidence is very poor. Future large and well-conducted studies are needed and could improve on the present results.",
+      "autores": [
+        "X. Moisset",
+        "B. Pereira",
+        "D. Ciampi de Andrade",
+        "D. Fontaine",
+        "M. Lanteri-Minet",
+        "J. Mawet"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 102,
+      "numero_referencias": 90,
+      "venue": "The Journal of Headache and Pain",
+      "journal": "The Journal of Headache and Pain",
+      "doi": "10.1186/s10194-020-01204-4",
+      "pdf_url": "https://thejournalofheadacheandpain.biomedcentral.com/track/pdf/10.1186/s10194-020-01204-4",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 4091
+    },
+    {
+      "id": "5798865877828f54c8bb31a1b434c325f27a28b8",
+      "titulo": "Online Versus Offline Peer Feedback in Higher Education: A Meta-Analysis",
+      "fecha_publicacion": "2022-07-15",
+      "url": "https://www.semanticscholar.org/paper/5798865877828f54c8bb31a1b434c325f27a28b8",
+      "contenido_texto": "In recent years, the technical possibilities of educational technologies regarding online peer feedback have developed rapidly. However, the impact of online peer feedback activities compared to traditional offline variants has not specifically been meta-analyzed. Therefore, the aim of the current meta-analysis is to do an in-depth comparison between online versus offline peer feedback approaches. An earlier and broader meta-analysis focusing on technology-facilitated peer feedback in general, was used as a starting point. We synthesized 12 comparisons between online and offline peer feedback in higher education, from 10 different studies. Moreover, we reviewed student perceptions of online peer feedback when these were included in the studies. The results show that online peer feedback is more effective than offline peer feedback, with an effect size of 0.33. Moreover, online peer feedback is more effective when the outcome measure is competence rather than self-efficacy for skills. In addition, students are mostly positive towards online peer feedback but also list several downsides. Finally, implications for online peer feedback in teaching practice are discussed and leads are identified for further research on this topic.",
+      "resumen": "In recent years, the technical possibilities of educational technologies regarding online peer feedback have developed rapidly. However, the impact of online peer feedback activities compared to traditional offline variants has not specifically been meta-analyzed. Therefore, the aim of the current meta-analysis is to do an in-depth comparison between online versus offline peer feedback approaches. An earlier and broader meta-analysis focusing on technology-facilitated peer feedback in general, was used as a starting point. We synthesized 12 comparisons between online and offline peer feedback in higher education, from 10 different studies. Moreover, we reviewed student perceptions of online peer feedback when these were included in the studies. The results show that online peer feedback is more effective than offline peer feedback, with an effect size of 0.33. Moreover, online peer feedback is more effective when the outcome measure is competence rather than self-efficacy for skills. In addition, students are mostly positive towards online peer feedback but also list several downsides. Finally, implications for online peer feedback in teaching practice are discussed and leads are identified for further research on this topic.",
+      "autores": [
+        "M. V. Jongsma",
+        "D. Scholten",
+        "J. V. van Muijlwijk-Koezen",
+        "M. Meeter"
+      ],
+      "temas": [],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 33,
+      "numero_referencias": 60,
+      "venue": "Journal of educational computing research",
+      "journal": "Journal of Educational Computing Research",
+      "doi": "10.1177/07356331221114181",
+      "pdf_url": "https://doi.org/10.1177/07356331221114181",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 2562
+    },
+    {
+      "id": "31dad3c5665fe5b33d9e5b8f8923050f1d98b631",
+      "titulo": "Socioeconomic Status and Academic Outcomes in Developing Countries: A Meta-Analysis",
+      "fecha_publicacion": "2019-09-25",
+      "url": "https://www.semanticscholar.org/paper/31dad3c5665fe5b33d9e5b8f8923050f1d98b631",
+      "contenido_texto": "Despite the multiple meta-analyses documenting the association between socioeconomic status (SES) and achievement, none have examined this question outside of English-speaking industrialized countries. This study is the first meta-analytic effort, to the best of our knowledge, to focus on developing countries. Based on 49 empirical studies representing 38 countries, and a sample of 2,828,216 school-age students (grades K–12) published between 1990 and 2017, we found an overall weak relation between SES and academic outcomes. Results for attainment outcomes were stronger than achievement outcomes, and the effect size was stronger in more economically developed countries. The SES-academic outcome relation was further moderated by grade level and gender. There were no differences in the strength of the relation by specific SES measures of income/consumption, education, and wealth/home resources. Our results provide evidence that educational inequalities are wider in higher income countries, creating a serious challenge for developing countries as they expand school access.",
+      "resumen": "Despite the multiple meta-analyses documenting the association between socioeconomic status (SES) and achievement, none have examined this question outside of English-speaking industrialized countries. This study is the first meta-analytic effort, to the best of our knowledge, to focus on developing countries. Based on 49 empirical studies representing 38 countries, and a sample of 2,828,216 school-age students (grades K–12) published between 1990 and 2017, we found an overall weak relation between SES and academic outcomes. Results for attainment outcomes were stronger than achievement outcomes, and the effect size was stronger in more economically developed countries. The SES-academic outcome relation was further moderated by grade level and gender. There were no differences in the strength of the relation by specific SES measures of income/consumption, education, and wealth/home resources. Our results provide evidence that educational inequalities are wider in higher income countries, creating a serious challenge for developing countries as they expand school access.",
+      "autores": [
+        "S. Kim",
+        "H. Cho",
+        "Lois Y. Kim"
+      ],
+      "temas": [
+        "Psychology"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 111,
+      "numero_referencias": 133,
+      "venue": "Review of Educational Research",
+      "journal": "Review of Educational Research",
+      "doi": "10.3102/0034654319877155",
+      "pdf_url": "",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 2255
+    },
+    {
+      "id": "4b636e983c20e6909326acf7fbde928cd47625df",
+      "titulo": "MicrobiomeAnalyst: a web-based tool for comprehensive statistical, visual and meta-analysis of microbiome data",
+      "fecha_publicacion": "2017-04-26",
+      "url": "https://www.semanticscholar.org/paper/4b636e983c20e6909326acf7fbde928cd47625df",
+      "contenido_texto": "Abstract The widespread application of next-generation sequencing technologies has revolutionized microbiome research by enabling high-throughput profiling of the genetic contents of microbial communities. How to analyze the resulting large complex datasets remains a key challenge in current microbiome studies. Over the past decade, powerful computational pipelines and robust protocols have been established to enable efficient raw data processing and annotation. The focus has shifted toward downstream statistical analysis and functional interpretation. Here, we introduce MicrobiomeAnalyst, a user-friendly tool that integrates recent progress in statistics and visualization techniques, coupled with novel knowledge bases, to enable comprehensive analysis of common data outputs produced from microbiome studies. MicrobiomeAnalyst contains four modules - the Marker Data Profiling module offers various options for community profiling, comparative analysis and functional prediction based on 16S rRNA marker gene data; the Shotgun Data Profiling module supports exploratory data analysis, functional profiling and metabolic network visualization of shotgun metagenomics or metatranscriptomics data; the Taxon Set Enrichment Analysis module helps interpret taxonomic signatures via enrichment analysis against >300 taxon sets manually curated from literature and public databases; finally, the Projection with Public Data module allows users to visually explore their data with a public reference data for pattern discovery and biological insights. MicrobiomeAnalyst is freely available at http://www.microbiomeanalyst.ca.",
+      "resumen": "Abstract The widespread application of next-generation sequencing technologies has revolutionized microbiome research by enabling high-throughput profiling of the genetic contents of microbial communities. How to analyze the resulting large complex datasets remains a key challenge in current microbiome studies. Over the past decade, powerful computational pipelines and robust protocols have been established to enable efficient raw data processing and annotation. The focus has shifted toward downstream statistical analysis and functional interpretation. Here, we introduce MicrobiomeAnalyst, a user-friendly tool that integrates recent progress in statistics and visualization techniques, coupled with novel knowledge bases, to enable comprehensive analysis of common data outputs produced from microbiome studies. MicrobiomeAnalyst contains four modules - the Marker Data Profiling module offers various options for community profiling, comparative analysis and functional prediction based on 16S rRNA marker gene data; the Shotgun Data Profiling module supports exploratory data analysis, functional profiling and metabolic network visualization of shotgun metagenomics or metatranscriptomics data; the Taxon Set Enrichment Analysis module helps interpret taxonomic signatures via enrichment analysis against >300 taxon sets manually curated from literature and public databases; finally, the Projection with Public Data module allows users to visually explore their data with a public reference data for pattern discovery and biological insights. MicrobiomeAnalyst is freely available at http://www.microbiomeanalyst.ca.",
+      "autores": [
+        "A. Dhariwal",
+        "Jasmine Chong",
+        "Salam Habib",
+        "Irah L. King",
+        "L. Agellon",
+        "J. Xia"
+      ],
+      "temas": [
+        "Computer Science",
+        "Medicine",
+        "Biology"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 1478,
+      "numero_referencias": 51,
+      "venue": "Nucleic Acids Res.",
+      "journal": "Nucleic Acids Research",
+      "doi": "10.1093/nar/gkx295",
+      "pdf_url": "https://academic.oup.com/nar/article-pdf/45/W1/W180/18137250/gkx295.pdf",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 3366
+    },
+    {
+      "id": "1e498c59e032a9a8a94bfa22ca8d21cc2bf274a2",
+      "titulo": "A focus on students’ and teachers’ learning through strategic human resource management",
+      "fecha_publicacion": "2023-02-03",
+      "url": "https://www.semanticscholar.org/paper/1e498c59e032a9a8a94bfa22ca8d21cc2bf274a2",
+      "contenido_texto": "ABSTRACT The importance of strategic planning and human resource management (SHRM) for school effectiveness and improvement has been stressed. Yet, research shows that both are challenging aspects of school management. This qualitative study explores (a) the role of strategic planning in SHRM and (b) the link between SHRM and the factors that stimulate teachers’ professional learning. Based on 194 semistructured interviews with school leaders and team members, a comparative analysis between excellent and moderate strategic schools was conducted. The results reveal that excellent strategic schools distinguish themselves through strategic planning that focuses on core aspects of students’ learning and a working environment that is characterized by a highly motivated teacher team and various chances for teachers to learn from each other. The study provides an insight into how a “learning-focused” working environment can be enhanced by enacting a set of human resource practices.",
+      "resumen": "ABSTRACT The importance of strategic planning and human resource management (SHRM) for school effectiveness and improvement has been stressed. Yet, research shows that both are challenging aspects of school management. This qualitative study explores (a) the role of strategic planning in SHRM and (b) the link between SHRM and the factors that stimulate teachers’ professional learning. Based on 194 semistructured interviews with school leaders and team members, a comparative analysis between excellent and moderate strategic schools was conducted. The results reveal that excellent strategic schools distinguish themselves through strategic planning that focuses on core aspects of students’ learning and a working environment that is characterized by a highly motivated teacher team and various chances for teachers to learn from each other. The study provides an insight into how a “learning-focused” working environment can be enhanced by enacting a set of human resource practices.",
+      "autores": [
+        "M. Tuytens",
+        "Eva Vekeman",
+        "G. Devos"
+      ],
+      "temas": [],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 7,
+      "numero_referencias": 72,
+      "venue": "School Effectiveness and School Improvement",
+      "journal": "School Effectiveness and School Improvement",
+      "doi": "10.1080/09243453.2023.2172049",
+      "pdf_url": "http://hdl.handle.net/1854/LU-01GRJX4GYENX7FY6AYC2W4RDXA",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 2065
+    },
+    {
+      "id": "b803025e59db14fb2fa4798f25abd0db1ecd6fc5",
+      "titulo": "Professional burnout among medical students: Systematic literature review and meta-analysis",
+      "fecha_publicacion": "2019-02-01",
+      "url": "https://www.semanticscholar.org/paper/b803025e59db14fb2fa4798f25abd0db1ecd6fc5",
+      "contenido_texto": "Professional burnout among medical students: Systematic literature review and meta-analysis",
+      "resumen": "",
+      "autores": [
+        "Rebecca Erschens",
+        "K. Keifenheim",
+        "Anne Herrmann-Werner",
+        "Teresa Loda",
+        "J. Schwille-Kiuntke",
+        "T. Bugaj",
+        "C. Nikendei",
+        "D. Huhn",
+        "S. Zipfel",
+        "F. Junne"
+      ],
+      "temas": [
+        "Psychology",
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 202,
+      "numero_referencias": 98,
+      "venue": "Medical Teacher",
+      "journal": "Medical Teacher",
+      "doi": "10.1080/0142159X.2018.1457213",
+      "pdf_url": "",
+      "fuente_contenido": "title",
+      "longitud_contenido": 182
+    },
+    {
+      "id": "2d926799fa8b0d4ae76731afec7e71c84336dff7",
+      "titulo": "Daily Report Card Intervention and Attention Deficit Hyperactivity Disorder: A Meta-Analysis of Single-Case Studies",
+      "fecha_publicacion": "2017-07-01",
+      "url": "https://www.semanticscholar.org/paper/2d926799fa8b0d4ae76731afec7e71c84336dff7",
+      "contenido_texto": "Daily Report Card Intervention and Attention Deficit Hyperactivity Disorder: A Meta-Analysis of Single-Case Studies",
+      "resumen": "",
+      "autores": [
+        "Kellina Pyle",
+        "G. Fabiano"
+      ],
+      "temas": [
+        "Psychology"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 52,
+      "numero_referencias": 75,
+      "venue": "",
+      "journal": "Exceptional Children",
+      "doi": "10.1177/0014402917706370",
+      "pdf_url": "",
+      "fuente_contenido": "title",
+      "longitud_contenido": 230
+    },
+    {
+      "id": "59d987c5d9c2cd5d39e2f39297fe811b9fd359f0",
+      "titulo": "The effect of surgical gastric plication on obesity and diabetes mellitus type 2: a systematic review and meta-analysis",
+      "fecha_publicacion": "2020-07-21",
+      "url": "https://www.semanticscholar.org/paper/59d987c5d9c2cd5d39e2f39297fe811b9fd359f0",
+      "contenido_texto": "Introduction All the bariatric procedures have evolved greatly over the past decades and laparoscopic greater curvature plication (LGCP) is one of the quite recently introduced techniques lacking systematic evaluation. Aim To compare and summarize the current data in the literature in regard to the effect of gastric plication on obesity and diabetes mellitus type 2. Material and methods The systematic review and meta-analysis was performed according to the PRISMA guidelines and registered at PROSPERO under the registration number CRD42018114314. The literature in English and German was searched using the MEDLINE (PubMed) and BJS databases for studies published in the last 10 years. A meta-analysis was performed focusing on the effects of this operation on weight loss, glycemia control and improvement of comorbidities. Results Mean preoperative body mass index (BMI) ranged from 34.42 to 46.3 kg/m2. Most of the patients were female. The operation time was in the range from 50 to 192.23 min. Mean follow-up was from one month to 12 years, with most studies having a follow-up of less than 2 years. The postoperative BMI ranged from 28.59 to 38, with reported excess weight loss (EWL%) in the range 20–70%. Glycated hemoglobin (HbA1c) values decreased by up to 5.1% after surgery, ranging from 5.1% to 7.5%. Conclusions Despite the quality of most of the included studies being low, the present meta-analysis revealed that, in the short term, gastric plication is an effective measure for weight loss, while the effect on diabetes mellitus type 2 is not statistically significant.",
+      "resumen": "Introduction All the bariatric procedures have evolved greatly over the past decades and laparoscopic greater curvature plication (LGCP) is one of the quite recently introduced techniques lacking systematic evaluation. Aim To compare and summarize the current data in the literature in regard to the effect of gastric plication on obesity and diabetes mellitus type 2. Material and methods The systematic review and meta-analysis was performed according to the PRISMA guidelines and registered at PROSPERO under the registration number CRD42018114314. The literature in English and German was searched using the MEDLINE (PubMed) and BJS databases for studies published in the last 10 years. A meta-analysis was performed focusing on the effects of this operation on weight loss, glycemia control and improvement of comorbidities. Results Mean preoperative body mass index (BMI) ranged from 34.42 to 46.3 kg/m2. Most of the patients were female. The operation time was in the range from 50 to 192.23 min. Mean follow-up was from one month to 12 years, with most studies having a follow-up of less than 2 years. The postoperative BMI ranged from 28.59 to 38, with reported excess weight loss (EWL%) in the range 20–70%. Glycated hemoglobin (HbA1c) values decreased by up to 5.1% after surgery, ranging from 5.1% to 7.5%. Conclusions Despite the quality of most of the included studies being low, the present meta-analysis revealed that, in the short term, gastric plication is an effective measure for weight loss, while the effect on diabetes mellitus type 2 is not statistically significant.",
+      "autores": [
+        "H. Meyer",
+        "R. Riauka",
+        "Ž. Dambrauskas",
+        "A. Mickevičius"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 6,
+      "numero_referencias": 30,
+      "venue": "Wideochirurgia i inne techniki maloinwazyjne = Videosurgery and other miniinvasive techniques",
+      "journal": "Videosurgery and other Miniinvasive Techniques",
+      "doi": "10.5114/wiitm.2020.97424",
+      "pdf_url": "https://www.termedia.pl/Journal/-42/pdf-41370-10?filename=The effect of surgical.pdf",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 3301
+    },
+    {
+      "id": "78872414782a780679d09c2e26387b2e25fc0345",
+      "titulo": "Evaluating the Efficacy of Pre-hospital Endotracheal Intubation in Cardiac Arrest: A Meta-Analysis.",
+      "fecha_publicacion": "2024-01-30",
+      "url": "https://www.semanticscholar.org/paper/78872414782a780679d09c2e26387b2e25fc0345",
+      "contenido_texto": "The optimal airway management strategy during cardiac arrest remains a subject of ongoing debate. This study aims to con-tribute to the literature on pre-hospital endotracheal intubation (ETI) during cardiac arrest by assessing its association with improved patient outcomes, specifically a higher incidence of return of spontaneous circulation (ROSC). Additionally, the study seeks to determine if ETI remains the best practice for airway management. Methods: A comprehensive literature review was conducted using the Medline Complete and CINAHL Complete databases. The PICOT formula guided the selection of search terms, and a systematic search strategy was employed. Inclusion criteria focused on English-language, peer-reviewed, full-text articles published between 2010 and 2020, with a preference for stud-ies conducted in pre-hospital settings. The search identified 78 eligible articles, with six high-quality studies included in the final analysis. Results: The included articles, primarily from the United States, Europe, the United Kingdom, and Japan, involved a total of 341,286 participants. Meta-analysis results indicated no significant difference between ETI and control groups for 96.63% of pre-hospital cardiac arrests. The study participants received either ETI or basic airway management techniques, such as bag valve masks and supraglottic airway devices. The data suggests that ETI does not provide a substantial advantage over basic airway management techniques in terms of improving patient outcomes. Conclusion: This meta-analysis supports the growing body of evidence suggesting that pre-hospital endotracheal intubation is not significantly associated with better outcomes in cardiac arrest cases compared to basic airway management tech-niques. While ETI is not linked to poorer patient outcomes, the study recommends further investigation to definitively con-firm whether pre-hospital endotracheal intubation increases a patient's chances of survival after cardiac arrest.",
+      "resumen": "The optimal airway management strategy during cardiac arrest remains a subject of ongoing debate. This study aims to con-tribute to the literature on pre-hospital endotracheal intubation (ETI) during cardiac arrest by assessing its association with improved patient outcomes, specifically a higher incidence of return of spontaneous circulation (ROSC). Additionally, the study seeks to determine if ETI remains the best practice for airway management. Methods: A comprehensive literature review was conducted using the Medline Complete and CINAHL Complete databases. The PICOT formula guided the selection of search terms, and a systematic search strategy was employed. Inclusion criteria focused on English-language, peer-reviewed, full-text articles published between 2010 and 2020, with a preference for stud-ies conducted in pre-hospital settings. The search identified 78 eligible articles, with six high-quality studies included in the final analysis. Results: The included articles, primarily from the United States, Europe, the United Kingdom, and Japan, involved a total of 341,286 participants. Meta-analysis results indicated no significant difference between ETI and control groups for 96.63% of pre-hospital cardiac arrests. The study participants received either ETI or basic airway management techniques, such as bag valve masks and supraglottic airway devices. The data suggests that ETI does not provide a substantial advantage over basic airway management techniques in terms of improving patient outcomes. Conclusion: This meta-analysis supports the growing body of evidence suggesting that pre-hospital endotracheal intubation is not significantly associated with better outcomes in cardiac arrest cases compared to basic airway management tech-niques. While ETI is not linked to poorer patient outcomes, the study recommends further investigation to definitively con-firm whether pre-hospital endotracheal intubation increases a patient's chances of survival after cardiac arrest.",
+      "autores": [
+        "Alan Silburn MPH FAWM"
+      ],
+      "temas": [],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 1,
+      "numero_referencias": 0,
+      "venue": "International journal of multidisciplinary research and analysis",
+      "journal": "INTERNATIONAL JOURNAL OF MULTIDISCIPLINARY RESEARCH AND ANALYSIS",
+      "doi": "10.47191/ijmra/v7-i01-35",
+      "pdf_url": "https://ijmra.in/v7i1/Doc/35.pdf",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 4101
+    },
+    {
+      "id": "4f3b1c30e205dd4a6d39c91b89b8920debb9d84f",
+      "titulo": "EFFECTS OF LEARNING CYCLE MODELS ON SCIENCE SUCCESS: A META-ANALYSIS",
+      "fecha_publicacion": "",
+      "url": "https://www.semanticscholar.org/paper/4f3b1c30e205dd4a6d39c91b89b8920debb9d84f",
+      "contenido_texto": "EFFECTS OF LEARNING CYCLE MODELS ON SCIENCE SUCCESS: A META-ANALYSIS",
+      "resumen": "",
+      "autores": [
+        "Süleyman Yaman",
+        "Şadiye Karaşah"
+      ],
+      "temas": [
+        "Psychology"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 19,
+      "numero_referencias": 103,
+      "venue": "",
+      "journal": "Journal of Baltic Science Education",
+      "doi": "",
+      "pdf_url": "",
+      "fuente_contenido": "title",
+      "longitud_contenido": 136
+    },
+    {
+      "id": "24295fe593abdcda7aebf42b37e23385d9a2e1e8",
+      "titulo": "Outcomes of graciloplasty in the treatment of fecal incontinence: a systematic review and meta-analysis of the literature",
+      "fecha_publicacion": "2022-12-07",
+      "url": "https://www.semanticscholar.org/paper/24295fe593abdcda7aebf42b37e23385d9a2e1e8",
+      "contenido_texto": "Outcomes of graciloplasty in the treatment of fecal incontinence: a systematic review and meta-analysis of the literature",
+      "resumen": "",
+      "autores": [
+        "Z. Garoufalia",
+        "R. Gefen",
+        "S. Emile",
+        "E. Silva-Alvarenga",
+        "M. Freund",
+        "N. Horesh",
+        "S. Wexner"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 3,
+      "numero_referencias": 42,
+      "venue": "Techniques in Coloproctology",
+      "journal": "Techniques in Coloproctology",
+      "doi": "10.1007/s10151-022-02734-6",
+      "pdf_url": "",
+      "fuente_contenido": "title",
+      "longitud_contenido": 242
+    },
+    {
+      "id": "6dd475d05947bc9adbfe9d30836cf7c07ad5d1d8",
+      "titulo": "A meta-analysis of outcomes and complications of magnetic resonance-guided focused ultrasound in the treatment of essential tremor.",
+      "fecha_publicacion": "2018-07-01",
+      "url": "https://www.semanticscholar.org/paper/6dd475d05947bc9adbfe9d30836cf7c07ad5d1d8",
+      "contenido_texto": "OBJECTIVE Magnetic resonance-guided focused ultrasound (MRgFUS) is a novel technique that uses high-intensity focused ultrasound to achieve target ablation. Like a lens focusing the sun's rays, the ultrasound waves are focused to generate heat. This therapy combines the noninvasiveness of Gamma Knife thalamotomy and the real-time ablation of deep brain stimulation with acceptable complication rates. The aim of this study was to analyze the overall outcomes and complications of MRgFUS in the treatment of essential tremor (ET). METHODS A meta-analysis in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines was made by searching PubMed, Cochrane library database, Web of Science, and Cumulative Index to Nursing and Allied Health Literature (CINAHL). Patients with the diagnosis of ET who were treated with MRgFUS were included in the study. The change in the Clinical Rating Scale for Tremor (CRST) score after treatment was analyzed. The improvement in disability was assessed with the Quality of Life in Essential Tremor Questionnaire (QUEST) score. The pooled data were analyzed by the DerSimonian-Laird random-effects model. Tests for bias and heterogeneity were performed. RESULTS Nine studies with 160 patients who had ET were included in the meta-analysis. The ventral intermediate nucleus was the target in 8 of the studies. The cerebellothalamic tract was targeted in 1 study. There was 1 randomized controlled trial, 6 studies were retrospective, and 2 were prospective. The mean number of sonications given in various studies ranged from 11 ± 3.2 to 22.5 ± 7.5 (mean ± SD). The maximum delivered energy ranged from 10,320 ± 4537 to 14,497 ± 6695 Joules. The mean of peak temperature reached ranged from 53°C ± 2.3°C to 62.0°C ± 2.5°C. On meta-analysis with the random-effects model, the pooled percentage improvements in the CRST Total, CRST Part A, CRST Part C, and QUEST scores were 62.2%, 62.4%, 69.1%, and 46.5%, respectively. Dizziness was the most common in-procedure complication, occurring in 45.5%, followed by nausea and vomiting in 26.85% (pooled percentage). At 3 months, ataxia was the most common complication, occurring in 32.8%, followed by paresthesias in 25.1% of the patients. At 12 months posttreatment, the ataxia had significantly recovered and paresthesias became the most common persisting complication, at 15.3%. CONCLUSIONS The MRgFUS therapy for ET significantly improves the CRST scores and improves the quality of life in patients with ET, with an acceptable complication rate. Therapy with MRgFUS is a promising frontier in functional neurosurgery.",
+      "resumen": "OBJECTIVE Magnetic resonance-guided focused ultrasound (MRgFUS) is a novel technique that uses high-intensity focused ultrasound to achieve target ablation. Like a lens focusing the sun's rays, the ultrasound waves are focused to generate heat. This therapy combines the noninvasiveness of Gamma Knife thalamotomy and the real-time ablation of deep brain stimulation with acceptable complication rates. The aim of this study was to analyze the overall outcomes and complications of MRgFUS in the treatment of essential tremor (ET). METHODS A meta-analysis in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines was made by searching PubMed, Cochrane library database, Web of Science, and Cumulative Index to Nursing and Allied Health Literature (CINAHL). Patients with the diagnosis of ET who were treated with MRgFUS were included in the study. The change in the Clinical Rating Scale for Tremor (CRST) score after treatment was analyzed. The improvement in disability was assessed with the Quality of Life in Essential Tremor Questionnaire (QUEST) score. The pooled data were analyzed by the DerSimonian-Laird random-effects model. Tests for bias and heterogeneity were performed. RESULTS Nine studies with 160 patients who had ET were included in the meta-analysis. The ventral intermediate nucleus was the target in 8 of the studies. The cerebellothalamic tract was targeted in 1 study. There was 1 randomized controlled trial, 6 studies were retrospective, and 2 were prospective. The mean number of sonications given in various studies ranged from 11 ± 3.2 to 22.5 ± 7.5 (mean ± SD). The maximum delivered energy ranged from 10,320 ± 4537 to 14,497 ± 6695 Joules. The mean of peak temperature reached ranged from 53°C ± 2.3°C to 62.0°C ± 2.5°C. On meta-analysis with the random-effects model, the pooled percentage improvements in the CRST Total, CRST Part A, CRST Part C, and QUEST scores were 62.2%, 62.4%, 69.1%, and 46.5%, respectively. Dizziness was the most common in-procedure complication, occurring in 45.5%, followed by nausea and vomiting in 26.85% (pooled percentage). At 3 months, ataxia was the most common complication, occurring in 32.8%, followed by paresthesias in 25.1% of the patients. At 12 months posttreatment, the ataxia had significantly recovered and paresthesias became the most common persisting complication, at 15.3%. CONCLUSIONS The MRgFUS therapy for ET significantly improves the CRST scores and improves the quality of life in patients with ET, with an acceptable complication rate. Therapy with MRgFUS is a promising frontier in functional neurosurgery.",
+      "autores": [
+        "Nasser Mohammed",
+        "Devi Patra",
+        "Anil Nanda"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 53,
+      "numero_referencias": 41,
+      "venue": "Neurosurgical Focus",
+      "journal": "Neurosurgical focus",
+      "doi": "10.3171/2017.11.FOCUS17628",
+      "pdf_url": "https://thejns.org/downloadpdf/journals/neurosurg-focus/44/2/article-pE4.pdf",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 5429
+    },
+    {
+      "id": "ff69ae23784344bb7546e12a5c9e80a629769bfe",
+      "titulo": "A Meta-Analysis of Single-Subject Studies on Social Stories Interventions Focused on Communication Skills for Students with Autism Spectrum Disorder",
+      "fecha_publicacion": "2021-08-01",
+      "url": "https://www.semanticscholar.org/paper/ff69ae23784344bb7546e12a5c9e80a629769bfe",
+      "contenido_texto": "\nThe purpose of this study was to investigate the effects of social stories interventions focused on communication skills for individuals with autism spectrum disorder through Tau-U analysis and to determine the quality of studies through WWC(2017) criteria. By searching studies on social stories interventions published in domestic academic journals since 2000, a total of 21 studies were chosen based on the inclusion/exclusion criteria. The chosen studies were analyzed by major variables and the characteristics of studies were examined. The effect size was examined by obtaining the Tau-U and Cohen's d value. The main results were as follows. First, the effect size of the intervention of social stories focused on communication skills for students with autism spectrum disorder was medium. Second, the effect size for each variable (eg. school levels, gender, interventioner, length of intervention, type of materials) was also medium or above. Last, as the qualitative level analysis, 16% of unconstrained midfoot and 84% of constrained satisfactory results were shown. In addition, some limitations and suggestions for further studies were considered. \n",
+      "resumen": "\nThe purpose of this study was to investigate the effects of social stories interventions focused on communication skills for individuals with autism spectrum disorder through Tau-U analysis and to determine the quality of studies through WWC(2017) criteria. By searching studies on social stories interventions published in domestic academic journals since 2000, a total of 21 studies were chosen based on the inclusion/exclusion criteria. The chosen studies were analyzed by major variables and the characteristics of studies were examined. The effect size was examined by obtaining the Tau-U and Cohen's d value. The main results were as follows. First, the effect size of the intervention of social stories focused on communication skills for students with autism spectrum disorder was medium. Second, the effect size for each variable (eg. school levels, gender, interventioner, length of intervention, type of materials) was also medium or above. Last, as the qualitative level analysis, 16% of unconstrained midfoot and 84% of constrained satisfactory results were shown. In addition, some limitations and suggestions for further studies were considered. \n",
+      "autores": [
+        "Soojung Chae"
+      ],
+      "temas": [],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 0,
+      "numero_referencias": 0,
+      "venue": "Journal of Behavior Analysis and Support",
+      "journal": "Journal of Behavior Analysis and Support",
+      "doi": "10.22874/kaba.2021.8.2.169",
+      "pdf_url": "http://www.jkaba.org/download/download_pdf?pid=jbas-8-2-169",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 2474
+    },
+    {
+      "id": "6a946141107309672f8c5b733292ca47a43fc2f8",
+      "titulo": "Focus on abdominal rectopexy for full-thickness rectal prolapse: meta-analysis of literature",
+      "fecha_publicacion": "2012-02-01",
+      "url": "https://www.semanticscholar.org/paper/6a946141107309672f8c5b733292ca47a43fc2f8",
+      "contenido_texto": "Focus on abdominal rectopexy for full-thickness rectal prolapse: meta-analysis of literature",
+      "resumen": "",
+      "autores": [
+        "F. Cadeddu",
+        "P. Sileri",
+        "M. Grande",
+        "E. Luca",
+        "L. Franceschilli",
+        "G. Milito"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 70,
+      "numero_referencias": 66,
+      "venue": "Techniques in Coloproctology",
+      "journal": "Techniques in Coloproctology",
+      "doi": "10.1007/s10151-011-0798-x",
+      "pdf_url": "",
+      "fuente_contenido": "title",
+      "longitud_contenido": 184
+    },
+    {
+      "id": "193f7c255c050654fdf9de702e53e422b4a2a586",
+      "titulo": "What Are the Effects of Self-Regulation Phases and Strategies for Chinese Students? A Meta-Analysis of Two Decades Research of the Association Between Self-Regulation and Academic Performance",
+      "fecha_publicacion": "2018-12-18",
+      "url": "https://www.semanticscholar.org/paper/193f7c255c050654fdf9de702e53e422b4a2a586",
+      "contenido_texto": "Background: Self-regulated learning refers to the monitoring and controlling of one's own cognitive performance before, during, and after a learning episode. Previous literature suggested that self-regulated learning had a significant relationship with academic achievement, but not all self-regulated learning strategies exerted the same influences. Using an invalid strategy may waste the limited psychological resources, which will cause the ego depletion effect. The present meta-analysis study intended to search for the best self-regulated learning strategies and inefficient strategies for Chinese students in elementary and secondary school, and analyzed the critical phases of self-regulated learning according to Zimmerman's theory. The moderating effects of gender, grade, and publication year were also analyzed. Methods: Empirical studies which conducted in real teaching situations of elementary and secondary education were systematically searched using Chinese academic databases. Studies focused on undergraduate students, students of special education, or online learning environments were excluded. Fifty-five cross-sectional studies and four intervention studies (which generated 264 independent samples) were included with a total sample size of 23,497 participants. Random effects model was chosen in the current meta-analysis, and publication bias was also examined. Results: The results indicated that the overall effect size of self-regulated learning on academic achievement was small for primary and secondary school students in China. The effect sizes of self-efficacy, task strategies, and self-evaluation were relatively higher than other strategies. Self-regulated learning strategies have the largest effect size on science disciplines (including mathematics and physics). Performance phase and self-reflection phase are key phases of self-regulated learning. From 1998 to 2016, the effect size between self-regulated learning and academic achievement was gradually decreasing. Conclusions: The main findings of the current study showed that self-efficacy, task strategies, and self-evaluation were key self-regulated learning strategies for Chinese students. Performance phase and self-reflection phase played significant roles in the process of self-regulated learning. Future studies need to include more intervention studies with rigorous treatment fidelity control and provide more empirical evidence from online learning, so as to compare the different effects of self-regulated learning between traditional education and online education.",
+      "resumen": "Background: Self-regulated learning refers to the monitoring and controlling of one's own cognitive performance before, during, and after a learning episode. Previous literature suggested that self-regulated learning had a significant relationship with academic achievement, but not all self-regulated learning strategies exerted the same influences. Using an invalid strategy may waste the limited psychological resources, which will cause the ego depletion effect. The present meta-analysis study intended to search for the best self-regulated learning strategies and inefficient strategies for Chinese students in elementary and secondary school, and analyzed the critical phases of self-regulated learning according to Zimmerman's theory. The moderating effects of gender, grade, and publication year were also analyzed. Methods: Empirical studies which conducted in real teaching situations of elementary and secondary education were systematically searched using Chinese academic databases. Studies focused on undergraduate students, students of special education, or online learning environments were excluded. Fifty-five cross-sectional studies and four intervention studies (which generated 264 independent samples) were included with a total sample size of 23,497 participants. Random effects model was chosen in the current meta-analysis, and publication bias was also examined. Results: The results indicated that the overall effect size of self-regulated learning on academic achievement was small for primary and secondary school students in China. The effect sizes of self-efficacy, task strategies, and self-evaluation were relatively higher than other strategies. Self-regulated learning strategies have the largest effect size on science disciplines (including mathematics and physics). Performance phase and self-reflection phase are key phases of self-regulated learning. From 1998 to 2016, the effect size between self-regulated learning and academic achievement was gradually decreasing. Conclusions: The main findings of the current study showed that self-efficacy, task strategies, and self-evaluation were key self-regulated learning strategies for Chinese students. Performance phase and self-reflection phase played significant roles in the process of self-regulated learning. Future studies need to include more intervention studies with rigorous treatment fidelity control and provide more empirical evidence from online learning, so as to compare the different effects of self-regulated learning between traditional education and online education.",
+      "autores": [
+        "Junyi Li",
+        "Huiyuan Ye",
+        "Yun Tang",
+        "Zongkui Zhou",
+        "Xiangen Hu"
+      ],
+      "temas": [
+        "Psychology",
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 105,
+      "numero_referencias": 122,
+      "venue": "Frontiers in Psychology",
+      "journal": "Frontiers in Psychology",
+      "doi": "10.3389/fpsyg.2018.02434",
+      "pdf_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2018.02434/pdf",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 5345
+    },
+    {
+      "id": "dbb5c866b05f775856094bfa30524d325eba3a68",
+      "titulo": "Technical quality of root canal treatment performed by undergraduate students using hand instrumentation: a meta‐analysis",
+      "fecha_publicacion": "2018-03-01",
+      "url": "https://www.semanticscholar.org/paper/dbb5c866b05f775856094bfa30524d325eba3a68",
+      "contenido_texto": "Technical quality of root canal treatment performed by undergraduate students using hand instrumentation: a meta‐analysis",
+      "resumen": "",
+      "autores": [
+        "Dayane Machado Ribeiro",
+        "J. C. Réus",
+        "W. Felippe",
+        "C. Pachêco-Pereira",
+        "K. Dutra",
+        "Juliana Santos",
+        "A. Porporatti",
+        "G. D. L. Canto",
+        "G. D. L. Canto"
+      ],
+      "temas": [
+        "Medicine"
+      ],
+      "fuente": "Semantic Scholar",
+      "numero_citas": 78,
+      "numero_referencias": 45,
+      "venue": "International Endodontic Journal",
+      "journal": "International Endodontic Journal",
+      "doi": "10.1111/iej.12853",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/iej.12853",
+      "fuente_contenido": "title",
+      "longitud_contenido": 242
+    }
+  ]
+}

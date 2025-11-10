@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "proyecto": "Analisis de Estrategias y Politicas para Mejorar la Atencion Adolescente - Tesis Ingenieria",
+    "fecha_ejecucion": "2025-10-05T22:46:45.084072",
+    "fuente": "U.S. Senator For Hawai's Brian Schatz",
+    "total_terminos_busqueda": 1,
+    "total_articulos_unicos": 1
+  },
+  "estadisticas_por_termino": {
+    "The Kids Off Social Media Act": {
+      "articulos_crudos": 1,
+      "articulos_procesados": 1,
+      "articulos_unicos_agregados": 1
+    }
+  },
+  "estadisticas_fuentes_contenido": {
+    "lead_paragraph": 0,
+    "abstract": 0,
+    "snippet": 0,
+    "ninguna": 0
+  },
+  "articulos_consolidados": [
+    {
+      "id": "https://www.schatz.senate.gov/kosma",
+      "titulo": "Kids off social media act",
+      "fecha_publicacion": "2025-10-05T09:00:51Z",
+      "url": "https://www.schatz.senate.gov/kosma",
+      "contenido_texto": "The Kids Off Social Media Act To help address this crisis, the Kids Off Social Media Act would: Prohibit social media platforms from allowing children under the age of 13 to create or maintain social media accounts, consistent with the current practices of major social media companies;Prohibit social media companies from recommending content using algorithms to users under the age of 17;Provide the FTC and state attorneys general authority to enforce the above provisions; and Track existing CIPA framework, with changes, to require schools to work in good faith to limit social media on their networks.",
+      "resumen": "The Kids Off Social Media Act To help address this crisis, the Kids Off Social Media Act would: Prohibit social media platforms from allowing children under the age of 13 to create or maintain social media accounts, consistent with the current practices of major social media companies;Prohibit social media companies from recommending content using algorithms to users under the age of 17;Provide the FTC and state attorneys general authority to enforce the above provisions; and Track existing CIPA framework, with changes, to require schools to work in good faith to limit social media on their networks.",
+      "abstract": "",
+      "lead_paragraph": "",
+      "seccion": "U.S.",
+      "fuente": "U.S. Senator For Hawai's Brian Schatz",
+      "tipo_material": "News",
+      "palabras_clave": [
+        "Law and Legislation",
+        "United States Politics and Government",
+        "Civil Rights and Liberties",
+        "Regulation and Deregulation of Industry",
+        "Politics and Government"
+      ],
+      "por": "By Brian Schatz",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 48
+    }
+  ]
+}

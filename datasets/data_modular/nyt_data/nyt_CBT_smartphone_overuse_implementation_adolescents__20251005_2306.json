@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "termino_busqueda": "CBT smartphone overuse implementation adolescents -psychological",
+    "fecha_descarga": "2025-10-05T23:06:37.540577",
+    "total_articulos": 2
+  },
+  "articulos": [
+    {
+      "id": "nyt://interactive/469437a5-83cd-5d10-b856-089683b24e32",
+      "titulo": "Read the Full ‘Make America Healthy Again’ Report",
+      "fecha_publicacion": "2025-05-22T16:15:21Z",
+      "url": "https://www.nytimes.com/interactive/2025/05/22/us/maha-master-docdocx.html",
+      "contenido_texto": "The White House released an expansive report that blames a crisis of chronic disease in children on ultraprocessed foods, chemical exposures, lack of physical activity, stress and excessive use of prescription drugs.",
+      "resumen": "The White House released an expansive report that blames a crisis of chronic disease in children on ultraprocessed foods, chemical exposures, lack of physical activity, stress and excessive use of prescription drugs.",
+      "abstract": "The White House released an expansive report that blames a crisis of chronic disease in children on ultraprocessed foods, chemical exposures, lack of physical activity, stress and excessive use of prescription drugs.",
+      "lead_paragraph": "",
+      "seccion": "U.S.",
+      "fuente": "New York Times",
+      "tipo_material": "Interactive Feature",
+      "palabras_clave": [
+        "Kennedy, Robert F Jr",
+        "Trump, Donald J",
+        "Health and Human Services Department"
+      ],
+      "por": "",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 648
+    },
+    {
+      "id": "nyt://article/b4f0be95-449a-5ba5-b278-bce73c8db24a",
+      "titulo": "Runners-Up From Our 9th Annual Student Editorial Contest",
+      "fecha_publicacion": "2022-06-22T21:11:30Z",
+      "url": "https://www.nytimes.com/2022/06/22/learning/runners-up-from-our-9th-annual-student-editorial-contest.html",
+      "contenido_texto": "Dress codes, book bans, bike racks and social media activism. Teenagers tackle these issues and more in these 18 runners-up essays.",
+      "resumen": "Dress codes, book bans, bike racks and social media activism. Teenagers tackle these issues and more in these 18 runners-up essays.",
+      "abstract": "Dress codes, book bans, bike racks and social media activism. Teenagers tackle these issues and more in these 18 runners-up essays.",
+      "lead_paragraph": "",
+      "seccion": "The Learning Network",
+      "fuente": "New York Times",
+      "tipo_material": "News",
+      "palabras_clave": [],
+      "por": "By The Learning Network",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 393
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "proyecto": "Analisis de Estrategias y Politicas para Mejorar la Atencion Adolescente - Tesis Ingenieria",
+    "fecha_ejecucion": "2025-10-05T22:46:45.084072",
+    "fuente": "Florida State Legislature",
+    "total_terminos_busqueda": 1,
+    "total_articulos_unicos": 1
+  },
+  "estadisticas_por_termino": {
+    "Florida HB 3 Online Protections for Minors": {
+      "articulos_crudos": 1,
+      "articulos_procesados": 1,
+      "articulos_unicos_agregados": 1
+    }
+  },
+  "estadisticas_fuentes_contenido": {
+    "lead_paragraph": 0,
+    "abstract": 1,
+    "snippet": 0,
+    "ninguna": 0
+  },
+  "articulos_consolidados": [
+    {
+      "id": "https://www.flsenate.gov/Session/Bill/2024/3",
+      "titulo": "Online Protections for Minors",
+      "fecha_publicacion": "2024-03-25",
+      "url": "https://www.flsenate.gov/Session/Bill/2024/3",
+      "contenido_texto": "Florida House Bill 3 (2024), titled 'Online Protections for Minors,' was signed into law on March 25, 2024. The bill requires social media platforms to prohibit minors under the age of 16 from creating new accounts and requires the termination of any existing accounts held by minors under 16. It mandates that social media platforms provide additional options for account termination. The bill establishes conditions under which social media platforms are required to prohibit minors from entering into contracts to become account holders. It authorizes the Florida Department of Legal Affairs to bring actions for knowing or reckless violations under the Florida Deceptive and Unfair Trade Practices Act and to issue and enforce civil investigative demands. The bill passed the Florida House of Representatives on January 24, 2024 (119-0), and the Florida Senate on March 4, 2024 (30-5). It was approved by the governor and became Chapter No. 2024-42.",
+      "resumen": "La Ley HB 3 de Florida prohíbe a las plataformas de redes sociales permitir que menores de 16 años creen nuevas cuentas y exige la terminación de cuentas existentes. Autoriza al Departamento de Asuntos Legales a imponer acciones por violaciones.",
+      "abstract": "Requiring social media platforms to prohibit certain minors from creating new accounts; requiring social media platforms to terminate certain accounts and provide additional options for termination of such accounts; providing conditions under which social media platforms are required to prohibit certain minors from entering into contracts to become account holders; authorizing the Department of Legal Affairs to bring actions under the Florida Deceptive and Unfair Trade Practices Act for knowing or reckless violations; authorizing the department to issue and enforce civil investigative demands under certain circumstances, etc.",
+      "lead_paragraph": "",
+      "seccion": "Civil Law",
+      "fuente": "Florida Senate",
+      "tipo_material": "Act of Legislature",
+      "palabras_clave": [
+        "Social Media",
+        "Minors",
+        "Online Safety",
+        "Age Restriction",
+        "Child Protection",
+        "Platform Regulation"
+      ],
+      "por": "Florida Legislature",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 892
+    }
+  ]
+}

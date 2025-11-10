@@ -1,0 +1,105 @@
+{
+  "metadata": {
+    "termino_busqueda": "WHO youth attention health initiative -conceptual framework",
+    "fecha_descarga": "2025-10-05T23:30:13.838549",
+    "total_articulos": 4
+  },
+  "articulos": [
+    {
+      "id": "nyt://article/7b40d82b-fe7e-5518-b750-e4a0bb851c73",
+      "titulo": "Kennedy Fires N.I.H. Scientist Who Filed Whistle-Blower Complaint",
+      "fecha_publicacion": "2025-10-02T22:27:27Z",
+      "url": "https://www.nytimes.com/2025/10/02/health/kennedy-marrazzo-nih.html",
+      "contenido_texto": "Dr. Jeanne Marrazzo, who was on administrative leave, alleged that the Trump administration had defied court orders and undermined vaccine research.",
+      "resumen": "Dr. Jeanne Marrazzo, who was on administrative leave, alleged that the Trump administration had defied court orders and undermined vaccine research.",
+      "abstract": "Dr. Jeanne Marrazzo, who was on administrative leave, alleged that the Trump administration had defied court orders and undermined vaccine research.",
+      "lead_paragraph": "",
+      "seccion": "Health",
+      "fuente": "New York Times",
+      "tipo_material": "News",
+      "palabras_clave": [
+        "Whistle-Blowers",
+        "United States Politics and Government",
+        "Research",
+        "Vaccination and Immunization",
+        "Medicine and Health",
+        "Government Employees",
+        "National Institute of Allergy and Infectious Diseases",
+        "National Institutes of Health",
+        "Health and Human Services Department",
+        "Marrazzo, Jeanne",
+        "Kennedy, Robert F Jr",
+        "Trump, Donald J"
+      ],
+      "por": "By Benjamin Mueller",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 444
+    },
+    {
+      "id": "nyt://article/3254228f-6059-5c40-8d62-8e254a0c15c8",
+      "titulo": "Harvard Blasts Administration Over ‘Distorted’ Civil Rights Investigation",
+      "fecha_publicacion": "2025-09-30T18:11:47Z",
+      "url": "https://www.nytimes.com/2025/09/30/us/politics/harvard-response-trump.html",
+      "contenido_texto": "The Sept. 19 letter came days before the Department of Health and Human Services started the process of cutting off federal funds to the university.",
+      "resumen": "The Sept. 19 letter came days before the Department of Health and Human Services started the process of cutting off federal funds to the university.",
+      "abstract": "The Sept. 19 letter came days before the Department of Health and Human Services started the process of cutting off federal funds to the university.",
+      "lead_paragraph": "",
+      "seccion": "U.S.",
+      "fuente": "New York Times",
+      "tipo_material": "News",
+      "palabras_clave": [
+        "Federal Aid (US)",
+        "Colleges and Universities",
+        "United States Politics and Government",
+        "Harvard University",
+        "Health and Human Services Department"
+      ],
+      "por": "By Michael C. Bender",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 444
+    },
+    {
+      "id": "nyt://interactive/1e07b008-6379-5756-b5f0-32f72734335e",
+      "titulo": "Letter From Senator Warren and Representative Waters",
+      "fecha_publicacion": "2025-09-30T16:52:08Z",
+      "url": "https://www.nytimes.com/interactive/2025/09/30/us/warren-letter-930.html",
+      "contenido_texto": "Elizabeth Warren letter to Chairman Scott and Chairman Hill",
+      "resumen": "Elizabeth Warren letter to Chairman Scott and Chairman Hill",
+      "abstract": "Elizabeth Warren letter to Chairman Scott and Chairman Hill",
+      "lead_paragraph": "",
+      "seccion": "U.S.",
+      "fuente": "New York Times",
+      "tipo_material": "Interactive Feature",
+      "palabras_clave": [],
+      "por": "",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 177
+    },
+    {
+      "id": "nyt://article/00998ae7-5240-59d7-aa6a-5f1b4904eef3",
+      "titulo": "Mosquito-Borne Illness Rarely Seen in U.S. Is Suspected on Long Island",
+      "fecha_publicacion": "2025-09-25T13:30:58Z",
+      "url": "https://www.nytimes.com/2025/09/25/nyregion/chikungunya-mosquito-illness-long-island.html",
+      "contenido_texto": "Chikungunya, which is endemic in parts of South America, Africa and Asia, may be the cause of a woman’s illness.",
+      "resumen": "Chikungunya, which is endemic in parts of South America, Africa and Asia, may be the cause of a woman’s illness.",
+      "abstract": "Chikungunya, which is endemic in parts of South America, Africa and Asia, may be the cause of a woman’s illness.",
+      "lead_paragraph": "",
+      "seccion": "New York",
+      "fuente": "New York Times",
+      "tipo_material": "News",
+      "palabras_clave": [
+        "Mosquitoes",
+        "Chikungunya Virus",
+        "Medicine and Health",
+        "Viruses",
+        "Health Department (NYS)",
+        "East Meadow (NY)",
+        "Long Island (NY)",
+        "Nassau County (NY)"
+      ],
+      "por": "By Joseph Goldstein",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 336
+    }
+  ]
+}

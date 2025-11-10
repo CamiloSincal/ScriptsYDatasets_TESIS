@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "proyecto": "Analisis de Estrategias y Politicas para Mejorar la Atencion Adolescente - Tesis Ingenieria",
+    "fecha_ejecucion": "2025-10-05T22:46:45.084072",
+    "fuente": "Australian Government Legislation",
+    "total_terminos_busqueda": 1,
+    "total_articulos_unicos": 1
+  },
+  "estadisticas_por_termino": {
+    "Online Safety Act 2021 Australia": {
+      "articulos_crudos": 1,
+      "articulos_procesados": 1,
+      "articulos_unicos_agregados": 1
+    }
+  },
+  "estadisticas_fuentes_contenido": {
+    "lead_paragraph": 1,
+    "abstract": 0,
+    "snippet": 0,
+    "ninguna": 0
+  },
+  "articulos_consolidados": [
+    {
+      "id": "https://www.legislation.gov.au/C2021A00076/latest/text",
+      "titulo": "Online Safety Act 2021",
+      "fecha_publicacion": "2021-07-23T00:00:00Z",
+      "url": "https://www.legislation.gov.au/C2021A00076/latest/text",
+      "contenido_texto": "The Online Safety Act 2021 is an Australian law that provides a comprehensive framework to protect Australians from online harms. The Act retains and replicates provisions from the Enhancing Online Safety Act 2015, including the non-consensual sharing of intimate images scheme. It specifies basic online safety expectations for service providers and establishes an online content scheme for the removal of harmful material. The Act creates a complaints-based removal notice scheme for cyber-abuse targeting Australian adults and broadens the cyber-bullying scheme to cover harms on services beyond social media. It reduces timeframes for service providers to respond to removal notices from the eSafety Commissioner. The Act also brings app distribution and internet search engine services under the online content scheme and gives the eSafety Commissioner power to require internet service providers to block access to abhorrent violent material during crisis events. Key elements include regulation of illegal and restricted content (class 1 and class 2 material), protections for children from cyberbullying, and mechanisms for image-based abuse removal. The Act has been amended to include social media age restrictions requiring platforms to take reasonable steps to prevent users under 16 from having accounts.",
+      "resumen": "La Ley de Seguridad Online de Australia 2021 establece un marco integral para proteger a los ciudadanos de daños digitales. Crea esquemas de eliminación de contenido para ciberacoso a adultos, ciberbullying a niños e imágenes íntimas no consensuadas. Define expectativas básicas de seguridad para proveedores y permite el bloqueo de contenido violento extremo. Fue enmendada en 2024 para restringir cuentas de redes sociales a menores de 16 años.",
+      "abstract": "",
+      "lead_paragraph": "The Online Safety Act 2021 provides a comprehensive framework to protect Australians from online harms, including cyber-abuse, cyber-bullying, and harmful content.",
+      "seccion": "Communications",
+      "fuente": "Australian Parliament",
+      "tipo_material": "Act of Parliament",
+      "palabras_clave": [
+        "Online Safety",
+        "Cyber-bullying",
+        "Cyber-abuse",
+        "Intimate Images",
+        "Content Removal",
+        "eSafety Commissioner",
+        "Social Media",
+        "Children Protection"
+      ],
+      "por": "Australian Parliament",
+      "fuente_contenido": "lead_paragraph",
+      "longitud_contenido": 1257
+    }
+  ]
+}

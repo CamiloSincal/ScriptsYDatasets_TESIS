@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "termino_busqueda": "data-driven interventions improve attention span youth -theoretical",
+    "fecha_descarga": "2025-10-05T23:21:36.249479",
+    "total_articulos": 2
+  },
+  "articulos": [
+    {
+      "id": "nyt://article/790d6467-8831-5e8e-9d6d-d23f139d362e",
+      "titulo": "Long Covid Risk for Children Doubles After a Second Infection, Study Finds",
+      "fecha_publicacion": "2025-09-30T22:33:42Z",
+      "url": "https://www.nytimes.com/2025/09/30/health/long-covid-children.html",
+      "contenido_texto": "The new research provides evidence that Covid reinfections can increase the risk of long-term health consequences.",
+      "resumen": "The new research provides evidence that Covid reinfections can increase the risk of long-term health consequences.",
+      "abstract": "The new research provides evidence that Covid reinfections can increase the risk of long-term health consequences.",
+      "lead_paragraph": "",
+      "seccion": "Health",
+      "fuente": "New York Times",
+      "tipo_material": "News",
+      "palabras_clave": [
+        "Coronavirus (2019-nCoV)",
+        "Long Covid",
+        "Disease Rates",
+        "Chronic Condition (Health)",
+        "Children and Childhood",
+        "Lancet Infectious Diseases, The (Journal)",
+        "your-feed-science",
+        "your-feed-healthcare"
+      ],
+      "por": "By Pam Belluck",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 342
+    },
+    {
+      "id": "nyt://article/ab2a4e92-93b4-5e71-955a-f2d52e94ab03",
+      "titulo": "Gem-Studded Watches Defy the Luxury Downturn",
+      "fecha_publicacion": "2025-09-30T09:00:35Z",
+      "url": "https://www.nytimes.com/2025/09/30/fashion/jewelry-watches-bulgari.html",
+      "contenido_texto": "Experts say the watch industry’s road to success this year may be paved with diamonds.",
+      "resumen": "Experts say the watch industry’s road to success this year may be paved with diamonds.",
+      "abstract": "Experts say the watch industry’s road to success this year may be paved with diamonds.",
+      "lead_paragraph": "",
+      "seccion": "Fashion",
+      "fuente": "New York Times",
+      "tipo_material": "News",
+      "palabras_clave": [
+        "Watches and Clocks",
+        "Jewels and Jewelry",
+        "Luxury Goods and Services",
+        "Bulgari SpA",
+        "LVMH Moet Hennessy Louis Vuitton SA",
+        "Compagnie Financiere Richemont SA",
+        "your-feed-fashion"
+      ],
+      "por": "By Carol Besler",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 258
+    }
+  ]
+}

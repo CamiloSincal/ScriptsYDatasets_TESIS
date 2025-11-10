@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "proyecto": "Analisis de Estrategias y Politicas para Mejorar la Atencion Adolescente - Tesis Ingenieria",
+    "fecha_ejecucion": "2025-10-05T22:46:45.084072",
+    "fuente": "California State Legislature",
+    "total_terminos_busqueda": 1,
+    "total_articulos_unicos": 1
+  },
+  "estadisticas_por_termino": {
+    "SB976 California Social Media Addiction Act": {
+      "articulos_crudos": 1,
+      "articulos_procesados": 1,
+      "articulos_unicos_agregados": 1
+    }
+  },
+  "estadisticas_fuentes_contenido": {
+    "lead_paragraph": 0,
+    "abstract": 1,
+    "snippet": 0,
+    "ninguna": 0
+  },
+  "articulos_consolidados": [
+    {
+      "id": "https://legiscan.com/CA/text/SB976/id/2906507",
+      "titulo": "Protecting Our Kids from Social Media Addiction Act",
+      "fecha_publicacion": "2024-09-20",
+      "url": "https://legiscan.com/CA/text/SB976/id/2906507",
+      "contenido_texto": "SB 976, the Social Media Youth Addiction Law, makes it unlawful for the operator of an addictive social media platform to provide an addictive feed to a user, unless the operator has reasonably determined that the user is not a minor or has obtained verifiable parental consent for a minor user. The bill defines 'addictive feed' as content recommended, selected, or prioritized based on user data. It also restricts sending notifications to minors during night hours (12:00 AM to 6:00 AM) and school hours (8:00 AM to 3:00 PM, Monday-Friday, September-May) without parental consent. The law requires platforms to provide default parental controls limiting access time, hiding 'like' counts, setting accounts to private, and offering a non-algorithmic feed. Operators must annually disclose the number of minor users and those with parental consent. The Attorney General is authorized to adopt regulations for enforcement.",
+      "resumen": "La Ley de Protección a los Jóvenes de la Adicción a las Redes Sociales de California prohíbe que las plataformas proporcionen feeds adictivos a menores sin consentimiento parental verificable. Restringe notificaciones durante la noche y horario escolar, y exige controles parentales predeterminados que limitan el tiempo de uso, ocultan 'me gusta', configuran cuentas como privadas y ofrecen feeds no algorítmicos.",
+      "abstract": "SB 976, the Social Media Youth Addiction Law, makes it unlawful for the operator of an addictive social media platform to provide an addictive feed to a user, unless the operator has reasonably determined that the user is not a minor or has obtained verifiable parental consent for a minor user.",
+      "lead_paragraph": "",
+      "seccion": "Health and Safety Code",
+      "fuente": "Legiscan",
+      "tipo_material": "Bill Text",
+      "palabras_clave": [
+        "Social Media",
+        "Addiction",
+        "Minors",
+        "Parental Consent",
+        "Algorithmic Feed",
+        "Mental Health",
+        "Privacy",
+        "Online Safety"
+      ],
+      "por": "Senator Nancy Skinner",
+      "fuente_contenido": "abstract",
+      "longitud_contenido": 1256
+    }
+  ]
+}
